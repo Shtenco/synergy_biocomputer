@@ -9,4 +9,6 @@ Research project: APEX BIO — conductance-based cortical microcircuits and loca
 
 - [V8: local fast synaptic binding in full biophysical circuits, experiments and reproducibility](v8/README.md).
 
+- [V9: revisable physical synaptic memory, checkpoint recovery and controlled experiments](v9/README.md).
+
 These are computational prototypes, not validated digital human brains or superintelligence.

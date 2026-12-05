@@ -1,0 +1,459 @@
+{
+  "main": {
+    "0.0": {
+      "episodes": 54,
+      "revised": 11,
+      "revised_n": 54,
+      "other": 106,
+      "other_n": 108,
+      "all_correct": 11,
+      "revised_dend": 8,
+      "other_dend": 108,
+      "invalid": 0,
+      "finite": true
+    },
+    "0.95": {
+      "episodes": 54,
+      "revised": 53,
+      "revised_n": 54,
+      "other": 108,
+      "other_n": 108,
+      "all_correct": 53,
+      "revised_dend": 54,
+      "other_dend": 108,
+      "invalid": 0,
+      "finite": true
+    }
+  },
+  "runs": {
+    "run_202_0.0_overwrite_False_0.1_100.0_1.json": {
+      "episodes": 18,
+      "revised": 6,
+      "revised_n": 18,
+      "other": 36,
+      "other_n": 36,
+      "all_correct": 6,
+      "revised_dend": 2,
+      "other_dend": 36,
+      "invalid": 0,
+      "finite": true
+    },
+    "run_202_0.95_overwrite_False_0.05_100.0_1.json": {
+      "episodes": 6,
+      "revised": 6,
+      "revised_n": 6,
+      "other": 12,
+      "other_n": 12,
+      "all_correct": 6,
+      "revised_dend": 6,
+      "other_dend": 12,
+      "invalid": 0,
+      "finite": true
+    },
+    "run_202_0.95_overwrite_False_0.1_100.0_1.json": {
+      "episodes": 18,
+      "revised": 18,
+      "revised_n": 18,
+      "other": 36,
+      "other_n": 36,
+      "all_correct": 18,
+      "revised_dend": 18,
+      "other_dend": 36,
+      "invalid": 0,
+      "finite": true
+    },
+    "run_202_0.95_overwrite_True_0.1_100.0_1.json": {
+      "episodes": 12,
+      "revised": 12,
+      "revised_n": 12,
+      "other": 24,
+      "other_n": 24,
+      "all_correct": 12,
+      "revised_dend": 12,
+      "other_dend": 24,
+      "invalid": 0,
+      "finite": true
+    },
+    "run_203_0.0_overwrite_False_0.1_100.0_1.json": {
+      "episodes": 18,
+      "revised": 0,
+      "revised_n": 18,
+      "other": 36,
+      "other_n": 36,
+      "all_correct": 0,
+      "revised_dend": 0,
+      "other_dend": 36,
+      "invalid": 0,
+      "finite": true
+    },
+    "run_203_0.95_overwrite_False_0.1_100.0_1.json": {
+      "episodes": 18,
+      "revised": 18,
+      "revised_n": 18,
+      "other": 36,
+      "other_n": 36,
+      "all_correct": 18,
+      "revised_dend": 18,
+      "other_dend": 36,
+      "invalid": 0,
+      "finite": true
+    },
+    "run_203_0.95_overwrite_False_0.1_100.0_3.json": {
+      "episodes": 12,
+      "revised": 12,
+      "revised_n": 12,
+      "other": 24,
+      "other_n": 24,
+      "all_correct": 12,
+      "revised_dend": 12,
+      "other_dend": 24,
+      "invalid": 0,
+      "finite": true
+    },
+    "run_204_0.0_overwrite_False_0.1_100.0_1.json": {
+      "episodes": 18,
+      "revised": 5,
+      "revised_n": 18,
+      "other": 34,
+      "other_n": 36,
+      "all_correct": 5,
+      "revised_dend": 6,
+      "other_dend": 36,
+      "invalid": 0,
+      "finite": true
+    },
+    "run_204_0.95_overwrite_False_0.1_100.0_1.json": {
+      "episodes": 18,
+      "revised": 17,
+      "revised_n": 18,
+      "other": 36,
+      "other_n": 36,
+      "all_correct": 17,
+      "revised_dend": 18,
+      "other_dend": 36,
+      "invalid": 0,
+      "finite": true
+    },
+    "run_204_0.95_overwrite_False_0.1_600.0_1.json": {
+      "episodes": 9,
+      "revised": 9,
+      "revised_n": 9,
+      "other": 18,
+      "other_n": 18,
+      "all_correct": 9,
+      "revised_dend": 9,
+      "other_dend": 18,
+      "invalid": 0,
+      "finite": true
+    },
+    "run_204_0.95_repeat_False_0.1_100.0_1.json": {
+      "episodes": 9,
+      "revised": 8,
+      "revised_n": 9,
+      "other": 18,
+      "other_n": 18,
+      "all_correct": 8,
+      "revised_dend": 9,
+      "other_dend": 18,
+      "invalid": 0,
+      "finite": true
+    }
+  },
+  "checkpoint": {
+    "episodes": 18,
+    "initial_correct": 54,
+    "updated_correct": 18,
+    "unchanged_correct": 36,
+    "roundtrip_equal": 18,
+    "invalid": 0,
+    "finite": true
+  },
+  "regional": [
+    {
+      "mapping": [
+        2,
+        1,
+        0
+      ],
+      "new": 1,
+      "key": 2,
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "desired": [
+        2,
+        1,
+        1
+      ],
+      "queries": [
+        {
+          "key": 0,
+          "target": 2,
+          "old": 2,
+          "revised": false,
+          "spikes": [
+            0,
+            0,
+            12
+          ],
+          "dend": [
+            -68.37449645996094,
+            -68.50477600097656,
+            -62.64613342285156
+          ],
+          "pred": 2,
+          "correct": 1,
+          "dend_correct": 1
+        },
+        {
+          "key": 2,
+          "target": 1,
+          "old": 0,
+          "revised": true,
+          "spikes": [
+            16,
+            5,
+            0
+          ],
+          "dend": [
+            -59.29960632324219,
+            -63.360408782958984,
+            -68.51493072509766
+          ],
+          "pred": 0,
+          "correct": 0,
+          "dend_correct": 0
+        },
+        {
+          "key": 1,
+          "target": 1,
+          "old": 1,
+          "revised": false,
+          "spikes": [
+            0,
+            11,
+            0
+          ],
+          "dend": [
+            -67.816650390625,
+            -62.307830810546875,
+            -68.44143676757812
+          ],
+          "pred": 1,
+          "correct": 1,
+          "dend_correct": 1
+        }
+      ],
+      "mode": "overwrite",
+      "dep": 0.0,
+      "dt": 0.1,
+      "stochastic": false,
+      "delay": 100.0,
+      "revisions": 1,
+      "seed": 200,
+      "invalid": 0,
+      "finite": true,
+      "spikes": 598,
+      "arrivals": 15977,
+      "seconds": 4.396357027999329,
+      "fast_mean": [
+        [
+          2.977799207411796e-06,
+          0.011323772715884963,
+          14.308413359160465
+        ],
+        [
+          0.010999209022354049,
+          14.703179543875688,
+          0.0
+        ],
+        [
+          16.89552099758702,
+          7.541677944689373,
+          0.0
+        ]
+      ],
+      "topology": 102,
+      "neurons": 1000,
+      "contacts": 20796
+    },
+    {
+      "mapping": [
+        2,
+        1,
+        0
+      ],
+      "new": 1,
+      "key": 2,
+      "order": [
+        0,
+        1,
+        2
+      ],
+      "desired": [
+        2,
+        1,
+        1
+      ],
+      "queries": [
+        {
+          "key": 0,
+          "target": 2,
+          "old": 2,
+          "revised": false,
+          "spikes": [
+            0,
+            0,
+            12
+          ],
+          "dend": [
+            -68.28089904785156,
+            -68.49813842773438,
+            -62.64530944824219
+          ],
+          "pred": 2,
+          "correct": 1,
+          "dend_correct": 1
+        },
+        {
+          "key": 2,
+          "target": 1,
+          "old": 0,
+          "revised": true,
+          "spikes": [
+            0,
+            4,
+            0
+          ],
+          "dend": [
+            -68.05897521972656,
+            -65.72398376464844,
+            -68.74324035644531
+          ],
+          "pred": 1,
+          "correct": 1,
+          "dend_correct": 1
+        },
+        {
+          "key": 1,
+          "target": 1,
+          "old": 1,
+          "revised": false,
+          "spikes": [
+            0,
+            11,
+            0
+          ],
+          "dend": [
+            -67.39689636230469,
+            -62.186279296875,
+            -68.42228698730469
+          ],
+          "pred": 1,
+          "correct": 1,
+          "dend_correct": 1
+        }
+      ],
+      "mode": "overwrite",
+      "dep": 0.95,
+      "dt": 0.1,
+      "stochastic": false,
+      "delay": 100.0,
+      "revisions": 1,
+      "seed": 200,
+      "invalid": 0,
+      "finite": true,
+      "spikes": 563,
+      "arrivals": 14977,
+      "seconds": 4.211104267999872,
+      "fast_mean": [
+        [
+          2.9777012779574883e-06,
+          0.011323772715884963,
+          14.308413359160465
+        ],
+        [
+          0.010998847417224109,
+          14.703179543875688,
+          0.0
+        ],
+        [
+          0.8189335089702241,
+          7.541679670501706,
+          0.0
+        ]
+      ],
+      "topology": 102,
+      "neurons": 1000,
+      "contacts": 20796
+    }
+  ],
+  "equivalence": {
+    "False": {
+      "spike": true,
+      "v": true,
+      "ca": true,
+      "ko": true,
+      "fields": true,
+      "atp": true,
+      "glia": true,
+      "occupancy": true,
+      "ion_current": true,
+      "weights": true,
+      "initial": true,
+      "resource": true,
+      "util": true,
+      "peak": true,
+      "vmin": true,
+      "spcount": true,
+      "arrivals": true,
+      "success": true,
+      "release": true,
+      "invalid": true,
+      "gap_integral": true,
+      "glu_uptake": true,
+      "k_uptake": true,
+      "spine_ca": true,
+      "tag": true,
+      "release_trace": true,
+      "fast": true,
+      "dt": true,
+      "duration": true,
+      "sample_ms": true
+    },
+    "True": {
+      "spike": true,
+      "v": true,
+      "ca": true,
+      "ko": true,
+      "fields": true,
+      "atp": true,
+      "glia": true,
+      "occupancy": true,
+      "ion_current": true,
+      "weights": true,
+      "initial": true,
+      "resource": true,
+      "util": true,
+      "peak": true,
+      "vmin": true,
+      "spcount": true,
+      "arrivals": true,
+      "success": true,
+      "release": true,
+      "invalid": true,
+      "gap_integral": true,
+      "glu_uptake": true,
+      "k_uptake": true,
+      "spine_ca": true,
+      "tag": true,
+      "release_trace": true,
+      "fast": true,
+      "dt": true,
+      "duration": true,
+      "sample_ms": true
+    }
+  }
+}

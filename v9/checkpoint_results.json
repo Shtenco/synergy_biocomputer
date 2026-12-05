@@ -1,0 +1,1118 @@
+[
+  {
+    "topology": 205,
+    "mapping": [
+      2,
+      0,
+      1
+    ],
+    "changed_key": 1,
+    "new": 1,
+    "order": [
+      2,
+      1,
+      0
+    ],
+    "before": [
+      true,
+      true,
+      true
+    ],
+    "after": [
+      true,
+      true,
+      true
+    ],
+    "updated_correct": true,
+    "other_correct": 2,
+    "roundtrip_equal": true,
+    "raw": [
+      {
+        "pred": 2,
+        "spikes": [
+          15,
+          12,
+          20
+        ],
+        "invalid": 0,
+        "finite": true
+      },
+      {
+        "pred": 1,
+        "spikes": [
+          15,
+          19,
+          14
+        ],
+        "invalid": 0,
+        "finite": true
+      },
+      {
+        "pred": 1,
+        "spikes": [
+          15,
+          19,
+          13
+        ],
+        "invalid": 0,
+        "finite": true
+      }
+    ],
+    "invalid": 0,
+    "finite": true
+  },
+  {
+    "topology": 205,
+    "mapping": [
+      2,
+      0,
+      1
+    ],
+    "changed_key": 0,
+    "new": 1,
+    "order": [
+      1,
+      0,
+      2
+    ],
+    "before": [
+      true,
+      true,
+      true
+    ],
+    "after": [
+      true,
+      true,
+      true
+    ],
+    "updated_correct": true,
+    "other_correct": 2,
+    "roundtrip_equal": true,
+    "raw": [
+      {
+        "pred": 1,
+        "spikes": [
+          15,
+          19,
+          15
+        ],
+        "invalid": 0,
+        "finite": true
+      },
+      {
+        "pred": 0,
+        "spikes": [
+          19,
+          12,
+          14
+        ],
+        "invalid": 0,
+        "finite": true
+      },
+      {
+        "pred": 1,
+        "spikes": [
+          15,
+          19,
+          13
+        ],
+        "invalid": 0,
+        "finite": true
+      }
+    ],
+    "invalid": 0,
+    "finite": true
+  },
+  {
+    "topology": 205,
+    "mapping": [
+      0,
+      2,
+      1
+    ],
+    "changed_key": 2,
+    "new": 0,
+    "order": [
+      2,
+      1,
+      0
+    ],
+    "before": [
+      true,
+      true,
+      true
+    ],
+    "after": [
+      true,
+      true,
+      true
+    ],
+    "updated_correct": true,
+    "other_correct": 2,
+    "roundtrip_equal": true,
+    "raw": [
+      {
+        "pred": 0,
+        "spikes": [
+          19,
+          12,
+          13
+        ],
+        "invalid": 0,
+        "finite": true
+      },
+      {
+        "pred": 2,
+        "spikes": [
+          15,
+          12,
+          20
+        ],
+        "invalid": 0,
+        "finite": true
+      },
+      {
+        "pred": 0,
+        "spikes": [
+          20,
+          13,
+          13
+        ],
+        "invalid": 0,
+        "finite": true
+      }
+    ],
+    "invalid": 0,
+    "finite": true
+  },
+  {
+    "topology": 205,
+    "mapping": [
+      2,
+      1,
+      0
+    ],
+    "changed_key": 2,
+    "new": 1,
+    "order": [
+      1,
+      0,
+      2
+    ],
+    "before": [
+      true,
+      true,
+      true
+    ],
+    "after": [
+      true,
+      true,
+      true
+    ],
+    "updated_correct": true,
+    "other_correct": 2,
+    "roundtrip_equal": true,
+    "raw": [
+      {
+        "pred": 2,
+        "spikes": [
+          15,
+          12,
+          20
+        ],
+        "invalid": 0,
+        "finite": true
+      },
+      {
+        "pred": 1,
+        "spikes": [
+          14,
+          19,
+          14
+        ],
+        "invalid": 0,
+        "finite": true
+      },
+      {
+        "pred": 1,
+        "spikes": [
+          15,
+          19,
+          13
+        ],
+        "invalid": 0,
+        "finite": true
+      }
+    ],
+    "invalid": 0,
+    "finite": true
+  },
+  {
+    "topology": 205,
+    "mapping": [
+      0,
+      2,
+      1
+    ],
+    "changed_key": 0,
+    "new": 1,
+    "order": [
+      2,
+      0,
+      1
+    ],
+    "before": [
+      true,
+      true,
+      true
+    ],
+    "after": [
+      true,
+      true,
+      true
+    ],
+    "updated_correct": true,
+    "other_correct": 2,
+    "roundtrip_equal": true,
+    "raw": [
+      {
+        "pred": 1,
+        "spikes": [
+          16,
+          20,
+          13
+        ],
+        "invalid": 0,
+        "finite": true
+      },
+      {
+        "pred": 2,
+        "spikes": [
+          15,
+          12,
+          20
+        ],
+        "invalid": 0,
+        "finite": true
+      },
+      {
+        "pred": 1,
+        "spikes": [
+          15,
+          19,
+          13
+        ],
+        "invalid": 0,
+        "finite": true
+      }
+    ],
+    "invalid": 0,
+    "finite": true
+  },
+  {
+    "topology": 205,
+    "mapping": [
+      1,
+      0,
+      2
+    ],
+    "changed_key": 1,
+    "new": 1,
+    "order": [
+      1,
+      2,
+      0
+    ],
+    "before": [
+      true,
+      true,
+      true
+    ],
+    "after": [
+      true,
+      true,
+      true
+    ],
+    "updated_correct": true,
+    "other_correct": 2,
+    "roundtrip_equal": true,
+    "raw": [
+      {
+        "pred": 1,
+        "spikes": [
+          15,
+          19,
+          13
+        ],
+        "invalid": 0,
+        "finite": true
+      },
+      {
+        "pred": 1,
+        "spikes": [
+          15,
+          19,
+          14
+        ],
+        "invalid": 0,
+        "finite": true
+      },
+      {
+        "pred": 2,
+        "spikes": [
+          15,
+          12,
+          20
+        ],
+        "invalid": 0,
+        "finite": true
+      }
+    ],
+    "invalid": 0,
+    "finite": true
+  },
+  {
+    "topology": 206,
+    "mapping": [
+      2,
+      0,
+      1
+    ],
+    "changed_key": 0,
+    "new": 1,
+    "order": [
+      1,
+      0,
+      2
+    ],
+    "before": [
+      true,
+      true,
+      true
+    ],
+    "after": [
+      true,
+      true,
+      true
+    ],
+    "updated_correct": true,
+    "other_correct": 2,
+    "roundtrip_equal": true,
+    "raw": [
+      {
+        "pred": 1,
+        "spikes": [
+          13,
+          21,
+          13
+        ],
+        "invalid": 0,
+        "finite": true
+      },
+      {
+        "pred": 0,
+        "spikes": [
+          19,
+          16,
+          14
+        ],
+        "invalid": 0,
+        "finite": true
+      },
+      {
+        "pred": 1,
+        "spikes": [
+          12,
+          21,
+          13
+        ],
+        "invalid": 0,
+        "finite": true
+      }
+    ],
+    "invalid": 0,
+    "finite": true
+  },
+  {
+    "topology": 206,
+    "mapping": [
+      0,
+      1,
+      2
+    ],
+    "changed_key": 0,
+    "new": 1,
+    "order": [
+      1,
+      2,
+      0
+    ],
+    "before": [
+      true,
+      true,
+      true
+    ],
+    "after": [
+      true,
+      true,
+      true
+    ],
+    "updated_correct": true,
+    "other_correct": 2,
+    "roundtrip_equal": true,
+    "raw": [
+      {
+        "pred": 1,
+        "spikes": [
+          14,
+          21,
+          13
+        ],
+        "invalid": 0,
+        "finite": true
+      },
+      {
+        "pred": 1,
+        "spikes": [
+          14,
+          21,
+          14
+        ],
+        "invalid": 0,
+        "finite": true
+      },
+      {
+        "pred": 2,
+        "spikes": [
+          12,
+          14,
+          21
+        ],
+        "invalid": 0,
+        "finite": true
+      }
+    ],
+    "invalid": 0,
+    "finite": true
+  },
+  {
+    "topology": 206,
+    "mapping": [
+      2,
+      1,
+      0
+    ],
+    "changed_key": 2,
+    "new": 2,
+    "order": [
+      2,
+      1,
+      0
+    ],
+    "before": [
+      true,
+      true,
+      true
+    ],
+    "after": [
+      true,
+      true,
+      true
+    ],
+    "updated_correct": true,
+    "other_correct": 2,
+    "roundtrip_equal": true,
+    "raw": [
+      {
+        "pred": 2,
+        "spikes": [
+          13,
+          15,
+          21
+        ],
+        "invalid": 0,
+        "finite": true
+      },
+      {
+        "pred": 1,
+        "spikes": [
+          14,
+          21,
+          14
+        ],
+        "invalid": 0,
+        "finite": true
+      },
+      {
+        "pred": 2,
+        "spikes": [
+          13,
+          14,
+          22
+        ],
+        "invalid": 0,
+        "finite": true
+      }
+    ],
+    "invalid": 0,
+    "finite": true
+  },
+  {
+    "topology": 206,
+    "mapping": [
+      0,
+      1,
+      2
+    ],
+    "changed_key": 0,
+    "new": 2,
+    "order": [
+      0,
+      1,
+      2
+    ],
+    "before": [
+      true,
+      true,
+      true
+    ],
+    "after": [
+      true,
+      true,
+      true
+    ],
+    "updated_correct": true,
+    "other_correct": 2,
+    "roundtrip_equal": true,
+    "raw": [
+      {
+        "pred": 2,
+        "spikes": [
+          14,
+          15,
+          21
+        ],
+        "invalid": 0,
+        "finite": true
+      },
+      {
+        "pred": 1,
+        "spikes": [
+          14,
+          21,
+          14
+        ],
+        "invalid": 0,
+        "finite": true
+      },
+      {
+        "pred": 2,
+        "spikes": [
+          12,
+          14,
+          21
+        ],
+        "invalid": 0,
+        "finite": true
+      }
+    ],
+    "invalid": 0,
+    "finite": true
+  },
+  {
+    "topology": 206,
+    "mapping": [
+      1,
+      0,
+      2
+    ],
+    "changed_key": 2,
+    "new": 0,
+    "order": [
+      0,
+      2,
+      1
+    ],
+    "before": [
+      true,
+      true,
+      true
+    ],
+    "after": [
+      true,
+      true,
+      true
+    ],
+    "updated_correct": true,
+    "other_correct": 2,
+    "roundtrip_equal": true,
+    "raw": [
+      {
+        "pred": 1,
+        "spikes": [
+          13,
+          22,
+          13
+        ],
+        "invalid": 0,
+        "finite": true
+      },
+      {
+        "pred": 0,
+        "spikes": [
+          19,
+          16,
+          14
+        ],
+        "invalid": 0,
+        "finite": true
+      },
+      {
+        "pred": 0,
+        "spikes": [
+          19,
+          15,
+          15
+        ],
+        "invalid": 0,
+        "finite": true
+      }
+    ],
+    "invalid": 0,
+    "finite": true
+  },
+  {
+    "topology": 206,
+    "mapping": [
+      0,
+      2,
+      1
+    ],
+    "changed_key": 0,
+    "new": 2,
+    "order": [
+      2,
+      1,
+      0
+    ],
+    "before": [
+      true,
+      true,
+      true
+    ],
+    "after": [
+      true,
+      true,
+      true
+    ],
+    "updated_correct": true,
+    "other_correct": 2,
+    "roundtrip_equal": true,
+    "raw": [
+      {
+        "pred": 2,
+        "spikes": [
+          14,
+          15,
+          21
+        ],
+        "invalid": 0,
+        "finite": true
+      },
+      {
+        "pred": 2,
+        "spikes": [
+          14,
+          16,
+          21
+        ],
+        "invalid": 0,
+        "finite": true
+      },
+      {
+        "pred": 1,
+        "spikes": [
+          12,
+          21,
+          13
+        ],
+        "invalid": 0,
+        "finite": true
+      }
+    ],
+    "invalid": 0,
+    "finite": true
+  },
+  {
+    "topology": 207,
+    "mapping": [
+      2,
+      0,
+      1
+    ],
+    "changed_key": 1,
+    "new": 2,
+    "order": [
+      0,
+      1,
+      2
+    ],
+    "before": [
+      true,
+      true,
+      true
+    ],
+    "after": [
+      true,
+      true,
+      true
+    ],
+    "updated_correct": true,
+    "other_correct": 2,
+    "roundtrip_equal": true,
+    "raw": [
+      {
+        "pred": 2,
+        "spikes": [
+          14,
+          16,
+          21
+        ],
+        "invalid": 0,
+        "finite": true
+      },
+      {
+        "pred": 2,
+        "spikes": [
+          15,
+          16,
+          21
+        ],
+        "invalid": 0,
+        "finite": true
+      },
+      {
+        "pred": 1,
+        "spikes": [
+          14,
+          21,
+          14
+        ],
+        "invalid": 0,
+        "finite": true
+      }
+    ],
+    "invalid": 0,
+    "finite": true
+  },
+  {
+    "topology": 207,
+    "mapping": [
+      1,
+      2,
+      0
+    ],
+    "changed_key": 1,
+    "new": 1,
+    "order": [
+      1,
+      0,
+      2
+    ],
+    "before": [
+      true,
+      true,
+      true
+    ],
+    "after": [
+      true,
+      true,
+      true
+    ],
+    "updated_correct": true,
+    "other_correct": 2,
+    "roundtrip_equal": true,
+    "raw": [
+      {
+        "pred": 1,
+        "spikes": [
+          14,
+          21,
+          15
+        ],
+        "invalid": 0,
+        "finite": true
+      },
+      {
+        "pred": 1,
+        "spikes": [
+          15,
+          21,
+          18
+        ],
+        "invalid": 0,
+        "finite": true
+      },
+      {
+        "pred": 0,
+        "spikes": [
+          20,
+          16,
+          14
+        ],
+        "invalid": 0,
+        "finite": true
+      }
+    ],
+    "invalid": 0,
+    "finite": true
+  },
+  {
+    "topology": 207,
+    "mapping": [
+      0,
+      2,
+      1
+    ],
+    "changed_key": 0,
+    "new": 1,
+    "order": [
+      2,
+      0,
+      1
+    ],
+    "before": [
+      true,
+      true,
+      true
+    ],
+    "after": [
+      true,
+      true,
+      true
+    ],
+    "updated_correct": true,
+    "other_correct": 2,
+    "roundtrip_equal": true,
+    "raw": [
+      {
+        "pred": 1,
+        "spikes": [
+          16,
+          22,
+          15
+        ],
+        "invalid": 0,
+        "finite": true
+      },
+      {
+        "pred": 2,
+        "spikes": [
+          15,
+          16,
+          21
+        ],
+        "invalid": 0,
+        "finite": true
+      },
+      {
+        "pred": 1,
+        "spikes": [
+          14,
+          21,
+          14
+        ],
+        "invalid": 0,
+        "finite": true
+      }
+    ],
+    "invalid": 0,
+    "finite": true
+  },
+  {
+    "topology": 207,
+    "mapping": [
+      2,
+      0,
+      1
+    ],
+    "changed_key": 2,
+    "new": 2,
+    "order": [
+      0,
+      1,
+      2
+    ],
+    "before": [
+      true,
+      true,
+      true
+    ],
+    "after": [
+      true,
+      true,
+      true
+    ],
+    "updated_correct": true,
+    "other_correct": 2,
+    "roundtrip_equal": true,
+    "raw": [
+      {
+        "pred": 2,
+        "spikes": [
+          14,
+          16,
+          21
+        ],
+        "invalid": 0,
+        "finite": true
+      },
+      {
+        "pred": 0,
+        "spikes": [
+          20,
+          16,
+          16
+        ],
+        "invalid": 0,
+        "finite": true
+      },
+      {
+        "pred": 2,
+        "spikes": [
+          14,
+          16,
+          20
+        ],
+        "invalid": 0,
+        "finite": true
+      }
+    ],
+    "invalid": 0,
+    "finite": true
+  },
+  {
+    "topology": 207,
+    "mapping": [
+      0,
+      2,
+      1
+    ],
+    "changed_key": 2,
+    "new": 2,
+    "order": [
+      0,
+      1,
+      2
+    ],
+    "before": [
+      true,
+      true,
+      true
+    ],
+    "after": [
+      true,
+      true,
+      true
+    ],
+    "updated_correct": true,
+    "other_correct": 2,
+    "roundtrip_equal": true,
+    "raw": [
+      {
+        "pred": 0,
+        "spikes": [
+          20,
+          16,
+          15
+        ],
+        "invalid": 0,
+        "finite": true
+      },
+      {
+        "pred": 2,
+        "spikes": [
+          15,
+          16,
+          21
+        ],
+        "invalid": 0,
+        "finite": true
+      },
+      {
+        "pred": 2,
+        "spikes": [
+          14,
+          16,
+          20
+        ],
+        "invalid": 0,
+        "finite": true
+      }
+    ],
+    "invalid": 0,
+    "finite": true
+  },
+  {
+    "topology": 207,
+    "mapping": [
+      1,
+      0,
+      2
+    ],
+    "changed_key": 0,
+    "new": 2,
+    "order": [
+      0,
+      1,
+      2
+    ],
+    "before": [
+      true,
+      true,
+      true
+    ],
+    "after": [
+      true,
+      true,
+      true
+    ],
+    "updated_correct": true,
+    "other_correct": 2,
+    "roundtrip_equal": true,
+    "raw": [
+      {
+        "pred": 2,
+        "spikes": [
+          14,
+          16,
+          21
+        ],
+        "invalid": 0,
+        "finite": true
+      },
+      {
+        "pred": 0,
+        "spikes": [
+          20,
+          16,
+          16
+        ],
+        "invalid": 0,
+        "finite": true
+      },
+      {
+        "pred": 2,
+        "spikes": [
+          14,
+          16,
+          20
+        ],
+        "invalid": 0,
+        "finite": true
+      }
+    ],
+    "invalid": 0,
+    "finite": true
+  }
+]
