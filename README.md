@@ -7,4 +7,6 @@ Research project: APEX BIO — conductance-based cortical microcircuits and loca
 - [V4–V6: reduced-cell learning and benchmark protocols](v4/run.py).
 - [V7: specialized predictive architecture, experiments, limitations and reproducibility](v7/README.md).
 
+- [V8: local fast synaptic binding in full biophysical circuits, experiments and reproducibility](v8/README.md).
+
 These are computational prototypes, not validated digital human brains or superintelligence.
