@@ -1,0 +1,131 @@
+{
+  "neurons": 100,
+  "compartments": 500,
+  "contacts": 2089,
+  "duration_per_token_ms": 35,
+  "before": {
+    "accuracy": 0.2,
+    "perplexity": 48.999999999999034,
+    "targets": 320
+  },
+  "after": {
+    "accuracy": 0.496875,
+    "perplexity": 3.4629029688876063,
+    "targets": 320
+  },
+  "curve": [
+    {
+      "train": {
+        "accuracy": 0.40625,
+        "perplexity": 8.088705645989318,
+        "targets": 960
+      },
+      "validation": {
+        "accuracy": 0.440625,
+        "perplexity": 5.173678543205906,
+        "targets": 320
+      }
+    },
+    {
+      "train": {
+        "accuracy": 0.48333333333333334,
+        "perplexity": 4.398770128785752,
+        "targets": 960
+      },
+      "validation": {
+        "accuracy": 0.459375,
+        "perplexity": 4.654427819792172,
+        "targets": 320
+      }
+    },
+    {
+      "train": {
+        "accuracy": 0.5,
+        "perplexity": 3.774212746641916,
+        "targets": 960
+      },
+      "validation": {
+        "accuracy": 0.521875,
+        "perplexity": 3.8701865233812454,
+        "targets": 320
+      }
+    },
+    {
+      "train": {
+        "accuracy": 0.5197916666666667,
+        "perplexity": 3.404211699453574,
+        "targets": 960
+      },
+      "validation": {
+        "accuracy": 0.478125,
+        "perplexity": 3.9989335336596996,
+        "targets": 320
+      }
+    },
+    {
+      "train": {
+        "accuracy": 0.5145833333333333,
+        "perplexity": 3.2616529312808122,
+        "targets": 960
+      },
+      "validation": {
+        "accuracy": 0.559375,
+        "perplexity": 3.3814910490696746,
+        "targets": 320
+      }
+    },
+    {
+      "train": {
+        "accuracy": 0.5572916666666666,
+        "perplexity": 3.046699152929464,
+        "targets": 960
+      },
+      "validation": {
+        "accuracy": 0.5,
+        "perplexity": 3.4098164479121476,
+        "targets": 320
+      }
+    }
+  ],
+  "splits": {
+    "0": {
+      "tokens": 960,
+      "spikes": 22868,
+      "invalid": 0
+    },
+    "1": {
+      "tokens": 320,
+      "spikes": 7526,
+      "invalid": 0
+    },
+    "2": {
+      "tokens": 320,
+      "spikes": 7534,
+      "invalid": 0
+    }
+  },
+  "changed_recurrent_contacts": 445,
+  "baselines": {
+    "1": {
+      "accuracy": 0.2,
+      "perplexity": 25.29304271780104,
+      "targets": 320
+    },
+    "2": {
+      "accuracy": 0.484375,
+      "perplexity": 2.9069967126751726,
+      "targets": 320
+    },
+    "3": {
+      "accuracy": 0.575,
+      "perplexity": 2.5498852501851763,
+      "targets": 320
+    },
+    "4": {
+      "accuracy": 0.621875,
+      "perplexity": 2.4992309886462962,
+      "targets": 320
+    }
+  },
+  "seconds": 34.22227181400001
+}

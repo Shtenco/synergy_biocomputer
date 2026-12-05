@@ -1,0 +1,2072 @@
+[
+  {
+    "task": "v4",
+    "seed": 42,
+    "reduced_cells": 100,
+    "splits": [
+      96,
+      32,
+      32
+    ],
+    "synapses": {
+      "sensory": 272,
+      "phonological": 318,
+      "lexical": 346,
+      "semantic": 450,
+      "hippocampus": 807,
+      "prefrontal": 489,
+      "cerebellum": 2167,
+      "neural": 1301
+    },
+    "results": [
+      {
+        "full": {
+          "accuracy": 0.684375,
+          "perplexity": 2.489316789244004,
+          "correct": 219,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null,
+          "routes": {
+            "sensory": 116,
+            "prefrontal": 320,
+            "neural": 214,
+            "semantic": 63,
+            "cerebellum": 160,
+            "hippocampus": 82,
+            "phonological": 5
+          }
+        },
+        "uniform": {
+          "accuracy": 0.678125,
+          "perplexity": 3.1786112760389336,
+          "correct": 217,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null,
+          "routes": {
+            "sensory": 320,
+            "lexical": 320,
+            "semantic": 320,
+            "hippocampus": 320,
+            "prefrontal": 320,
+            "cerebellum": 320,
+            "neural": 320,
+            "phonological": 288
+          }
+        },
+        "no_memory": {
+          "accuracy": 0.678125,
+          "perplexity": 2.770019330418099,
+          "correct": 217,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null,
+          "routes": {
+            "sensory": 264,
+            "lexical": 235,
+            "cerebellum": 305,
+            "phonological": 156
+          }
+        },
+        "no_neural": {
+          "accuracy": 0.684375,
+          "perplexity": 2.356365090587241,
+          "correct": 219,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null,
+          "routes": {
+            "sensory": 163,
+            "hippocampus": 133,
+            "prefrontal": 320,
+            "semantic": 123,
+            "cerebellum": 162,
+            "lexical": 38,
+            "phonological": 21
+          }
+        },
+        "neural_only": {
+          "accuracy": 0.421875,
+          "perplexity": 7.720852384689869,
+          "correct": 135,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null,
+          "routes": {
+            "neural": 320
+          }
+        },
+        "cerebellum": {
+          "accuracy": 0.671875,
+          "perplexity": 2.684741529304684,
+          "correct": 215,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null,
+          "routes": {
+            "cerebellum": 320
+          }
+        },
+        "no_hippocampus": {
+          "accuracy": 0.684375,
+          "perplexity": 2.51070493037907,
+          "correct": 219,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null,
+          "routes": {
+            "sensory": 116,
+            "prefrontal": 320,
+            "neural": 227,
+            "semantic": 127,
+            "cerebellum": 165,
+            "phonological": 5
+          }
+        },
+        "no_semantic": {
+          "accuracy": 0.684375,
+          "perplexity": 2.5076329684427954,
+          "correct": 219,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null,
+          "routes": {
+            "sensory": 128,
+            "prefrontal": 320,
+            "neural": 227,
+            "hippocampus": 104,
+            "phonological": 16,
+            "cerebellum": 165
+          }
+        },
+        "no_prefrontal": {
+          "accuracy": 0.675,
+          "perplexity": 3.0083888572143027,
+          "correct": 216,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null,
+          "routes": {
+            "sensory": 164,
+            "hippocampus": 133,
+            "neural": 227,
+            "semantic": 196,
+            "phonological": 32,
+            "cerebellum": 170,
+            "lexical": 38
+          }
+        },
+        "no_prefix": {
+          "accuracy": 0.684375,
+          "perplexity": 2.526946823618012,
+          "correct": 219,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null,
+          "routes": {
+            "sensory": 168,
+            "prefrontal": 320,
+            "neural": 227,
+            "phonological": 19,
+            "cerebellum": 178,
+            "lexical": 48
+          }
+        },
+        "ngram2": {
+          "accuracy": 0.4875,
+          "perplexity": 2.691240722315475,
+          "correct": 156,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null
+        },
+        "ngram4": {
+          "accuracy": 0.625,
+          "perplexity": 2.3248991133962327,
+          "correct": 200,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null
+        },
+        "ngram6": {
+          "accuracy": 0.675,
+          "perplexity": 2.239904242409984,
+          "correct": 216,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null
+        },
+        "ngram9": {
+          "accuracy": 0.675,
+          "perplexity": 2.2360959861837486,
+          "correct": 216,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null
+        }
+      }
+    ],
+    "generation": "днём белка нашла ягоду . потом она спряталась ."
+  },
+  {
+    "task": "v4",
+    "seed": 42,
+    "reduced_cells": 1000,
+    "splits": [
+      96,
+      32,
+      32
+    ],
+    "synapses": {
+      "sensory": 272,
+      "phonological": 318,
+      "lexical": 346,
+      "semantic": 450,
+      "hippocampus": 807,
+      "prefrontal": 489,
+      "cerebellum": 2167,
+      "neural": 2293
+    },
+    "results": [
+      {
+        "full": {
+          "accuracy": 0.684375,
+          "perplexity": 2.53511624066706,
+          "correct": 219,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null,
+          "routes": {
+            "sensory": 111,
+            "prefrontal": 320,
+            "neural": 243,
+            "semantic": 42,
+            "cerebellum": 160,
+            "hippocampus": 80,
+            "phonological": 4
+          }
+        },
+        "uniform": {
+          "accuracy": 0.678125,
+          "perplexity": 3.25877279461864,
+          "correct": 217,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null,
+          "routes": {
+            "sensory": 320,
+            "lexical": 320,
+            "semantic": 320,
+            "hippocampus": 320,
+            "prefrontal": 320,
+            "cerebellum": 320,
+            "neural": 320,
+            "phonological": 288
+          }
+        },
+        "no_memory": {
+          "accuracy": 0.678125,
+          "perplexity": 2.770019330418099,
+          "correct": 217,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null,
+          "routes": {
+            "sensory": 264,
+            "lexical": 235,
+            "cerebellum": 305,
+            "phonological": 156
+          }
+        },
+        "no_neural": {
+          "accuracy": 0.684375,
+          "perplexity": 2.356365090587241,
+          "correct": 219,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null,
+          "routes": {
+            "sensory": 163,
+            "hippocampus": 133,
+            "prefrontal": 320,
+            "semantic": 123,
+            "cerebellum": 162,
+            "lexical": 38,
+            "phonological": 21
+          }
+        },
+        "neural_only": {
+          "accuracy": 0.471875,
+          "perplexity": 6.207314947176951,
+          "correct": 151,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null,
+          "routes": {
+            "neural": 320
+          }
+        },
+        "cerebellum": {
+          "accuracy": 0.671875,
+          "perplexity": 2.684741529304684,
+          "correct": 215,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null,
+          "routes": {
+            "cerebellum": 320
+          }
+        },
+        "no_hippocampus": {
+          "accuracy": 0.684375,
+          "perplexity": 2.554556674925955,
+          "correct": 219,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null,
+          "routes": {
+            "sensory": 111,
+            "prefrontal": 320,
+            "neural": 275,
+            "semantic": 87,
+            "cerebellum": 163,
+            "phonological": 4
+          }
+        },
+        "no_semantic": {
+          "accuracy": 0.684375,
+          "perplexity": 2.5426527638281513,
+          "correct": 219,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null,
+          "routes": {
+            "sensory": 128,
+            "prefrontal": 320,
+            "neural": 243,
+            "hippocampus": 100,
+            "cerebellum": 165,
+            "phonological": 4
+          }
+        },
+        "no_prefrontal": {
+          "accuracy": 0.6625,
+          "perplexity": 3.164825230946004,
+          "correct": 212,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null,
+          "routes": {
+            "sensory": 164,
+            "hippocampus": 133,
+            "neural": 283,
+            "semantic": 155,
+            "cerebellum": 166,
+            "lexical": 38,
+            "phonological": 21
+          }
+        },
+        "no_prefix": {
+          "accuracy": 0.684375,
+          "perplexity": 2.5682892310696555,
+          "correct": 219,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null,
+          "routes": {
+            "sensory": 166,
+            "prefrontal": 320,
+            "neural": 275,
+            "cerebellum": 176,
+            "lexical": 16,
+            "phonological": 7
+          }
+        },
+        "ngram2": {
+          "accuracy": 0.4875,
+          "perplexity": 2.691240722315475,
+          "correct": 156,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null
+        },
+        "ngram4": {
+          "accuracy": 0.625,
+          "perplexity": 2.3248991133962327,
+          "correct": 200,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null
+        },
+        "ngram6": {
+          "accuracy": 0.675,
+          "perplexity": 2.239904242409984,
+          "correct": 216,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null
+        },
+        "ngram9": {
+          "accuracy": 0.675,
+          "perplexity": 2.2360959861837486,
+          "correct": 216,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null
+        }
+      }
+    ],
+    "generation": "днём белка нашла ягоду . потом она спряталась ."
+  },
+  {
+    "task": "v4",
+    "seed": 42,
+    "reduced_cells": 10000,
+    "splits": [
+      96,
+      32,
+      32
+    ],
+    "synapses": {
+      "sensory": 272,
+      "phonological": 318,
+      "lexical": 346,
+      "semantic": 450,
+      "hippocampus": 807,
+      "prefrontal": 489,
+      "cerebellum": 2167,
+      "neural": 2992
+    },
+    "results": [
+      {
+        "full": {
+          "accuracy": 0.684375,
+          "perplexity": 2.555053179501087,
+          "correct": 219,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null,
+          "routes": {
+            "sensory": 104,
+            "prefrontal": 320,
+            "neural": 251,
+            "semantic": 42,
+            "cerebellum": 159,
+            "hippocampus": 80,
+            "phonological": 4
+          }
+        },
+        "uniform": {
+          "accuracy": 0.675,
+          "perplexity": 3.3226769868979438,
+          "correct": 216,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null,
+          "routes": {
+            "sensory": 320,
+            "lexical": 320,
+            "semantic": 320,
+            "hippocampus": 320,
+            "prefrontal": 320,
+            "cerebellum": 320,
+            "neural": 320,
+            "phonological": 288
+          }
+        },
+        "no_memory": {
+          "accuracy": 0.678125,
+          "perplexity": 2.770019330418099,
+          "correct": 217,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null,
+          "routes": {
+            "sensory": 264,
+            "lexical": 235,
+            "cerebellum": 305,
+            "phonological": 156
+          }
+        },
+        "no_neural": {
+          "accuracy": 0.684375,
+          "perplexity": 2.356365090587241,
+          "correct": 219,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null,
+          "routes": {
+            "sensory": 163,
+            "hippocampus": 133,
+            "prefrontal": 320,
+            "semantic": 123,
+            "cerebellum": 162,
+            "lexical": 38,
+            "phonological": 21
+          }
+        },
+        "neural_only": {
+          "accuracy": 0.4375,
+          "perplexity": 7.242386787984489,
+          "correct": 140,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null,
+          "routes": {
+            "neural": 320
+          }
+        },
+        "cerebellum": {
+          "accuracy": 0.671875,
+          "perplexity": 2.684741529304684,
+          "correct": 215,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null,
+          "routes": {
+            "cerebellum": 320
+          }
+        },
+        "no_hippocampus": {
+          "accuracy": 0.684375,
+          "perplexity": 2.567993265734652,
+          "correct": 219,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null,
+          "routes": {
+            "sensory": 104,
+            "prefrontal": 320,
+            "neural": 252,
+            "semantic": 118,
+            "cerebellum": 162,
+            "phonological": 4
+          }
+        },
+        "no_semantic": {
+          "accuracy": 0.684375,
+          "perplexity": 2.563337923730126,
+          "correct": 219,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null,
+          "routes": {
+            "sensory": 121,
+            "prefrontal": 320,
+            "neural": 251,
+            "hippocampus": 100,
+            "cerebellum": 164,
+            "phonological": 4
+          }
+        },
+        "no_prefrontal": {
+          "accuracy": 0.665625,
+          "perplexity": 3.196554019629827,
+          "correct": 213,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null,
+          "routes": {
+            "sensory": 164,
+            "hippocampus": 133,
+            "neural": 252,
+            "semantic": 186,
+            "cerebellum": 166,
+            "lexical": 38,
+            "phonological": 21
+          }
+        },
+        "no_prefix": {
+          "accuracy": 0.684375,
+          "perplexity": 2.5899995325235095,
+          "correct": 219,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null,
+          "routes": {
+            "sensory": 159,
+            "prefrontal": 320,
+            "neural": 283,
+            "cerebellum": 175,
+            "lexical": 16,
+            "phonological": 7
+          }
+        },
+        "ngram2": {
+          "accuracy": 0.4875,
+          "perplexity": 2.691240722315475,
+          "correct": 156,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null
+        },
+        "ngram4": {
+          "accuracy": 0.625,
+          "perplexity": 2.3248991133962327,
+          "correct": 200,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null
+        },
+        "ngram6": {
+          "accuracy": 0.675,
+          "perplexity": 2.239904242409984,
+          "correct": 216,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null
+        },
+        "ngram9": {
+          "accuracy": 0.675,
+          "perplexity": 2.2360959861837486,
+          "correct": 216,
+          "targets": 320,
+          "critical_accuracy": null,
+          "critical_correct": 0,
+          "critical_targets": 0,
+          "critical_perplexity": null
+        }
+      }
+    ],
+    "generation": "днём белка нашла ягоду . потом она спряталась ."
+  },
+  {
+    "task": "delay",
+    "seed": 42,
+    "reduced_cells": 100,
+    "splits": [
+      240,
+      80,
+      160,
+      160
+    ],
+    "synapses": {
+      "sensory": 876,
+      "phonological": 808,
+      "lexical": 1789,
+      "semantic": 2090,
+      "hippocampus": 4228,
+      "prefrontal": 3382,
+      "cerebellum": 9559,
+      "neural": 1206
+    },
+    "results": [
+      {
+        "full": {
+          "accuracy": 0.315136476426799,
+          "perplexity": 10.138013281706607,
+          "correct": 508,
+          "targets": 1612,
+          "critical_accuracy": 1.0,
+          "critical_correct": 160,
+          "critical_targets": 160,
+          "critical_perplexity": 1.7954380309026563,
+          "routes": {
+            "sensory": 953,
+            "hippocampus": 320,
+            "neural": 1329,
+            "phonological": 1452,
+            "prefrontal": 507,
+            "semantic": 274,
+            "cerebellum": 1
+          }
+        },
+        "uniform": {
+          "accuracy": 0.3176178660049628,
+          "perplexity": 10.537905203415908,
+          "correct": 512,
+          "targets": 1612,
+          "critical_accuracy": 1.0,
+          "critical_correct": 160,
+          "critical_targets": 160,
+          "critical_perplexity": 2.225459757571385,
+          "routes": {
+            "sensory": 1612,
+            "lexical": 1612,
+            "semantic": 1612,
+            "hippocampus": 1612,
+            "prefrontal": 1612,
+            "cerebellum": 1612,
+            "neural": 1612,
+            "phonological": 1452
+          }
+        },
+        "no_memory": {
+          "accuracy": 0.26240694789081886,
+          "perplexity": 10.298195343798714,
+          "correct": 423,
+          "targets": 1612,
+          "critical_accuracy": 0.5,
+          "critical_correct": 80,
+          "critical_targets": 160,
+          "critical_perplexity": 2.2172073778894585,
+          "routes": {
+            "sensory": 1471,
+            "lexical": 1135,
+            "cerebellum": 778,
+            "phonological": 1452
+          }
+        },
+        "no_neural": {
+          "accuracy": 0.315136476426799,
+          "perplexity": 9.847168802909385,
+          "correct": 508,
+          "targets": 1612,
+          "critical_accuracy": 1.0,
+          "critical_correct": 160,
+          "critical_targets": 160,
+          "critical_perplexity": 1.7075423924571989,
+          "routes": {
+            "sensory": 1285,
+            "semantic": 740,
+            "hippocampus": 400,
+            "phonological": 1452,
+            "prefrontal": 933,
+            "cerebellum": 26
+          }
+        },
+        "neural_only": {
+          "accuracy": 0.19851116625310175,
+          "perplexity": 14.792134475059486,
+          "correct": 320,
+          "targets": 1612,
+          "critical_accuracy": 0.15625,
+          "critical_correct": 25,
+          "critical_targets": 160,
+          "critical_perplexity": 8.804287630825598,
+          "routes": {
+            "neural": 1612
+          }
+        },
+        "cerebellum": {
+          "accuracy": 0.22146401985111663,
+          "perplexity": 12.141170879262733,
+          "correct": 357,
+          "targets": 1612,
+          "critical_accuracy": 0.43125,
+          "critical_correct": 69,
+          "critical_targets": 160,
+          "critical_perplexity": 2.162403598883081,
+          "routes": {
+            "cerebellum": 1612
+          }
+        },
+        "no_hippocampus": {
+          "accuracy": 0.2990074441687345,
+          "perplexity": 10.43467011347437,
+          "correct": 482,
+          "targets": 1612,
+          "critical_accuracy": 0.8375,
+          "critical_correct": 134,
+          "critical_targets": 160,
+          "critical_perplexity": 2.3937045523553597,
+          "routes": {
+            "sensory": 953,
+            "semantic": 434,
+            "neural": 1389,
+            "phonological": 1452,
+            "prefrontal": 607,
+            "cerebellum": 1
+          }
+        },
+        "no_semantic": {
+          "accuracy": 0.315136476426799,
+          "perplexity": 10.152270702796837,
+          "correct": 508,
+          "targets": 1612,
+          "critical_accuracy": 1.0,
+          "critical_correct": 160,
+          "critical_targets": 160,
+          "critical_perplexity": 1.7954380309026563,
+          "routes": {
+            "sensory": 1073,
+            "hippocampus": 320,
+            "neural": 1329,
+            "phonological": 1452,
+            "prefrontal": 581,
+            "lexical": 78,
+            "cerebellum": 3
+          }
+        },
+        "no_prefrontal": {
+          "accuracy": 0.315136476426799,
+          "perplexity": 10.219767179996857,
+          "correct": 508,
+          "targets": 1612,
+          "critical_accuracy": 1.0,
+          "critical_correct": 160,
+          "critical_targets": 160,
+          "critical_perplexity": 1.845154672238323,
+          "routes": {
+            "sensory": 1164,
+            "hippocampus": 320,
+            "neural": 1452,
+            "phonological": 1452,
+            "semantic": 367,
+            "lexical": 78,
+            "cerebellum": 3
+          }
+        },
+        "no_prefix": {
+          "accuracy": 0.2990074441687345,
+          "perplexity": 10.478854915782513,
+          "correct": 482,
+          "targets": 1612,
+          "critical_accuracy": 0.8375,
+          "critical_correct": 134,
+          "critical_targets": 160,
+          "critical_perplexity": 2.3937045523553597,
+          "routes": {
+            "sensory": 1073,
+            "prefrontal": 841,
+            "neural": 1389,
+            "phonological": 1452,
+            "lexical": 78,
+            "cerebellum": 3
+          }
+        },
+        "ngram2": {
+          "accuracy": 0.2673697270471464,
+          "perplexity": 10.142530725543699,
+          "correct": 431,
+          "targets": 1612,
+          "critical_accuracy": 0.5,
+          "critical_correct": 80,
+          "critical_targets": 160,
+          "critical_perplexity": 2.016878464593224
+        },
+        "ngram4": {
+          "accuracy": 0.22518610421836227,
+          "perplexity": 14.130600830555949,
+          "correct": 363,
+          "targets": 1612,
+          "critical_accuracy": 0.48125,
+          "critical_correct": 77,
+          "critical_targets": 160,
+          "critical_perplexity": 2.1611408293106744
+        },
+        "ngram6": {
+          "accuracy": 0.22580645161290322,
+          "perplexity": 14.23358049605093,
+          "correct": 364,
+          "targets": 1612,
+          "critical_accuracy": 0.48125,
+          "critical_correct": 77,
+          "critical_targets": 160,
+          "critical_perplexity": 2.171998523061692
+        },
+        "ngram9": {
+          "accuracy": 0.22580645161290322,
+          "perplexity": 14.23358049605093,
+          "correct": 364,
+          "targets": 1612,
+          "critical_accuracy": 0.48125,
+          "critical_correct": 77,
+          "critical_targets": 160,
+          "critical_perplexity": 2.171998523061692
+        }
+      },
+      {
+        "full": {
+          "accuracy": 0.16080402010050251,
+          "perplexity": 14.736418702504615,
+          "correct": 512,
+          "targets": 3184,
+          "critical_accuracy": 1.0,
+          "critical_correct": 160,
+          "critical_targets": 160,
+          "critical_perplexity": 1.8057052396541513,
+          "routes": {
+            "sensory": 1708,
+            "hippocampus": 320,
+            "neural": 2880,
+            "phonological": 3024,
+            "prefrontal": 1161,
+            "semantic": 456,
+            "cerebellum": 3
+          }
+        },
+        "uniform": {
+          "accuracy": 0.16488693467336685,
+          "perplexity": 15.72133413516415,
+          "correct": 525,
+          "targets": 3184,
+          "critical_accuracy": 1.0,
+          "critical_correct": 160,
+          "critical_targets": 160,
+          "critical_perplexity": 2.281593834867229,
+          "routes": {
+            "sensory": 3184,
+            "lexical": 3184,
+            "semantic": 3184,
+            "hippocampus": 3184,
+            "prefrontal": 3184,
+            "cerebellum": 3184,
+            "neural": 3184,
+            "phonological": 3024
+          }
+        },
+        "no_memory": {
+          "accuracy": 0.13787688442211055,
+          "perplexity": 14.437107241289263,
+          "correct": 439,
+          "targets": 3184,
+          "critical_accuracy": 0.525,
+          "critical_correct": 84,
+          "critical_targets": 160,
+          "critical_perplexity": 2.215818246065276,
+          "routes": {
+            "sensory": 2934,
+            "lexical": 2258,
+            "cerebellum": 1336,
+            "phonological": 3024
+          }
+        },
+        "no_neural": {
+          "accuracy": 0.1611180904522613,
+          "perplexity": 14.305001504601293,
+          "correct": 513,
+          "targets": 3184,
+          "critical_accuracy": 1.0,
+          "critical_correct": 160,
+          "critical_targets": 160,
+          "critical_perplexity": 1.710390283379731,
+          "routes": {
+            "sensory": 2664,
+            "semantic": 1181,
+            "hippocampus": 400,
+            "phonological": 3024,
+            "prefrontal": 2243,
+            "cerebellum": 39,
+            "lexical": 1
+          }
+        },
+        "neural_only": {
+          "accuracy": 0.07694723618090452,
+          "perplexity": 20.197124377930265,
+          "correct": 245,
+          "targets": 3184,
+          "critical_accuracy": 0.08125,
+          "critical_correct": 13,
+          "critical_targets": 160,
+          "critical_perplexity": 8.146787392491293,
+          "routes": {
+            "neural": 3184
+          }
+        },
+        "cerebellum": {
+          "accuracy": 0.13850502512562815,
+          "perplexity": 17.81188732380631,
+          "correct": 441,
+          "targets": 3184,
+          "critical_accuracy": 0.48125,
+          "critical_correct": 77,
+          "critical_targets": 160,
+          "critical_perplexity": 2.151642138889898,
+          "routes": {
+            "cerebellum": 3184
+          }
+        },
+        "no_hippocampus": {
+          "accuracy": 0.13285175879396985,
+          "perplexity": 14.970804846506985,
+          "correct": 423,
+          "targets": 3184,
+          "critical_accuracy": 0.44375,
+          "critical_correct": 71,
+          "critical_targets": 160,
+          "critical_perplexity": 2.4644923686651485,
+          "routes": {
+            "sensory": 1709,
+            "semantic": 616,
+            "neural": 2910,
+            "phonological": 3024,
+            "prefrontal": 1290,
+            "cerebellum": 3
+          }
+        },
+        "no_semantic": {
+          "accuracy": 0.1611180904522613,
+          "perplexity": 14.757003217890121,
+          "correct": 513,
+          "targets": 3184,
+          "critical_accuracy": 1.0,
+          "critical_correct": 160,
+          "critical_targets": 160,
+          "critical_perplexity": 1.8057052396541513,
+          "routes": {
+            "sensory": 1860,
+            "hippocampus": 320,
+            "neural": 2880,
+            "phonological": 3024,
+            "prefrontal": 1385,
+            "lexical": 74,
+            "cerebellum": 9
+          }
+        },
+        "no_prefrontal": {
+          "accuracy": 0.16048994974874373,
+          "perplexity": 14.67153687932653,
+          "correct": 511,
+          "targets": 3184,
+          "critical_accuracy": 1.0,
+          "critical_correct": 160,
+          "critical_targets": 160,
+          "critical_perplexity": 1.8267947686475352,
+          "routes": {
+            "sensory": 2508,
+            "hippocampus": 320,
+            "neural": 3024,
+            "phonological": 3024,
+            "semantic": 591,
+            "lexical": 74,
+            "cerebellum": 11
+          }
+        },
+        "no_prefix": {
+          "accuracy": 0.13316582914572864,
+          "perplexity": 15.01313697409663,
+          "correct": 424,
+          "targets": 3184,
+          "critical_accuracy": 0.44375,
+          "critical_correct": 71,
+          "critical_targets": 160,
+          "critical_perplexity": 2.4644923686651485,
+          "routes": {
+            "sensory": 1861,
+            "prefrontal": 1674,
+            "neural": 2910,
+            "phonological": 3024,
+            "lexical": 74,
+            "cerebellum": 9
+          }
+        },
+        "ngram2": {
+          "accuracy": 0.13410804020100503,
+          "perplexity": 14.396234734099801,
+          "correct": 427,
+          "targets": 3184,
+          "critical_accuracy": 0.5,
+          "critical_correct": 80,
+          "critical_targets": 160,
+          "critical_perplexity": 2.016878464593224
+        },
+        "ngram4": {
+          "accuracy": 0.13347989949748743,
+          "perplexity": 22.77247924046606,
+          "correct": 425,
+          "targets": 3184,
+          "critical_accuracy": 0.5125,
+          "critical_correct": 82,
+          "critical_targets": 160,
+          "critical_perplexity": 2.110781339673546
+        },
+        "ngram6": {
+          "accuracy": 0.13379396984924624,
+          "perplexity": 22.86302237077977,
+          "correct": 426,
+          "targets": 3184,
+          "critical_accuracy": 0.51875,
+          "critical_correct": 83,
+          "critical_targets": 160,
+          "critical_perplexity": 2.10917084724769
+        },
+        "ngram9": {
+          "accuracy": 0.13379396984924624,
+          "perplexity": 22.863022194657525,
+          "correct": 426,
+          "targets": 3184,
+          "critical_accuracy": 0.51875,
+          "critical_correct": 83,
+          "critical_targets": 160,
+          "critical_perplexity": 2.10917084724769
+        }
+      }
+    ]
+  },
+  {
+    "task": "delay",
+    "seed": 43,
+    "reduced_cells": 100,
+    "splits": [
+      240,
+      80,
+      160,
+      160
+    ],
+    "synapses": {
+      "sensory": 873,
+      "phonological": 810,
+      "lexical": 1774,
+      "semantic": 2059,
+      "hippocampus": 4252,
+      "prefrontal": 3371,
+      "cerebellum": 9477,
+      "neural": 990
+    },
+    "results": [
+      {
+        "full": {
+          "accuracy": 0.3171182266009852,
+          "perplexity": 9.951886105869466,
+          "correct": 515,
+          "targets": 1624,
+          "critical_accuracy": 1.0,
+          "critical_correct": 160,
+          "critical_targets": 160,
+          "critical_perplexity": 1.7101617841125654,
+          "routes": {
+            "semantic": 562,
+            "hippocampus": 340,
+            "neural": 1324,
+            "phonological": 1464,
+            "sensory": 467,
+            "prefrontal": 715
+          }
+        },
+        "uniform": {
+          "accuracy": 0.3208128078817734,
+          "perplexity": 10.437400476314851,
+          "correct": 521,
+          "targets": 1624,
+          "critical_accuracy": 0.99375,
+          "critical_correct": 159,
+          "critical_targets": 160,
+          "critical_perplexity": 2.278696982748351,
+          "routes": {
+            "sensory": 1624,
+            "lexical": 1624,
+            "semantic": 1624,
+            "hippocampus": 1624,
+            "prefrontal": 1624,
+            "cerebellum": 1624,
+            "neural": 1624,
+            "phonological": 1464
+          }
+        },
+        "no_memory": {
+          "accuracy": 0.2592364532019704,
+          "perplexity": 10.174283038210959,
+          "correct": 421,
+          "targets": 1624,
+          "critical_accuracy": 0.43125,
+          "critical_correct": 69,
+          "critical_targets": 160,
+          "critical_perplexity": 2.216905410814666,
+          "routes": {
+            "sensory": 1420,
+            "lexical": 1272,
+            "cerebellum": 716,
+            "phonological": 1464
+          }
+        },
+        "no_neural": {
+          "accuracy": 0.31650246305418717,
+          "perplexity": 9.7583312718161,
+          "correct": 514,
+          "targets": 1624,
+          "critical_accuracy": 1.0,
+          "critical_correct": 160,
+          "critical_targets": 160,
+          "critical_perplexity": 1.6939976447705913,
+          "routes": {
+            "sensory": 998,
+            "semantic": 967,
+            "hippocampus": 400,
+            "phonological": 1464,
+            "prefrontal": 1038,
+            "cerebellum": 5
+          }
+        },
+        "neural_only": {
+          "accuracy": 0.16502463054187191,
+          "perplexity": 14.472124640001768,
+          "correct": 268,
+          "targets": 1624,
+          "critical_accuracy": 0.0,
+          "critical_correct": 0,
+          "critical_targets": 160,
+          "critical_perplexity": 9.56271149462857,
+          "routes": {
+            "neural": 1624
+          }
+        },
+        "cerebellum": {
+          "accuracy": 0.2229064039408867,
+          "perplexity": 11.84365206176374,
+          "correct": 362,
+          "targets": 1624,
+          "critical_accuracy": 0.425,
+          "critical_correct": 68,
+          "critical_targets": 160,
+          "critical_perplexity": 2.1826962767466602,
+          "routes": {
+            "cerebellum": 1624
+          }
+        },
+        "no_hippocampus": {
+          "accuracy": 0.29802955665024633,
+          "perplexity": 10.290131897601993,
+          "correct": 484,
+          "targets": 1624,
+          "critical_accuracy": 0.80625,
+          "critical_correct": 129,
+          "critical_targets": 160,
+          "critical_perplexity": 2.3925285012919604,
+          "routes": {
+            "sensory": 627,
+            "semantic": 582,
+            "neural": 1464,
+            "phonological": 1464,
+            "prefrontal": 735
+          }
+        },
+        "no_semantic": {
+          "accuracy": 0.3171182266009852,
+          "perplexity": 9.961466799500355,
+          "correct": 515,
+          "targets": 1624,
+          "critical_accuracy": 1.0,
+          "critical_correct": 160,
+          "critical_targets": 160,
+          "critical_perplexity": 1.7101617841125654,
+          "routes": {
+            "sensory": 854,
+            "hippocampus": 400,
+            "neural": 1324,
+            "phonological": 1464,
+            "prefrontal": 749,
+            "lexical": 81
+          }
+        },
+        "no_prefrontal": {
+          "accuracy": 0.3158866995073892,
+          "perplexity": 10.09823071546438,
+          "correct": 513,
+          "targets": 1624,
+          "critical_accuracy": 1.0,
+          "critical_correct": 160,
+          "critical_targets": 160,
+          "critical_perplexity": 1.8232616416396117,
+          "routes": {
+            "semantic": 755,
+            "hippocampus": 340,
+            "neural": 1464,
+            "phonological": 1464,
+            "sensory": 769,
+            "lexical": 80
+          }
+        },
+        "no_prefix": {
+          "accuracy": 0.29802955665024633,
+          "perplexity": 10.319296373366939,
+          "correct": 484,
+          "targets": 1624,
+          "critical_accuracy": 0.80625,
+          "critical_correct": 129,
+          "critical_targets": 160,
+          "critical_perplexity": 2.3925285012919604,
+          "routes": {
+            "sensory": 894,
+            "prefrontal": 929,
+            "neural": 1464,
+            "phonological": 1464,
+            "lexical": 121
+          }
+        },
+        "ngram2": {
+          "accuracy": 0.2629310344827586,
+          "perplexity": 10.167137268335553,
+          "correct": 427,
+          "targets": 1624,
+          "critical_accuracy": 0.5,
+          "critical_correct": 80,
+          "critical_targets": 160,
+          "critical_perplexity": 2.0168715029032596
+        },
+        "ngram4": {
+          "accuracy": 0.22536945812807882,
+          "perplexity": 14.434788633843908,
+          "correct": 366,
+          "targets": 1624,
+          "critical_accuracy": 0.44375,
+          "critical_correct": 71,
+          "critical_targets": 160,
+          "critical_perplexity": 2.153927205965403
+        },
+        "ngram6": {
+          "accuracy": 0.22536945812807882,
+          "perplexity": 14.52774773909774,
+          "correct": 366,
+          "targets": 1624,
+          "critical_accuracy": 0.44375,
+          "critical_correct": 71,
+          "critical_targets": 160,
+          "critical_perplexity": 2.1591397166093165
+        },
+        "ngram9": {
+          "accuracy": 0.22536945812807882,
+          "perplexity": 14.527747634418587,
+          "correct": 366,
+          "targets": 1624,
+          "critical_accuracy": 0.44375,
+          "critical_correct": 71,
+          "critical_targets": 160,
+          "critical_perplexity": 2.1591397166093165
+        }
+      },
+      {
+        "full": {
+          "accuracy": 0.16351010101010102,
+          "perplexity": 14.91273331112419,
+          "correct": 518,
+          "targets": 3168,
+          "critical_accuracy": 1.0,
+          "critical_correct": 160,
+          "critical_targets": 160,
+          "critical_perplexity": 1.7434976090560423,
+          "routes": {
+            "semantic": 662,
+            "hippocampus": 340,
+            "neural": 2905,
+            "phonological": 3008,
+            "sensory": 940,
+            "prefrontal": 1649
+          }
+        },
+        "uniform": {
+          "accuracy": 0.1672979797979798,
+          "perplexity": 15.82110915961887,
+          "correct": 530,
+          "targets": 3168,
+          "critical_accuracy": 0.9875,
+          "critical_correct": 158,
+          "critical_targets": 160,
+          "critical_perplexity": 2.3358255226598743,
+          "routes": {
+            "sensory": 3168,
+            "lexical": 3168,
+            "semantic": 3168,
+            "hippocampus": 3168,
+            "prefrontal": 3168,
+            "cerebellum": 3168,
+            "neural": 3168,
+            "phonological": 3008
+          }
+        },
+        "no_memory": {
+          "accuracy": 0.13825757575757575,
+          "perplexity": 14.532258231151433,
+          "correct": 438,
+          "targets": 3168,
+          "critical_accuracy": 0.5125,
+          "critical_correct": 82,
+          "critical_targets": 160,
+          "critical_perplexity": 2.210059955338476,
+          "routes": {
+            "sensory": 2856,
+            "lexical": 2503,
+            "cerebellum": 1137,
+            "phonological": 3008
+          }
+        },
+        "no_neural": {
+          "accuracy": 0.16382575757575757,
+          "perplexity": 14.464842646997665,
+          "correct": 519,
+          "targets": 3168,
+          "critical_accuracy": 1.0,
+          "critical_correct": 160,
+          "critical_targets": 160,
+          "critical_perplexity": 1.7029406303698686,
+          "routes": {
+            "sensory": 2169,
+            "semantic": 1593,
+            "hippocampus": 400,
+            "phonological": 3008,
+            "prefrontal": 2332,
+            "cerebellum": 2
+          }
+        },
+        "neural_only": {
+          "accuracy": 0.06691919191919192,
+          "perplexity": 20.624326670749628,
+          "correct": 212,
+          "targets": 3168,
+          "critical_accuracy": 0.0,
+          "critical_correct": 0,
+          "critical_targets": 160,
+          "critical_perplexity": 9.649915882374948,
+          "routes": {
+            "neural": 3168
+          }
+        },
+        "cerebellum": {
+          "accuracy": 0.1379419191919192,
+          "perplexity": 17.662586715324966,
+          "correct": 437,
+          "targets": 3168,
+          "critical_accuracy": 0.50625,
+          "critical_correct": 81,
+          "critical_targets": 160,
+          "critical_perplexity": 2.141349765254093,
+          "routes": {
+            "cerebellum": 3168
+          }
+        },
+        "no_hippocampus": {
+          "accuracy": 0.13825757575757575,
+          "perplexity": 15.179469557781745,
+          "correct": 438,
+          "targets": 3168,
+          "critical_accuracy": 0.5,
+          "critical_correct": 80,
+          "critical_targets": 160,
+          "critical_perplexity": 2.469653408293175,
+          "routes": {
+            "sensory": 1100,
+            "semantic": 682,
+            "neural": 3008,
+            "phonological": 3008,
+            "prefrontal": 1706
+          }
+        },
+        "no_semantic": {
+          "accuracy": 0.16351010101010102,
+          "perplexity": 14.922084967723736,
+          "correct": 518,
+          "targets": 3168,
+          "critical_accuracy": 1.0,
+          "critical_correct": 160,
+          "critical_targets": 160,
+          "critical_perplexity": 1.7434976090560423,
+          "routes": {
+            "sensory": 1424,
+            "hippocampus": 400,
+            "neural": 2905,
+            "phonological": 3008,
+            "prefrontal": 1686,
+            "lexical": 81
+          }
+        },
+        "no_prefrontal": {
+          "accuracy": 0.16351010101010102,
+          "perplexity": 14.775615133297519,
+          "correct": 518,
+          "targets": 3168,
+          "critical_accuracy": 1.0,
+          "critical_correct": 160,
+          "critical_targets": 160,
+          "critical_perplexity": 1.8154504591250913,
+          "routes": {
+            "semantic": 1227,
+            "hippocampus": 340,
+            "neural": 3008,
+            "phonological": 3008,
+            "sensory": 1841,
+            "lexical": 80
+          }
+        },
+        "no_prefix": {
+          "accuracy": 0.13825757575757575,
+          "perplexity": 15.204509385749375,
+          "correct": 438,
+          "targets": 3168,
+          "critical_accuracy": 0.5,
+          "critical_correct": 80,
+          "critical_targets": 160,
+          "critical_perplexity": 2.469653408293175,
+          "routes": {
+            "sensory": 1464,
+            "prefrontal": 1903,
+            "neural": 3008,
+            "phonological": 3008,
+            "lexical": 121
+          }
+        },
+        "ngram2": {
+          "accuracy": 0.13857323232323232,
+          "perplexity": 14.608609157419416,
+          "correct": 439,
+          "targets": 3168,
+          "critical_accuracy": 0.5,
+          "critical_correct": 80,
+          "critical_targets": 160,
+          "critical_perplexity": 2.0168715029032596
+        },
+        "ngram4": {
+          "accuracy": 0.14299242424242425,
+          "perplexity": 23.427432638008863,
+          "correct": 453,
+          "targets": 3168,
+          "critical_accuracy": 0.575,
+          "critical_correct": 92,
+          "critical_targets": 160,
+          "critical_perplexity": 1.9984879961753956
+        },
+        "ngram6": {
+          "accuracy": 0.14299242424242425,
+          "perplexity": 23.55626143935114,
+          "correct": 453,
+          "targets": 3168,
+          "critical_accuracy": 0.56875,
+          "critical_correct": 91,
+          "critical_targets": 160,
+          "critical_perplexity": 2.0144211603454645
+        },
+        "ngram9": {
+          "accuracy": 0.14299242424242425,
+          "perplexity": 23.55626143935114,
+          "correct": 453,
+          "targets": 3168,
+          "critical_accuracy": 0.56875,
+          "critical_correct": 91,
+          "critical_targets": 160,
+          "critical_perplexity": 2.0144211603454645
+        }
+      }
+    ]
+  },
+  {
+    "task": "delay",
+    "seed": 44,
+    "reduced_cells": 100,
+    "splits": [
+      240,
+      80,
+      160,
+      160
+    ],
+    "synapses": {
+      "sensory": 882,
+      "phonological": 811,
+      "lexical": 1829,
+      "semantic": 2132,
+      "hippocampus": 4284,
+      "prefrontal": 3454,
+      "cerebellum": 9663,
+      "neural": 940
+    },
+    "results": [
+      {
+        "full": {
+          "accuracy": 0.31641604010025065,
+          "perplexity": 9.88910330645685,
+          "correct": 505,
+          "targets": 1596,
+          "critical_accuracy": 1.0,
+          "critical_correct": 160,
+          "critical_targets": 160,
+          "critical_perplexity": 1.8009880822093451,
+          "routes": {
+            "sensory": 910,
+            "hippocampus": 340,
+            "neural": 1384,
+            "phonological": 1436,
+            "cerebellum": 17,
+            "prefrontal": 457,
+            "semantic": 227,
+            "lexical": 17
+          }
+        },
+        "uniform": {
+          "accuracy": 0.3233082706766917,
+          "perplexity": 10.297631367651112,
+          "correct": 516,
+          "targets": 1596,
+          "critical_accuracy": 1.0,
+          "critical_correct": 160,
+          "critical_targets": 160,
+          "critical_perplexity": 2.272352570786618,
+          "routes": {
+            "sensory": 1596,
+            "lexical": 1596,
+            "semantic": 1596,
+            "hippocampus": 1596,
+            "prefrontal": 1596,
+            "cerebellum": 1596,
+            "neural": 1596,
+            "phonological": 1436
+          }
+        },
+        "no_memory": {
+          "accuracy": 0.26378446115288223,
+          "perplexity": 10.051365868798065,
+          "correct": 421,
+          "targets": 1596,
+          "critical_accuracy": 0.4875,
+          "critical_correct": 78,
+          "critical_targets": 160,
+          "critical_perplexity": 2.216053583119636,
+          "routes": {
+            "sensory": 1454,
+            "lexical": 1185,
+            "cerebellum": 713,
+            "phonological": 1436
+          }
+        },
+        "no_neural": {
+          "accuracy": 0.31641604010025065,
+          "perplexity": 9.701788664990493,
+          "correct": 505,
+          "targets": 1596,
+          "critical_accuracy": 1.0,
+          "critical_correct": 160,
+          "critical_targets": 160,
+          "critical_perplexity": 1.705527478446611,
+          "routes": {
+            "sensory": 1240,
+            "semantic": 766,
+            "hippocampus": 400,
+            "phonological": 1436,
+            "lexical": 59,
+            "cerebellum": 42,
+            "prefrontal": 845
+          }
+        },
+        "neural_only": {
+          "accuracy": 0.20050125313283207,
+          "perplexity": 14.742597630578505,
+          "correct": 320,
+          "targets": 1596,
+          "critical_accuracy": 0.0,
+          "critical_correct": 0,
+          "critical_targets": 160,
+          "critical_perplexity": 10.282217421356815,
+          "routes": {
+            "neural": 1596
+          }
+        },
+        "cerebellum": {
+          "accuracy": 0.2299498746867168,
+          "perplexity": 11.863600637166153,
+          "correct": 367,
+          "targets": 1596,
+          "critical_accuracy": 0.475,
+          "critical_correct": 76,
+          "critical_targets": 160,
+          "critical_perplexity": 2.161993885808378,
+          "routes": {
+            "cerebellum": 1596
+          }
+        },
+        "no_hippocampus": {
+          "accuracy": 0.300125313283208,
+          "perplexity": 10.223033660148696,
+          "correct": 479,
+          "targets": 1596,
+          "critical_accuracy": 0.8375,
+          "critical_correct": 134,
+          "critical_targets": 160,
+          "critical_perplexity": 2.405632202026377,
+          "routes": {
+            "sensory": 910,
+            "semantic": 407,
+            "neural": 1436,
+            "phonological": 1436,
+            "cerebellum": 17,
+            "prefrontal": 565,
+            "lexical": 17
+          }
+        },
+        "no_semantic": {
+          "accuracy": 0.31641604010025065,
+          "perplexity": 9.8921487271106,
+          "correct": 505,
+          "targets": 1596,
+          "critical_accuracy": 1.0,
+          "critical_correct": 160,
+          "critical_targets": 160,
+          "critical_perplexity": 1.8009880822093451,
+          "routes": {
+            "sensory": 1020,
+            "hippocampus": 360,
+            "neural": 1384,
+            "phonological": 1436,
+            "cerebellum": 18,
+            "prefrontal": 474,
+            "lexical": 96
+          }
+        },
+        "no_prefrontal": {
+          "accuracy": 0.31641604010025065,
+          "perplexity": 9.965066810478755,
+          "correct": 505,
+          "targets": 1596,
+          "critical_accuracy": 1.0,
+          "critical_correct": 160,
+          "critical_targets": 160,
+          "critical_perplexity": 1.8450573743733616,
+          "routes": {
+            "sensory": 1130,
+            "hippocampus": 340,
+            "neural": 1436,
+            "phonological": 1436,
+            "cerebellum": 20,
+            "semantic": 304,
+            "lexical": 122
+          }
+        },
+        "no_prefix": {
+          "accuracy": 0.300125313283208,
+          "perplexity": 10.196119630321904,
+          "correct": 479,
+          "targets": 1596,
+          "critical_accuracy": 0.8375,
+          "critical_correct": 134,
+          "critical_targets": 160,
+          "critical_perplexity": 2.405632202026377,
+          "routes": {
+            "sensory": 1060,
+            "prefrontal": 742,
+            "neural": 1436,
+            "phonological": 1436,
+            "cerebellum": 18,
+            "lexical": 96
+          }
+        },
+        "ngram2": {
+          "accuracy": 0.2681704260651629,
+          "perplexity": 9.884500583370704,
+          "correct": 428,
+          "targets": 1596,
+          "critical_accuracy": 0.5,
+          "critical_correct": 80,
+          "critical_targets": 160,
+          "critical_perplexity": 2.0168888109132292
+        },
+        "ngram4": {
+          "accuracy": 0.2324561403508772,
+          "perplexity": 14.162967831690649,
+          "correct": 371,
+          "targets": 1596,
+          "critical_accuracy": 0.4875,
+          "critical_correct": 78,
+          "critical_targets": 160,
+          "critical_perplexity": 2.1186687373546857
+        },
+        "ngram6": {
+          "accuracy": 0.2324561403508772,
+          "perplexity": 14.241983196336975,
+          "correct": 371,
+          "targets": 1596,
+          "critical_accuracy": 0.4875,
+          "critical_correct": 78,
+          "critical_targets": 160,
+          "critical_perplexity": 2.1205150980104324
+        },
+        "ngram9": {
+          "accuracy": 0.2324561403508772,
+          "perplexity": 14.241983196336975,
+          "correct": 371,
+          "targets": 1596,
+          "critical_accuracy": 0.4875,
+          "critical_correct": 78,
+          "critical_targets": 160,
+          "critical_perplexity": 2.1205150980104324
+        }
+      },
+      {
+        "full": {
+          "accuracy": 0.15931989924433249,
+          "perplexity": 14.633501242140616,
+          "correct": 506,
+          "targets": 3176,
+          "critical_accuracy": 1.0,
+          "critical_correct": 160,
+          "critical_targets": 160,
+          "critical_perplexity": 1.8105770535771617,
+          "routes": {
+            "sensory": 1727,
+            "hippocampus": 340,
+            "neural": 2974,
+            "phonological": 3016,
+            "semantic": 437,
+            "prefrontal": 982,
+            "cerebellum": 23,
+            "lexical": 29
+          }
+        },
+        "uniform": {
+          "accuracy": 0.16120906801007556,
+          "perplexity": 15.5009224185188,
+          "correct": 512,
+          "targets": 3176,
+          "critical_accuracy": 0.9875,
+          "critical_correct": 158,
+          "critical_targets": 160,
+          "critical_perplexity": 2.3219865715597825,
+          "routes": {
+            "sensory": 3176,
+            "lexical": 3176,
+            "semantic": 3176,
+            "hippocampus": 3176,
+            "prefrontal": 3176,
+            "cerebellum": 3176,
+            "neural": 3176,
+            "phonological": 3016
+          }
+        },
+        "no_memory": {
+          "accuracy": 0.13759445843828716,
+          "perplexity": 14.459369614429683,
+          "correct": 437,
+          "targets": 3176,
+          "critical_accuracy": 0.575,
+          "critical_correct": 92,
+          "critical_targets": 160,
+          "critical_perplexity": 2.212066627770074,
+          "routes": {
+            "sensory": 2945,
+            "lexical": 2396,
+            "cerebellum": 1171,
+            "phonological": 3016
+          }
+        },
+        "no_neural": {
+          "accuracy": 0.15931989924433249,
+          "perplexity": 14.337579835420366,
+          "correct": 506,
+          "targets": 3176,
+          "critical_accuracy": 1.0,
+          "critical_correct": 160,
+          "critical_targets": 160,
+          "critical_perplexity": 1.7224046882898254,
+          "routes": {
+            "sensory": 2644,
+            "semantic": 1261,
+            "hippocampus": 400,
+            "phonological": 3016,
+            "prefrontal": 2013,
+            "lexical": 126,
+            "cerebellum": 68
+          }
+        },
+        "neural_only": {
+          "accuracy": 0.08658690176322419,
+          "perplexity": 19.476604315364252,
+          "correct": 275,
+          "targets": 3176,
+          "critical_accuracy": 0.0,
+          "critical_correct": 0,
+          "critical_targets": 160,
+          "critical_perplexity": 10.106142406901022,
+          "routes": {
+            "neural": 3176
+          }
+        },
+        "cerebellum": {
+          "accuracy": 0.1309823677581864,
+          "perplexity": 17.785711258968306,
+          "correct": 416,
+          "targets": 3176,
+          "critical_accuracy": 0.55625,
+          "critical_correct": 89,
+          "critical_targets": 160,
+          "critical_perplexity": 2.126099741851007,
+          "routes": {
+            "cerebellum": 3176
+          }
+        },
+        "no_hippocampus": {
+          "accuracy": 0.13318639798488666,
+          "perplexity": 14.895106836431472,
+          "correct": 423,
+          "targets": 3176,
+          "critical_accuracy": 0.48125,
+          "critical_correct": 77,
+          "critical_targets": 160,
+          "critical_perplexity": 2.468112328460729,
+          "routes": {
+            "sensory": 1728,
+            "semantic": 617,
+            "neural": 3016,
+            "phonological": 3016,
+            "prefrontal": 1099,
+            "cerebellum": 23,
+            "lexical": 29
+          }
+        },
+        "no_semantic": {
+          "accuracy": 0.15931989924433249,
+          "perplexity": 14.645540698540355,
+          "correct": 506,
+          "targets": 3176,
+          "critical_accuracy": 1.0,
+          "critical_correct": 160,
+          "critical_targets": 160,
+          "critical_perplexity": 1.8105770535771617,
+          "routes": {
+            "sensory": 1962,
+            "hippocampus": 360,
+            "neural": 2974,
+            "phonological": 3016,
+            "prefrontal": 1084,
+            "cerebellum": 25,
+            "lexical": 107
+          }
+        },
+        "no_prefrontal": {
+          "accuracy": 0.15931989924433249,
+          "perplexity": 14.568904456968236,
+          "correct": 506,
+          "targets": 3176,
+          "critical_accuracy": 1.0,
+          "critical_correct": 160,
+          "critical_targets": 160,
+          "critical_perplexity": 1.8415345398873528,
+          "routes": {
+            "sensory": 2408,
+            "hippocampus": 340,
+            "neural": 3016,
+            "phonological": 3016,
+            "semantic": 517,
+            "cerebellum": 43,
+            "lexical": 188
+          }
+        },
+        "no_prefix": {
+          "accuracy": 0.13318639798488666,
+          "perplexity": 14.89008869249815,
+          "correct": 423,
+          "targets": 3176,
+          "critical_accuracy": 0.48125,
+          "critical_correct": 77,
+          "critical_targets": 160,
+          "critical_perplexity": 2.468112328460729,
+          "routes": {
+            "sensory": 2003,
+            "prefrontal": 1361,
+            "neural": 3016,
+            "phonological": 3016,
+            "cerebellum": 25,
+            "lexical": 107
+          }
+        },
+        "ngram2": {
+          "accuracy": 0.13444584382871536,
+          "perplexity": 14.460429254965096,
+          "correct": 427,
+          "targets": 3176,
+          "critical_accuracy": 0.5,
+          "critical_correct": 80,
+          "critical_targets": 160,
+          "critical_perplexity": 2.0168888109132292
+        },
+        "ngram4": {
+          "accuracy": 0.125,
+          "perplexity": 22.83651121197391,
+          "correct": 397,
+          "targets": 3176,
+          "critical_accuracy": 0.53125,
+          "critical_correct": 85,
+          "critical_targets": 160,
+          "critical_perplexity": 2.0573142891033793
+        },
+        "ngram6": {
+          "accuracy": 0.12562972292191435,
+          "perplexity": 22.929633566900506,
+          "correct": 399,
+          "targets": 3176,
+          "critical_accuracy": 0.54375,
+          "critical_correct": 87,
+          "critical_targets": 160,
+          "critical_perplexity": 2.070438370426439
+        },
+        "ngram9": {
+          "accuracy": 0.12562972292191435,
+          "perplexity": 22.92963350488466,
+          "correct": 399,
+          "targets": 3176,
+          "critical_accuracy": 0.54375,
+          "critical_correct": 87,
+          "critical_targets": 160,
+          "critical_perplexity": 2.070438370426439
+        }
+      }
+    ]
+  }
+]

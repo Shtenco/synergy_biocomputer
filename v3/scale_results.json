@@ -1,0 +1,79 @@
+{
+  "original_equivalence": {
+    "spike": true,
+    "v": true,
+    "ca": true,
+    "ko": true,
+    "fields": true,
+    "atp": true,
+    "weights": true,
+    "ion_current": true
+  },
+  "runs": [
+    {
+      "neurons": 100,
+      "compartments": 500,
+      "zones": 10,
+      "contacts": 2089,
+      "bridges": 0,
+      "gaps": 4,
+      "duration_ms": 60,
+      "dt_ms": 0.1,
+      "spikes": 6,
+      "arrivals": 150,
+      "invalid": 0,
+      "finite": true,
+      "peak_mV": 61.82100862047551,
+      "min_mV": -87.39437680892141,
+      "seconds": 0.03174129700005324,
+      "changed_contacts": 0,
+      "active_neurons": 1
+    },
+    {
+      "neurons": 1000,
+      "compartments": 5000,
+      "zones": 100,
+      "contacts": 21250,
+      "bridges": 360,
+      "gaps": 40,
+      "duration_ms": 60,
+      "dt_ms": 0.1,
+      "spikes": 60,
+      "arrivals": 1500,
+      "invalid": 0,
+      "finite": true,
+      "peak_mV": 61.82100862047551,
+      "min_mV": -87.39437680892141,
+      "seconds": 0.37359453199997006,
+      "changed_contacts": 0,
+      "active_neurons": 10
+    },
+    {
+      "neurons": 10000,
+      "compartments": 50000,
+      "zones": 1000,
+      "contacts": 212860,
+      "bridges": 3960,
+      "gaps": 400,
+      "duration_ms": 60,
+      "dt_ms": 0.1,
+      "spikes": 600,
+      "arrivals": 15000,
+      "invalid": 0,
+      "finite": true,
+      "peak_mV": 61.82100862047551,
+      "min_mV": -87.39437680892141,
+      "seconds": 4.556042193999929,
+      "changed_contacts": 0,
+      "active_neurons": 100
+    }
+  ],
+  "bridge_intervention": {
+    "max_neighbor_voltage_difference_mV": 9.555824279785156,
+    "source_spikes": 190,
+    "neighbor_spikes_with": 0,
+    "neighbor_spikes_without": 0,
+    "invalid_with": 0,
+    "invalid_without": 0
+  }
+}

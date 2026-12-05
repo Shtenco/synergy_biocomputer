@@ -1,0 +1,71 @@
+[
+  {
+    "task": "v4",
+    "seed": 42,
+    "neurons": 100,
+    "targets": 320,
+    "max_probability_error": 0.0,
+    "accuracy": [
+      0.684375
+    ],
+    "bytes": 350301
+  },
+  {
+    "task": "v4",
+    "seed": 42,
+    "neurons": 1000,
+    "targets": 320,
+    "max_probability_error": 0.0,
+    "accuracy": [
+      0.684375
+    ],
+    "bytes": 582810
+  },
+  {
+    "task": "v4",
+    "seed": 42,
+    "neurons": 10000,
+    "targets": 320,
+    "max_probability_error": 0.0,
+    "accuracy": [
+      0.684375
+    ],
+    "bytes": 2670483
+  },
+  {
+    "task": "delay",
+    "seed": 42,
+    "neurons": 100,
+    "targets": 4796,
+    "max_probability_error": 0.0,
+    "accuracy": [
+      0.315136476426799,
+      0.16080402010050251
+    ],
+    "bytes": 1220455
+  },
+  {
+    "task": "delay",
+    "seed": 43,
+    "neurons": 100,
+    "targets": 4792,
+    "max_probability_error": 0.0,
+    "accuracy": [
+      0.3171182266009852,
+      0.16351010101010102
+    ],
+    "bytes": 1207598
+  },
+  {
+    "task": "delay",
+    "seed": 44,
+    "neurons": 100,
+    "targets": 4772,
+    "max_probability_error": 0.0,
+    "accuracy": [
+      0.31641604010025065,
+      0.15931989924433249
+    ],
+    "bytes": 1223741
+  }
+]

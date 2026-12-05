@@ -1,0 +1,54 @@
+[
+  {
+    "neurons": 100,
+    "duration_ms": 200,
+    "bridges": true,
+    "contacts": 2089,
+    "spikes": 264,
+    "arrivals": 6409,
+    "active": 18,
+    "changed_contacts": 271,
+    "invalid": 0,
+    "finite": true,
+    "seconds": 11.83014353700014
+  },
+  {
+    "neurons": 1000,
+    "duration_ms": 200,
+    "bridges": true,
+    "contacts": 21250,
+    "spikes": 2640,
+    "arrivals": 64090,
+    "active": 180,
+    "changed_contacts": 2710,
+    "invalid": 0,
+    "finite": true,
+    "seconds": 1.0709185680000246
+  },
+  {
+    "neurons": 1000,
+    "duration_ms": 200,
+    "bridges": false,
+    "contacts": 20890,
+    "spikes": 2640,
+    "arrivals": 64090,
+    "active": 180,
+    "changed_contacts": 2710,
+    "invalid": 0,
+    "finite": true,
+    "seconds": 1.0536466040000505
+  },
+  {
+    "neurons": 10000,
+    "duration_ms": 120,
+    "bridges": true,
+    "contacts": 212860,
+    "spikes": 15700,
+    "arrivals": 382900,
+    "active": 1800,
+    "changed_contacts": 27100,
+    "invalid": 0,
+    "finite": true,
+    "seconds": 6.931419185999857
+  }
+]
