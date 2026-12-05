@@ -1,0 +1,125 @@
+{
+  "counts": {
+    "train": {
+      "sentences": 549,
+      "characters": 63267
+    },
+    "dev": {
+      "sentences": 130,
+      "characters": 16078
+    },
+    "test": {
+      "sentences": 136,
+      "characters": 15251
+    }
+  },
+  "vocabulary": 93,
+  "best_order": 4,
+  "validation": [
+    {
+      "order": 0,
+      "n": 16208,
+      "correct": 1986,
+      "bits_per_character": 4.878650652433903,
+      "perplexity": 29.418476951262065
+    },
+    {
+      "order": 1,
+      "n": 16208,
+      "correct": 3717,
+      "bits_per_character": 3.822252743086763,
+      "perplexity": 14.145318372235097
+    },
+    {
+      "order": 2,
+      "n": 16208,
+      "correct": 5038,
+      "bits_per_character": 3.4576842373281393,
+      "perplexity": 10.98668494846668
+    },
+    {
+      "order": 3,
+      "n": 16208,
+      "correct": 6189,
+      "bits_per_character": 3.2873670258179146,
+      "perplexity": 9.763287575039335
+    },
+    {
+      "order": 4,
+      "n": 16208,
+      "correct": 6860,
+      "bits_per_character": 3.271532545221884,
+      "perplexity": 9.656715304691161
+    },
+    {
+      "order": 5,
+      "n": 16208,
+      "correct": 6991,
+      "bits_per_character": 3.3103250517482548,
+      "perplexity": 9.919896386731125
+    },
+    {
+      "order": 6,
+      "n": 16208,
+      "correct": 7038,
+      "bits_per_character": 3.3462870111893395,
+      "perplexity": 10.170276598164461
+    }
+  ],
+  "metrics": [
+    {
+      "order": 0,
+      "n": 15387,
+      "correct": 1988,
+      "bits_per_character": 4.968577600860914,
+      "perplexity": 31.310564214155498
+    },
+    {
+      "order": 1,
+      "n": 15387,
+      "correct": 3584,
+      "bits_per_character": 3.8392428763909066,
+      "perplexity": 14.312887787280347
+    },
+    {
+      "order": 2,
+      "n": 15387,
+      "correct": 5001,
+      "bits_per_character": 3.4338483718505732,
+      "perplexity": 10.806656830217964
+    },
+    {
+      "order": 3,
+      "n": 15387,
+      "correct": 6085,
+      "bits_per_character": 3.2378660769381638,
+      "perplexity": 9.433976956523791
+    },
+    {
+      "order": 4,
+      "n": 15387,
+      "correct": 6663,
+      "bits_per_character": 3.2214305531082825,
+      "perplexity": 9.327112722251059
+    },
+    {
+      "order": 5,
+      "n": 15387,
+      "correct": 6809,
+      "bits_per_character": 3.2603439726396255,
+      "perplexity": 9.582113967355253
+    },
+    {
+      "order": 6,
+      "n": 15387,
+      "correct": 6862,
+      "bits_per_character": 3.291823230086313,
+      "perplexity": 9.79349109304496
+    }
+  ],
+  "samples": [
+    "наука мест в разграфии -- комбайта о люди назыке брой ``ров игнезд нецонной оборудовых.",
+    "человек (на был, комму.",
+    "новая модель медиционного тем, ами из -- ``рожная и команчо стилей влассичных стра ``смерти военно."
+  ]
+}
