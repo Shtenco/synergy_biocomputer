@@ -1,0 +1,484 @@
+{
+  "counts": {
+    "train": {
+      "sentences": 1065,
+      "tokens": 20780,
+      "eligible": 11625
+    },
+    "dev": {
+      "sentences": 264,
+      "tokens": 5190,
+      "eligible": 2904
+    },
+    "test": {
+      "sentences": 286,
+      "tokens": 5117,
+      "eligible": 2859
+    }
+  },
+  "train_lemmas": 6447,
+  "local_banks": 78549,
+  "local_links": 98866,
+  "selected_alpha": 2,
+  "dev_hyper": [
+    {
+      "a": 2,
+      "acc": 939
+    },
+    {
+      "a": 1,
+      "acc": 934
+    },
+    {
+      "a": 3,
+      "acc": 932
+    },
+    {
+      "a": 0,
+      "acc": 916
+    },
+    {
+      "a": 4,
+      "acc": 914
+    }
+  ],
+  "metrics": {
+    "identity": {
+      "all": {
+        "n": 2859,
+        "correct": 786
+      },
+      "unseen": {
+        "n": 971,
+        "correct": 348
+      },
+      "seen": {
+        "n": 1888,
+        "correct": 438
+      },
+      "changed": {
+        "n": 2073,
+        "correct": 0
+      },
+      "unseen_changed": {
+        "n": 623,
+        "correct": 0
+      },
+      "unseen_NOUN": {
+        "n": 365,
+        "correct": 115
+      },
+      "unseen_ADJ": {
+        "n": 205,
+        "correct": 36
+      },
+      "unseen_VERB": {
+        "n": 147,
+        "correct": 23
+      },
+      "unseen_AUX": {
+        "n": 0,
+        "correct": 0
+      },
+      "unseen_PROPN": {
+        "n": 254,
+        "correct": 174
+      },
+      "unseen_PRON": {
+        "n": 0,
+        "correct": 0
+      },
+      "unseen_DET": {
+        "n": 0,
+        "correct": 0
+      }
+    },
+    "lookup": {
+      "all": {
+        "n": 2859,
+        "correct": 1606
+      },
+      "unseen": {
+        "n": 971,
+        "correct": 348
+      },
+      "seen": {
+        "n": 1888,
+        "correct": 1258
+      },
+      "changed": {
+        "n": 2073,
+        "correct": 820
+      },
+      "unseen_changed": {
+        "n": 623,
+        "correct": 0
+      },
+      "unseen_NOUN": {
+        "n": 365,
+        "correct": 115
+      },
+      "unseen_ADJ": {
+        "n": 205,
+        "correct": 36
+      },
+      "unseen_VERB": {
+        "n": 147,
+        "correct": 23
+      },
+      "unseen_AUX": {
+        "n": 0,
+        "correct": 0
+      },
+      "unseen_PROPN": {
+        "n": 254,
+        "correct": 174
+      },
+      "unseen_PRON": {
+        "n": 0,
+        "correct": 0
+      },
+      "unseen_DET": {
+        "n": 0,
+        "correct": 0
+      }
+    },
+    "tags": {
+      "all": {
+        "n": 2859,
+        "correct": 2305
+      },
+      "unseen": {
+        "n": 971,
+        "correct": 799
+      },
+      "seen": {
+        "n": 1888,
+        "correct": 1506
+      },
+      "changed": {
+        "n": 2073,
+        "correct": 1560
+      },
+      "unseen_changed": {
+        "n": 623,
+        "correct": 478
+      },
+      "unseen_NOUN": {
+        "n": 365,
+        "correct": 302
+      },
+      "unseen_ADJ": {
+        "n": 205,
+        "correct": 181
+      },
+      "unseen_VERB": {
+        "n": 147,
+        "correct": 103
+      },
+      "unseen_AUX": {
+        "n": 0,
+        "correct": 0
+      },
+      "unseen_PROPN": {
+        "n": 254,
+        "correct": 213
+      },
+      "unseen_PRON": {
+        "n": 0,
+        "correct": 0
+      },
+      "unseen_DET": {
+        "n": 0,
+        "correct": 0
+      }
+    },
+    "suffix": {
+      "all": {
+        "n": 2859,
+        "correct": 2640
+      },
+      "unseen": {
+        "n": 971,
+        "correct": 880
+      },
+      "seen": {
+        "n": 1888,
+        "correct": 1760
+      },
+      "changed": {
+        "n": 2073,
+        "correct": 1873
+      },
+      "unseen_changed": {
+        "n": 623,
+        "correct": 546
+      },
+      "unseen_NOUN": {
+        "n": 365,
+        "correct": 335
+      },
+      "unseen_ADJ": {
+        "n": 205,
+        "correct": 190
+      },
+      "unseen_VERB": {
+        "n": 147,
+        "correct": 121
+      },
+      "unseen_AUX": {
+        "n": 0,
+        "correct": 0
+      },
+      "unseen_PROPN": {
+        "n": 254,
+        "correct": 234
+      },
+      "unseen_PRON": {
+        "n": 0,
+        "correct": 0
+      },
+      "unseen_DET": {
+        "n": 0,
+        "correct": 0
+      }
+    },
+    "hybrid": {
+      "all": {
+        "n": 2859,
+        "correct": 2644
+      },
+      "unseen": {
+        "n": 971,
+        "correct": 880
+      },
+      "seen": {
+        "n": 1888,
+        "correct": 1764
+      },
+      "changed": {
+        "n": 2073,
+        "correct": 1875
+      },
+      "unseen_changed": {
+        "n": 623,
+        "correct": 546
+      },
+      "unseen_NOUN": {
+        "n": 365,
+        "correct": 335
+      },
+      "unseen_ADJ": {
+        "n": 205,
+        "correct": 190
+      },
+      "unseen_VERB": {
+        "n": 147,
+        "correct": 121
+      },
+      "unseen_AUX": {
+        "n": 0,
+        "correct": 0
+      },
+      "unseen_PROPN": {
+        "n": 254,
+        "correct": 234
+      },
+      "unseen_PRON": {
+        "n": 0,
+        "correct": 0
+      },
+      "unseen_DET": {
+        "n": 0,
+        "correct": 0
+      }
+    }
+  },
+  "failures": [
+    {
+      "lemma": "уполномоченный",
+      "pos": "NOUN",
+      "features": "Animacy=Anim|Case=Ins|Gender=Masc|Number=Sing",
+      "pred": "уполномоченный",
+      "expected": "уполномоченным"
+    },
+    {
+      "lemma": "подготовить",
+      "pos": "VERB",
+      "features": "Animacy=Inan|Aspect=Perf|Case=Ins|Number=Plur|Tense=Past|VerbForm=Part|Voice=Pass",
+      "pred": "подготовитыми",
+      "expected": "подготовленными"
+    },
+    {
+      "lemma": "новур",
+      "pos": "PROPN",
+      "features": "Animacy=Inan|Case=Loc|Gender=Masc|Number=Sing",
+      "pred": "новур",
+      "expected": "новуре"
+    },
+    {
+      "lemma": "срубить",
+      "pos": "VERB",
+      "features": "Animacy=Inan|Aspect=Perf|Case=Nom|Gender=Neut|Number=Sing|Tense=Past|Variant=Short|VerbForm=Part|Voice=Pass",
+      "pred": "срубено",
+      "expected": "срублено"
+    },
+    {
+      "lemma": "орел",
+      "pos": "PROPN",
+      "features": "Animacy=Inan|Case=Nom|Gender=Masc|Number=Sing",
+      "pred": "орел",
+      "expected": "орёл"
+    },
+    {
+      "lemma": "авиаперевозка",
+      "pos": "NOUN",
+      "features": "Animacy=Inan|Case=Gen|Gender=Fem|Number=Plur",
+      "pred": "авиаперевозк",
+      "expected": "авиаперевозок"
+    },
+    {
+      "lemma": "сайид",
+      "pos": "PROPN",
+      "features": "Animacy=Anim|Case=Ins|Gender=Masc|Number=Sing",
+      "pred": "сайидом",
+      "expected": "сайид"
+    },
+    {
+      "lemma": "охотничий",
+      "pos": "ADJ",
+      "features": "Case=Ins|Degree=Pos|Gender=Fem|Number=Sing",
+      "pred": "охотничой",
+      "expected": "охотничьей"
+    },
+    {
+      "lemma": "каторжник",
+      "pos": "NOUN",
+      "features": "Animacy=Anim|Case=Acc|Gender=Masc|Number=Plur",
+      "pred": "каторжники",
+      "expected": "каторжников"
+    },
+    {
+      "lemma": "голос",
+      "pos": "NOUN",
+      "features": "Animacy=Inan|Case=Gen|Gender=Masc|Number=Plur",
+      "pred": "голос",
+      "expected": "голосов"
+    },
+    {
+      "lemma": "темный",
+      "pos": "ADJ",
+      "features": "Case=Gen|Degree=Pos|Number=Plur",
+      "pred": "темных",
+      "expected": "тёмных"
+    },
+    {
+      "lemma": "бояться",
+      "pos": "VERB",
+      "features": "Aspect=Imp|Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin|Voice=Mid",
+      "pred": "бояется",
+      "expected": "боюсь"
+    },
+    {
+      "lemma": "пожаловать",
+      "pos": "VERB",
+      "features": "Animacy=Anim|Aspect=Perf|Case=Gen|Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part|Voice=Pass",
+      "pred": "пожалованной",
+      "expected": "пожалованного"
+    },
+    {
+      "lemma": "козел",
+      "pos": "NOUN",
+      "features": "Animacy=Anim|Case=Acc|Gender=Masc|Number=Plur",
+      "pred": "козелы",
+      "expected": "козлов"
+    },
+    {
+      "lemma": "распространенный",
+      "pos": "ADJ",
+      "features": "Degree=Pos|Gender=Neut|Number=Sing|Variant=Short",
+      "pred": "распространенно",
+      "expected": "распространено"
+    }
+  ],
+  "examples": [
+    {
+      "lemmas": [
+        "новый",
+        "модель",
+        "помогать",
+        "исследователь",
+        "решать",
+        "сложный",
+        "задача"
+      ],
+      "output": "новая модель помогает исследователям решать сложные задачи.",
+      "unseen": [
+        "исследователь"
+      ]
+    },
+    {
+      "lemmas": [
+        "молодой",
+        "учительница",
+        "прочитать",
+        "интересный",
+        "книга"
+      ],
+      "output": "молодая учительница прочитала интересную книгу.",
+      "unseen": [
+        "прочитать"
+      ]
+    },
+    {
+      "lemmas": [
+        "маленький",
+        "робот",
+        "построить",
+        "прочный",
+        "мост"
+      ],
+      "output": "маленькие роботы построили прочный мост.",
+      "unseen": [
+        "робот",
+        "прочный",
+        "мост"
+      ]
+    }
+  ],
+  "dataset": {
+    "repository": "UniversalDependencies/UD_Russian-GSD",
+    "ref": "r2.17",
+    "ranges": [
+      {
+        "part": "train",
+        "start": 1,
+        "end": 12000,
+        "blob": "0b44cb343f2bfc70484b903c7df94c0764c2428b",
+        "lines": 12000
+      },
+      {
+        "part": "train",
+        "start": 12001,
+        "end": 24000,
+        "blob": "0b44cb343f2bfc70484b903c7df94c0764c2428b",
+        "lines": 12000
+      },
+      {
+        "part": "dev",
+        "start": 1,
+        "end": 6000,
+        "blob": "9b7d9a98fad6967dd2afc89511092ef66ef2afb1",
+        "lines": 6000
+      },
+      {
+        "part": "test",
+        "start": 1,
+        "end": 6000,
+        "blob": "cda06d77bd5bb40c3404dae961c0eea49a9cbb61",
+        "lines": 6000
+      }
+    ],
+    "license": "CC BY-SA 4.0; source attribution UD Russian-GSD, Ryan McDonald, Vitaly Nikolaev, Olga Lyashevskaya"
+  }
+}
