@@ -1,0 +1,21 @@
+'use strict';
+const fs = require('node:fs');
+const path = require('node:path');
+const zlib = require('node:zlib');
+const v8 = require('node:v8');
+const vm = require('node:vm');
+const [file, prefix='наука ', rawSeed='42'] = process.argv.slice(2);
+if (!file || !prefix) throw Error('Usage: node generate.cjs CHECKPOINT NONEMPTY_PREFIX [SEED]');
+const state = v8.deserialize(zlib.gunzipSync(fs.readFileSync(file)));
+if (state.format !== 1) throw Error('Unknown checkpoint version');
+const {alphabet,hist,K,L} = state;
+const ids = new Map(alphabet.map((x,i)=>[x,i]));
+const source = fs.readFileSync(path.join(__dirname,'..','cortical_language.js'),'utf8');
+const start = source.indexOf('class Cortex{');
+const stop = source.indexOf('const neural=[];',start);
+if (start < 0 || stop < 0) throw Error('Original V12 Cortex class missing');
+const Cortex = vm.runInNewContext('(' + source.slice(start,stop).trim() + ')',
+  {V:alphabet.length,K,L,hist,alphabet,ids,end:ids.get('↵'),unk:ids.get('�')});
+const model = new Cortex(state.width);
+Object.assign(model,state.state);
+console.log(model.sample(prefix, Number(rawSeed)));

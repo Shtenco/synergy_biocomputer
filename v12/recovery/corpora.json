@@ -1,0 +1,22 @@
+{
+  "train": {
+    "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Russian-GSD/71b92ce4c8da2b779450b0297abada721796425f/ru_gsd-ud-train.conllu",
+    "sha256": "f434e52cdc24a154df0de850b86ea0fc829d51f11d33211fa09753d3e3a35584",
+    "lines_used": 96000
+  },
+  "extra": {
+    "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Russian-SynTagRus/8b32a94d090be3f023c0c7bbd30804c84efe5f96/ru_syntagrus-ud-train-a.conllu",
+    "sha256": "f7574c3b76e9050f739da02650c16754e117afadf083779dde9c140aaac4ebb7",
+    "lines_used": 60000
+  },
+  "dev": {
+    "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Russian-GSD/71b92ce4c8da2b779450b0297abada721796425f/ru_gsd-ud-dev.conllu",
+    "sha256": "c83c6910d30e285adc3981693b03b360059367f18377fe0b95734a12b0a4f904",
+    "lines_used": 6000
+  },
+  "test": {
+    "url": "https://raw.githubusercontent.com/UniversalDependencies/UD_Russian-GSD/71b92ce4c8da2b779450b0297abada721796425f/ru_gsd-ud-test.conllu",
+    "sha256": "f0154fdc5a057de719bee82ae753bce2aba9ec99873d2aff4ae6c55310374c13",
+    "lines_used": 6000
+  }
+}
