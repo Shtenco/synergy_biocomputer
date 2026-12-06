@@ -1,0 +1,1261 @@
+{
+  "scope": "Local interactive transfer probe, NOT ARC-AGI-3.\nLearn an observed transition graph and plan to the nearest unexplored action.\nPhysical encoder is frozen V31 (2k cells); search/memory are host algorithms.\nNo coordinates, goal, map or reward model are passed to the policy.\n",
+  "budget": 80,
+  "official_score": null,
+  "official_episodes": 0,
+  "summary": {
+    "random_raw": {
+      "wins": 9,
+      "n": 24,
+      "mean_actions": 68.16666666666667,
+      "conflicts": 0
+    },
+    "visits_raw": {
+      "wins": 9,
+      "n": 24,
+      "mean_actions": 70.875,
+      "conflicts": 0
+    },
+    "graph_raw": {
+      "wins": 17,
+      "n": 24,
+      "mean_actions": 61.5,
+      "conflicts": 0
+    },
+    "visits_physical": {
+      "wins": 9,
+      "n": 24,
+      "mean_actions": 70.875,
+      "conflicts": 0
+    },
+    "graph_physical": {
+      "wins": 17,
+      "n": 24,
+      "mean_actions": 61.5,
+      "conflicts": 0
+    }
+  },
+  "physical_cache_entries": 348,
+  "physical_unique_keys": 348,
+  "physical": {
+    "cells": 2000.0,
+    "simulated_ms": 1044.0,
+    "min_mV": -90.73390197753906,
+    "max_mV": 64.72467803955078,
+    "min_ca_uM": 0.05001983419060707,
+    "max_ca_uM": 0.051640838384628296,
+    "min_atp_proxy": 0.9999982118606567,
+    "min_Ko_mM": 3.5,
+    "max_Ko_mM": 3.5001442432403564,
+    "distinct_spiking_cells": 413.0,
+    "invalid_compartment_steps": 0.0,
+    "arrivals": 308247.0,
+    "released_fraction_sum": 86477.44294199347,
+    "weight_update_events": 0.0,
+    "last_window_spikes": 82.0,
+    "mean_glia_proxy": 0.09703030530363321
+  },
+  "elapsed_s": 7.568570217999877,
+  "rows": [
+    {
+      "family": 0,
+      "seed": 3200,
+      "mode": "random",
+      "representation": "raw",
+      "won": false,
+      "actions": 80,
+      "transitions": 45,
+      "conflicts": 0
+    },
+    {
+      "family": 0,
+      "seed": 3200,
+      "mode": "visits",
+      "representation": "raw",
+      "won": true,
+      "actions": 67,
+      "transitions": 67,
+      "conflicts": 0
+    },
+    {
+      "family": 0,
+      "seed": 3200,
+      "mode": "graph",
+      "representation": "raw",
+      "won": true,
+      "actions": 67,
+      "transitions": 67,
+      "conflicts": 0
+    },
+    {
+      "family": 0,
+      "seed": 3200,
+      "mode": "visits",
+      "representation": "physical",
+      "won": true,
+      "actions": 67,
+      "transitions": 67,
+      "conflicts": 0
+    },
+    {
+      "family": 0,
+      "seed": 3200,
+      "mode": "graph",
+      "representation": "physical",
+      "won": true,
+      "actions": 67,
+      "transitions": 67,
+      "conflicts": 0
+    },
+    {
+      "family": 0,
+      "seed": 3201,
+      "mode": "random",
+      "representation": "raw",
+      "won": true,
+      "actions": 46,
+      "transitions": 32,
+      "conflicts": 0
+    },
+    {
+      "family": 0,
+      "seed": 3201,
+      "mode": "visits",
+      "representation": "raw",
+      "won": true,
+      "actions": 39,
+      "transitions": 38,
+      "conflicts": 0
+    },
+    {
+      "family": 0,
+      "seed": 3201,
+      "mode": "graph",
+      "representation": "raw",
+      "won": true,
+      "actions": 39,
+      "transitions": 38,
+      "conflicts": 0
+    },
+    {
+      "family": 0,
+      "seed": 3201,
+      "mode": "visits",
+      "representation": "physical",
+      "won": true,
+      "actions": 39,
+      "transitions": 38,
+      "conflicts": 0
+    },
+    {
+      "family": 0,
+      "seed": 3201,
+      "mode": "graph",
+      "representation": "physical",
+      "won": true,
+      "actions": 39,
+      "transitions": 38,
+      "conflicts": 0
+    },
+    {
+      "family": 0,
+      "seed": 3202,
+      "mode": "random",
+      "representation": "raw",
+      "won": false,
+      "actions": 80,
+      "transitions": 44,
+      "conflicts": 0
+    },
+    {
+      "family": 0,
+      "seed": 3202,
+      "mode": "visits",
+      "representation": "raw",
+      "won": false,
+      "actions": 80,
+      "transitions": 64,
+      "conflicts": 0
+    },
+    {
+      "family": 0,
+      "seed": 3202,
+      "mode": "graph",
+      "representation": "raw",
+      "won": true,
+      "actions": 71,
+      "transitions": 63,
+      "conflicts": 0
+    },
+    {
+      "family": 0,
+      "seed": 3202,
+      "mode": "visits",
+      "representation": "physical",
+      "won": false,
+      "actions": 80,
+      "transitions": 64,
+      "conflicts": 0
+    },
+    {
+      "family": 0,
+      "seed": 3202,
+      "mode": "graph",
+      "representation": "physical",
+      "won": true,
+      "actions": 71,
+      "transitions": 63,
+      "conflicts": 0
+    },
+    {
+      "family": 0,
+      "seed": 3203,
+      "mode": "random",
+      "representation": "raw",
+      "won": true,
+      "actions": 26,
+      "transitions": 21,
+      "conflicts": 0
+    },
+    {
+      "family": 0,
+      "seed": 3203,
+      "mode": "visits",
+      "representation": "raw",
+      "won": false,
+      "actions": 80,
+      "transitions": 76,
+      "conflicts": 0
+    },
+    {
+      "family": 0,
+      "seed": 3203,
+      "mode": "graph",
+      "representation": "raw",
+      "won": true,
+      "actions": 78,
+      "transitions": 69,
+      "conflicts": 0
+    },
+    {
+      "family": 0,
+      "seed": 3203,
+      "mode": "visits",
+      "representation": "physical",
+      "won": false,
+      "actions": 80,
+      "transitions": 76,
+      "conflicts": 0
+    },
+    {
+      "family": 0,
+      "seed": 3203,
+      "mode": "graph",
+      "representation": "physical",
+      "won": true,
+      "actions": 78,
+      "transitions": 69,
+      "conflicts": 0
+    },
+    {
+      "family": 0,
+      "seed": 3204,
+      "mode": "random",
+      "representation": "raw",
+      "won": true,
+      "actions": 61,
+      "transitions": 40,
+      "conflicts": 0
+    },
+    {
+      "family": 0,
+      "seed": 3204,
+      "mode": "visits",
+      "representation": "raw",
+      "won": false,
+      "actions": 80,
+      "transitions": 76,
+      "conflicts": 0
+    },
+    {
+      "family": 0,
+      "seed": 3204,
+      "mode": "graph",
+      "representation": "raw",
+      "won": true,
+      "actions": 28,
+      "transitions": 26,
+      "conflicts": 0
+    },
+    {
+      "family": 0,
+      "seed": 3204,
+      "mode": "visits",
+      "representation": "physical",
+      "won": false,
+      "actions": 80,
+      "transitions": 76,
+      "conflicts": 0
+    },
+    {
+      "family": 0,
+      "seed": 3204,
+      "mode": "graph",
+      "representation": "physical",
+      "won": true,
+      "actions": 28,
+      "transitions": 26,
+      "conflicts": 0
+    },
+    {
+      "family": 0,
+      "seed": 3205,
+      "mode": "random",
+      "representation": "raw",
+      "won": false,
+      "actions": 80,
+      "transitions": 42,
+      "conflicts": 0
+    },
+    {
+      "family": 0,
+      "seed": 3205,
+      "mode": "visits",
+      "representation": "raw",
+      "won": true,
+      "actions": 67,
+      "transitions": 47,
+      "conflicts": 0
+    },
+    {
+      "family": 0,
+      "seed": 3205,
+      "mode": "graph",
+      "representation": "raw",
+      "won": true,
+      "actions": 59,
+      "transitions": 54,
+      "conflicts": 0
+    },
+    {
+      "family": 0,
+      "seed": 3205,
+      "mode": "visits",
+      "representation": "physical",
+      "won": true,
+      "actions": 67,
+      "transitions": 47,
+      "conflicts": 0
+    },
+    {
+      "family": 0,
+      "seed": 3205,
+      "mode": "graph",
+      "representation": "physical",
+      "won": true,
+      "actions": 59,
+      "transitions": 54,
+      "conflicts": 0
+    },
+    {
+      "family": 0,
+      "seed": 3206,
+      "mode": "random",
+      "representation": "raw",
+      "won": true,
+      "actions": 58,
+      "transitions": 32,
+      "conflicts": 0
+    },
+    {
+      "family": 0,
+      "seed": 3206,
+      "mode": "visits",
+      "representation": "raw",
+      "won": true,
+      "actions": 24,
+      "transitions": 24,
+      "conflicts": 0
+    },
+    {
+      "family": 0,
+      "seed": 3206,
+      "mode": "graph",
+      "representation": "raw",
+      "won": true,
+      "actions": 24,
+      "transitions": 24,
+      "conflicts": 0
+    },
+    {
+      "family": 0,
+      "seed": 3206,
+      "mode": "visits",
+      "representation": "physical",
+      "won": true,
+      "actions": 24,
+      "transitions": 24,
+      "conflicts": 0
+    },
+    {
+      "family": 0,
+      "seed": 3206,
+      "mode": "graph",
+      "representation": "physical",
+      "won": true,
+      "actions": 24,
+      "transitions": 24,
+      "conflicts": 0
+    },
+    {
+      "family": 0,
+      "seed": 3207,
+      "mode": "random",
+      "representation": "raw",
+      "won": false,
+      "actions": 80,
+      "transitions": 43,
+      "conflicts": 0
+    },
+    {
+      "family": 0,
+      "seed": 3207,
+      "mode": "visits",
+      "representation": "raw",
+      "won": true,
+      "actions": 32,
+      "transitions": 32,
+      "conflicts": 0
+    },
+    {
+      "family": 0,
+      "seed": 3207,
+      "mode": "graph",
+      "representation": "raw",
+      "won": true,
+      "actions": 32,
+      "transitions": 32,
+      "conflicts": 0
+    },
+    {
+      "family": 0,
+      "seed": 3207,
+      "mode": "visits",
+      "representation": "physical",
+      "won": true,
+      "actions": 32,
+      "transitions": 32,
+      "conflicts": 0
+    },
+    {
+      "family": 0,
+      "seed": 3207,
+      "mode": "graph",
+      "representation": "physical",
+      "won": true,
+      "actions": 32,
+      "transitions": 32,
+      "conflicts": 0
+    },
+    {
+      "family": 1,
+      "seed": 3300,
+      "mode": "random",
+      "representation": "raw",
+      "won": true,
+      "actions": 80,
+      "transitions": 33,
+      "conflicts": 0
+    },
+    {
+      "family": 1,
+      "seed": 3300,
+      "mode": "visits",
+      "representation": "raw",
+      "won": true,
+      "actions": 79,
+      "transitions": 48,
+      "conflicts": 0
+    },
+    {
+      "family": 1,
+      "seed": 3300,
+      "mode": "graph",
+      "representation": "raw",
+      "won": true,
+      "actions": 68,
+      "transitions": 57,
+      "conflicts": 0
+    },
+    {
+      "family": 1,
+      "seed": 3300,
+      "mode": "visits",
+      "representation": "physical",
+      "won": true,
+      "actions": 79,
+      "transitions": 48,
+      "conflicts": 0
+    },
+    {
+      "family": 1,
+      "seed": 3300,
+      "mode": "graph",
+      "representation": "physical",
+      "won": true,
+      "actions": 68,
+      "transitions": 57,
+      "conflicts": 0
+    },
+    {
+      "family": 1,
+      "seed": 3301,
+      "mode": "random",
+      "representation": "raw",
+      "won": true,
+      "actions": 49,
+      "transitions": 26,
+      "conflicts": 0
+    },
+    {
+      "family": 1,
+      "seed": 3301,
+      "mode": "visits",
+      "representation": "raw",
+      "won": false,
+      "actions": 80,
+      "transitions": 54,
+      "conflicts": 0
+    },
+    {
+      "family": 1,
+      "seed": 3301,
+      "mode": "graph",
+      "representation": "raw",
+      "won": true,
+      "actions": 38,
+      "transitions": 34,
+      "conflicts": 0
+    },
+    {
+      "family": 1,
+      "seed": 3301,
+      "mode": "visits",
+      "representation": "physical",
+      "won": false,
+      "actions": 80,
+      "transitions": 54,
+      "conflicts": 0
+    },
+    {
+      "family": 1,
+      "seed": 3301,
+      "mode": "graph",
+      "representation": "physical",
+      "won": true,
+      "actions": 38,
+      "transitions": 34,
+      "conflicts": 0
+    },
+    {
+      "family": 1,
+      "seed": 3302,
+      "mode": "random",
+      "representation": "raw",
+      "won": true,
+      "actions": 53,
+      "transitions": 24,
+      "conflicts": 0
+    },
+    {
+      "family": 1,
+      "seed": 3302,
+      "mode": "visits",
+      "representation": "raw",
+      "won": false,
+      "actions": 80,
+      "transitions": 45,
+      "conflicts": 0
+    },
+    {
+      "family": 1,
+      "seed": 3302,
+      "mode": "graph",
+      "representation": "raw",
+      "won": true,
+      "actions": 50,
+      "transitions": 42,
+      "conflicts": 0
+    },
+    {
+      "family": 1,
+      "seed": 3302,
+      "mode": "visits",
+      "representation": "physical",
+      "won": false,
+      "actions": 80,
+      "transitions": 45,
+      "conflicts": 0
+    },
+    {
+      "family": 1,
+      "seed": 3302,
+      "mode": "graph",
+      "representation": "physical",
+      "won": true,
+      "actions": 50,
+      "transitions": 42,
+      "conflicts": 0
+    },
+    {
+      "family": 1,
+      "seed": 3303,
+      "mode": "random",
+      "representation": "raw",
+      "won": false,
+      "actions": 80,
+      "transitions": 37,
+      "conflicts": 0
+    },
+    {
+      "family": 1,
+      "seed": 3303,
+      "mode": "visits",
+      "representation": "raw",
+      "won": true,
+      "actions": 62,
+      "transitions": 51,
+      "conflicts": 0
+    },
+    {
+      "family": 1,
+      "seed": 3303,
+      "mode": "graph",
+      "representation": "raw",
+      "won": true,
+      "actions": 58,
+      "transitions": 52,
+      "conflicts": 0
+    },
+    {
+      "family": 1,
+      "seed": 3303,
+      "mode": "visits",
+      "representation": "physical",
+      "won": true,
+      "actions": 62,
+      "transitions": 51,
+      "conflicts": 0
+    },
+    {
+      "family": 1,
+      "seed": 3303,
+      "mode": "graph",
+      "representation": "physical",
+      "won": true,
+      "actions": 58,
+      "transitions": 52,
+      "conflicts": 0
+    },
+    {
+      "family": 1,
+      "seed": 3304,
+      "mode": "random",
+      "representation": "raw",
+      "won": false,
+      "actions": 80,
+      "transitions": 24,
+      "conflicts": 0
+    },
+    {
+      "family": 1,
+      "seed": 3304,
+      "mode": "visits",
+      "representation": "raw",
+      "won": true,
+      "actions": 51,
+      "transitions": 40,
+      "conflicts": 0
+    },
+    {
+      "family": 1,
+      "seed": 3304,
+      "mode": "graph",
+      "representation": "raw",
+      "won": true,
+      "actions": 49,
+      "transitions": 42,
+      "conflicts": 0
+    },
+    {
+      "family": 1,
+      "seed": 3304,
+      "mode": "visits",
+      "representation": "physical",
+      "won": true,
+      "actions": 51,
+      "transitions": 40,
+      "conflicts": 0
+    },
+    {
+      "family": 1,
+      "seed": 3304,
+      "mode": "graph",
+      "representation": "physical",
+      "won": true,
+      "actions": 49,
+      "transitions": 42,
+      "conflicts": 0
+    },
+    {
+      "family": 1,
+      "seed": 3305,
+      "mode": "random",
+      "representation": "raw",
+      "won": true,
+      "actions": 23,
+      "transitions": 22,
+      "conflicts": 0
+    },
+    {
+      "family": 1,
+      "seed": 3305,
+      "mode": "visits",
+      "representation": "raw",
+      "won": false,
+      "actions": 80,
+      "transitions": 51,
+      "conflicts": 0
+    },
+    {
+      "family": 1,
+      "seed": 3305,
+      "mode": "graph",
+      "representation": "raw",
+      "won": false,
+      "actions": 80,
+      "transitions": 68,
+      "conflicts": 0
+    },
+    {
+      "family": 1,
+      "seed": 3305,
+      "mode": "visits",
+      "representation": "physical",
+      "won": false,
+      "actions": 80,
+      "transitions": 51,
+      "conflicts": 0
+    },
+    {
+      "family": 1,
+      "seed": 3305,
+      "mode": "graph",
+      "representation": "physical",
+      "won": false,
+      "actions": 80,
+      "transitions": 68,
+      "conflicts": 0
+    },
+    {
+      "family": 1,
+      "seed": 3306,
+      "mode": "random",
+      "representation": "raw",
+      "won": true,
+      "actions": 40,
+      "transitions": 24,
+      "conflicts": 0
+    },
+    {
+      "family": 1,
+      "seed": 3306,
+      "mode": "visits",
+      "representation": "raw",
+      "won": true,
+      "actions": 80,
+      "transitions": 45,
+      "conflicts": 0
+    },
+    {
+      "family": 1,
+      "seed": 3306,
+      "mode": "graph",
+      "representation": "raw",
+      "won": true,
+      "actions": 61,
+      "transitions": 51,
+      "conflicts": 0
+    },
+    {
+      "family": 1,
+      "seed": 3306,
+      "mode": "visits",
+      "representation": "physical",
+      "won": true,
+      "actions": 80,
+      "transitions": 45,
+      "conflicts": 0
+    },
+    {
+      "family": 1,
+      "seed": 3306,
+      "mode": "graph",
+      "representation": "physical",
+      "won": true,
+      "actions": 61,
+      "transitions": 51,
+      "conflicts": 0
+    },
+    {
+      "family": 1,
+      "seed": 3307,
+      "mode": "random",
+      "representation": "raw",
+      "won": false,
+      "actions": 80,
+      "transitions": 20,
+      "conflicts": 0
+    },
+    {
+      "family": 1,
+      "seed": 3307,
+      "mode": "visits",
+      "representation": "raw",
+      "won": false,
+      "actions": 80,
+      "transitions": 46,
+      "conflicts": 0
+    },
+    {
+      "family": 1,
+      "seed": 3307,
+      "mode": "graph",
+      "representation": "raw",
+      "won": true,
+      "actions": 48,
+      "transitions": 43,
+      "conflicts": 0
+    },
+    {
+      "family": 1,
+      "seed": 3307,
+      "mode": "visits",
+      "representation": "physical",
+      "won": false,
+      "actions": 80,
+      "transitions": 46,
+      "conflicts": 0
+    },
+    {
+      "family": 1,
+      "seed": 3307,
+      "mode": "graph",
+      "representation": "physical",
+      "won": true,
+      "actions": 48,
+      "transitions": 43,
+      "conflicts": 0
+    },
+    {
+      "family": 2,
+      "seed": 3400,
+      "mode": "random",
+      "representation": "raw",
+      "won": false,
+      "actions": 80,
+      "transitions": 48,
+      "conflicts": 0
+    },
+    {
+      "family": 2,
+      "seed": 3400,
+      "mode": "visits",
+      "representation": "raw",
+      "won": false,
+      "actions": 80,
+      "transitions": 70,
+      "conflicts": 0
+    },
+    {
+      "family": 2,
+      "seed": 3400,
+      "mode": "graph",
+      "representation": "raw",
+      "won": false,
+      "actions": 80,
+      "transitions": 74,
+      "conflicts": 0
+    },
+    {
+      "family": 2,
+      "seed": 3400,
+      "mode": "visits",
+      "representation": "physical",
+      "won": false,
+      "actions": 80,
+      "transitions": 70,
+      "conflicts": 0
+    },
+    {
+      "family": 2,
+      "seed": 3400,
+      "mode": "graph",
+      "representation": "physical",
+      "won": false,
+      "actions": 80,
+      "transitions": 74,
+      "conflicts": 0
+    },
+    {
+      "family": 2,
+      "seed": 3401,
+      "mode": "random",
+      "representation": "raw",
+      "won": false,
+      "actions": 80,
+      "transitions": 39,
+      "conflicts": 0
+    },
+    {
+      "family": 2,
+      "seed": 3401,
+      "mode": "visits",
+      "representation": "raw",
+      "won": false,
+      "actions": 80,
+      "transitions": 69,
+      "conflicts": 0
+    },
+    {
+      "family": 2,
+      "seed": 3401,
+      "mode": "graph",
+      "representation": "raw",
+      "won": true,
+      "actions": 76,
+      "transitions": 70,
+      "conflicts": 0
+    },
+    {
+      "family": 2,
+      "seed": 3401,
+      "mode": "visits",
+      "representation": "physical",
+      "won": false,
+      "actions": 80,
+      "transitions": 69,
+      "conflicts": 0
+    },
+    {
+      "family": 2,
+      "seed": 3401,
+      "mode": "graph",
+      "representation": "physical",
+      "won": true,
+      "actions": 76,
+      "transitions": 70,
+      "conflicts": 0
+    },
+    {
+      "family": 2,
+      "seed": 3402,
+      "mode": "random",
+      "representation": "raw",
+      "won": false,
+      "actions": 80,
+      "transitions": 39,
+      "conflicts": 0
+    },
+    {
+      "family": 2,
+      "seed": 3402,
+      "mode": "visits",
+      "representation": "raw",
+      "won": false,
+      "actions": 80,
+      "transitions": 67,
+      "conflicts": 0
+    },
+    {
+      "family": 2,
+      "seed": 3402,
+      "mode": "graph",
+      "representation": "raw",
+      "won": false,
+      "actions": 80,
+      "transitions": 75,
+      "conflicts": 0
+    },
+    {
+      "family": 2,
+      "seed": 3402,
+      "mode": "visits",
+      "representation": "physical",
+      "won": false,
+      "actions": 80,
+      "transitions": 67,
+      "conflicts": 0
+    },
+    {
+      "family": 2,
+      "seed": 3402,
+      "mode": "graph",
+      "representation": "physical",
+      "won": false,
+      "actions": 80,
+      "transitions": 75,
+      "conflicts": 0
+    },
+    {
+      "family": 2,
+      "seed": 3403,
+      "mode": "random",
+      "representation": "raw",
+      "won": false,
+      "actions": 80,
+      "transitions": 48,
+      "conflicts": 0
+    },
+    {
+      "family": 2,
+      "seed": 3403,
+      "mode": "visits",
+      "representation": "raw",
+      "won": false,
+      "actions": 80,
+      "transitions": 69,
+      "conflicts": 0
+    },
+    {
+      "family": 2,
+      "seed": 3403,
+      "mode": "graph",
+      "representation": "raw",
+      "won": false,
+      "actions": 80,
+      "transitions": 73,
+      "conflicts": 0
+    },
+    {
+      "family": 2,
+      "seed": 3403,
+      "mode": "visits",
+      "representation": "physical",
+      "won": false,
+      "actions": 80,
+      "transitions": 69,
+      "conflicts": 0
+    },
+    {
+      "family": 2,
+      "seed": 3403,
+      "mode": "graph",
+      "representation": "physical",
+      "won": false,
+      "actions": 80,
+      "transitions": 73,
+      "conflicts": 0
+    },
+    {
+      "family": 2,
+      "seed": 3404,
+      "mode": "random",
+      "representation": "raw",
+      "won": false,
+      "actions": 80,
+      "transitions": 39,
+      "conflicts": 0
+    },
+    {
+      "family": 2,
+      "seed": 3404,
+      "mode": "visits",
+      "representation": "raw",
+      "won": false,
+      "actions": 80,
+      "transitions": 56,
+      "conflicts": 0
+    },
+    {
+      "family": 2,
+      "seed": 3404,
+      "mode": "graph",
+      "representation": "raw",
+      "won": false,
+      "actions": 80,
+      "transitions": 71,
+      "conflicts": 0
+    },
+    {
+      "family": 2,
+      "seed": 3404,
+      "mode": "visits",
+      "representation": "physical",
+      "won": false,
+      "actions": 80,
+      "transitions": 56,
+      "conflicts": 0
+    },
+    {
+      "family": 2,
+      "seed": 3404,
+      "mode": "graph",
+      "representation": "physical",
+      "won": false,
+      "actions": 80,
+      "transitions": 71,
+      "conflicts": 0
+    },
+    {
+      "family": 2,
+      "seed": 3405,
+      "mode": "random",
+      "representation": "raw",
+      "won": false,
+      "actions": 80,
+      "transitions": 47,
+      "conflicts": 0
+    },
+    {
+      "family": 2,
+      "seed": 3405,
+      "mode": "visits",
+      "representation": "raw",
+      "won": false,
+      "actions": 80,
+      "transitions": 54,
+      "conflicts": 0
+    },
+    {
+      "family": 2,
+      "seed": 3405,
+      "mode": "graph",
+      "representation": "raw",
+      "won": false,
+      "actions": 80,
+      "transitions": 73,
+      "conflicts": 0
+    },
+    {
+      "family": 2,
+      "seed": 3405,
+      "mode": "visits",
+      "representation": "physical",
+      "won": false,
+      "actions": 80,
+      "transitions": 54,
+      "conflicts": 0
+    },
+    {
+      "family": 2,
+      "seed": 3405,
+      "mode": "graph",
+      "representation": "physical",
+      "won": false,
+      "actions": 80,
+      "transitions": 73,
+      "conflicts": 0
+    },
+    {
+      "family": 2,
+      "seed": 3406,
+      "mode": "random",
+      "representation": "raw",
+      "won": false,
+      "actions": 80,
+      "transitions": 34,
+      "conflicts": 0
+    },
+    {
+      "family": 2,
+      "seed": 3406,
+      "mode": "visits",
+      "representation": "raw",
+      "won": false,
+      "actions": 80,
+      "transitions": 51,
+      "conflicts": 0
+    },
+    {
+      "family": 2,
+      "seed": 3406,
+      "mode": "graph",
+      "representation": "raw",
+      "won": true,
+      "actions": 70,
+      "transitions": 59,
+      "conflicts": 0
+    },
+    {
+      "family": 2,
+      "seed": 3406,
+      "mode": "visits",
+      "representation": "physical",
+      "won": false,
+      "actions": 80,
+      "transitions": 51,
+      "conflicts": 0
+    },
+    {
+      "family": 2,
+      "seed": 3406,
+      "mode": "graph",
+      "representation": "physical",
+      "won": true,
+      "actions": 70,
+      "transitions": 59,
+      "conflicts": 0
+    },
+    {
+      "family": 2,
+      "seed": 3407,
+      "mode": "random",
+      "representation": "raw",
+      "won": false,
+      "actions": 80,
+      "transitions": 31,
+      "conflicts": 0
+    },
+    {
+      "family": 2,
+      "seed": 3407,
+      "mode": "visits",
+      "representation": "raw",
+      "won": false,
+      "actions": 80,
+      "transitions": 59,
+      "conflicts": 0
+    },
+    {
+      "family": 2,
+      "seed": 3407,
+      "mode": "graph",
+      "representation": "raw",
+      "won": false,
+      "actions": 80,
+      "transitions": 71,
+      "conflicts": 0
+    },
+    {
+      "family": 2,
+      "seed": 3407,
+      "mode": "visits",
+      "representation": "physical",
+      "won": false,
+      "actions": 80,
+      "transitions": 59,
+      "conflicts": 0
+    },
+    {
+      "family": 2,
+      "seed": 3407,
+      "mode": "graph",
+      "representation": "physical",
+      "won": false,
+      "actions": 80,
+      "transitions": 71,
+      "conflicts": 0
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "inputs": {
+    "corpus": "31ebc1a5385c53abe88365dba039551f0839941126a18ae8ede13aa4c4e71e09",
+    "binary": "8f13634ba7ec3d788a3cef943f8d9b574c20283f37afd790c84884e7beb28c65",
+    "graph": "c1ff13ca731a7fe9af62bfd43323ddea171af4541dd1003bc47c6b19ccf3a5a8",
+    "report": "b3e1d6407f5cbf4d20e978133457862023d21b23f5969b86f3d944640d3d903d",
+    "base": "c0e4a8a33848e7374def379e9cb0c51dbdf515fc107dd0bfbafe1a353c531c49",
+    "legacy_capacity": "001cab1b64f2a6ff8f2bc2a9e34fea04f7178efadb851ebf93af6b993e706b77",
+    "lex26_500k.npz": "58cffd52d048b38e4a8a00c80bd9c477979769265bd7924d4778d0ae8d7dcb11",
+    "lex26_trainstats.npz": "74688023b2facc4174eadf6e5717e35928c30619a203feaccfdcc08f47a3a997",
+    "parent_v25/concept25_500k.npz": "5c7678b1ceda6f8fd86b2dfbf8398d386b431e048646e25351be77e163d10178",
+    "parent_v25/parent_v24/parent_chain23.npz": "2a69cfbc55cef67eb73b5fa7b727f4d0414932b1d25bd044409904c39dbb2bf3",
+    "parent_v25/parent_v24/weights24_500k.npz": "580abacff553523bd279e4296166a4744d1d5c9d1bc17d1fe33f269754b184fa"
+  },
+  "next_index": 7,
+  "processed": 7,
+  "scope": "60 steps (6 ms) per record, visual features from three rendered frames, auditory features from actual eSpeak waveforms; no resets; only bank31 plastic; not proof of linguistic learning.",
+  "files": {
+    "base.bin": "f4564050d4f6e090956371913d5e650138c824d4e99f81d23561ee4a3b2ad93c",
+    "bank.bin": "9c8b266c18ccac5ac27acf2dfd034f7ac6a88502ba75fa7a300c4cbd1f7f46e1",
+    "active.npy": "e79cb31f3b8578e885fdb7a223da1547bdcee3134588f20f3fd2810b40a2c137"
+  },
+  "physical": {
+    "cells": 500000.0,
+    "simulated_ms": 42.0,
+    "min_mV": -92.7094497680664,
+    "max_mV": 65.420166015625,
+    "min_ca_uM": 0.05003424733877182,
+    "max_ca_uM": 0.7734808921813965,
+    "min_atp_proxy": 0.9999749660491943,
+    "min_Ko_mM": 3.513519287109375,
+    "max_Ko_mM": 3.5293948650360107,
+    "distinct_spiking_cells": 384387.0,
+    "invalid_compartment_steps": 0.0,
+    "arrivals": 259281219.0,
+    "released_fraction_sum": 30823079.441103365,
+    "weight_update_events": 0.0,
+    "last_window_spikes": 86063.0,
+    "mean_glia_proxy": 0.07013819306666846
+  },
+  "counts": {
+    "parent_slots": 24509280,
+    "new_slots": 24509280,
+    "total_slots": 49018560,
+    "update_events": 102737976,
+    "new_nonzero": 19357140
+  },
+  "wall_s": 23.18096898099975
+}
