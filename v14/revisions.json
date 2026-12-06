@@ -1,0 +1,1392 @@
+{
+  "summary": {
+    "one": {
+      "n": 36,
+      "updated": 24,
+      "retained": 72,
+      "attempts": 36,
+      "declined": 0
+    },
+    "verify": {
+      "n": 36,
+      "updated": 34,
+      "retained": 72,
+      "attempts": 55,
+      "declined": 2
+    }
+  },
+  "trials": [
+    {
+      "mapping": [
+        0,
+        1,
+        2
+      ],
+      "key": 0,
+      "value": 1,
+      "mode": "one",
+      "pred": [
+        1,
+        1,
+        2
+      ],
+      "accepted": null,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        0,
+        1,
+        2
+      ],
+      "key": 0,
+      "value": 1,
+      "mode": "verify",
+      "pred": [
+        1,
+        1,
+        2
+      ],
+      "accepted": true,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        0,
+        1,
+        2
+      ],
+      "key": 0,
+      "value": 2,
+      "mode": "one",
+      "pred": [
+        2,
+        1,
+        2
+      ],
+      "accepted": null,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        0,
+        1,
+        2
+      ],
+      "key": 0,
+      "value": 2,
+      "mode": "verify",
+      "pred": [
+        2,
+        1,
+        2
+      ],
+      "accepted": true,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        0,
+        1,
+        2
+      ],
+      "key": 1,
+      "value": 0,
+      "mode": "one",
+      "pred": [
+        0,
+        0,
+        2
+      ],
+      "accepted": null,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        0,
+        1,
+        2
+      ],
+      "key": 1,
+      "value": 0,
+      "mode": "verify",
+      "pred": [
+        0,
+        0,
+        2
+      ],
+      "accepted": true,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        0,
+        1,
+        2
+      ],
+      "key": 1,
+      "value": 2,
+      "mode": "one",
+      "pred": [
+        0,
+        2,
+        2
+      ],
+      "accepted": null,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        0,
+        1,
+        2
+      ],
+      "key": 1,
+      "value": 2,
+      "mode": "verify",
+      "pred": [
+        0,
+        2,
+        2
+      ],
+      "accepted": true,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        0,
+        1,
+        2
+      ],
+      "key": 2,
+      "value": 0,
+      "mode": "one",
+      "pred": [
+        0,
+        1,
+        null
+      ],
+      "accepted": null,
+      "attempts": 1,
+      "updated": false,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        0,
+        1,
+        2
+      ],
+      "key": 2,
+      "value": 0,
+      "mode": "verify",
+      "pred": [
+        0,
+        1,
+        2
+      ],
+      "accepted": false,
+      "attempts": 3,
+      "updated": false,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        0,
+        1,
+        2
+      ],
+      "key": 2,
+      "value": 1,
+      "mode": "one",
+      "pred": [
+        0,
+        1,
+        null
+      ],
+      "accepted": null,
+      "attempts": 1,
+      "updated": false,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        0,
+        1,
+        2
+      ],
+      "key": 2,
+      "value": 1,
+      "mode": "verify",
+      "pred": [
+        0,
+        1,
+        1
+      ],
+      "accepted": true,
+      "attempts": 3,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        0,
+        2,
+        1
+      ],
+      "key": 0,
+      "value": 1,
+      "mode": "one",
+      "pred": [
+        1,
+        2,
+        1
+      ],
+      "accepted": null,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        0,
+        2,
+        1
+      ],
+      "key": 0,
+      "value": 1,
+      "mode": "verify",
+      "pred": [
+        1,
+        2,
+        1
+      ],
+      "accepted": true,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        0,
+        2,
+        1
+      ],
+      "key": 0,
+      "value": 2,
+      "mode": "one",
+      "pred": [
+        2,
+        2,
+        1
+      ],
+      "accepted": null,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        0,
+        2,
+        1
+      ],
+      "key": 0,
+      "value": 2,
+      "mode": "verify",
+      "pred": [
+        2,
+        2,
+        1
+      ],
+      "accepted": true,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        0,
+        2,
+        1
+      ],
+      "key": 1,
+      "value": 0,
+      "mode": "one",
+      "pred": [
+        0,
+        0,
+        1
+      ],
+      "accepted": null,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        0,
+        2,
+        1
+      ],
+      "key": 1,
+      "value": 0,
+      "mode": "verify",
+      "pred": [
+        0,
+        0,
+        1
+      ],
+      "accepted": true,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        0,
+        2,
+        1
+      ],
+      "key": 1,
+      "value": 1,
+      "mode": "one",
+      "pred": [
+        0,
+        1,
+        1
+      ],
+      "accepted": null,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        0,
+        2,
+        1
+      ],
+      "key": 1,
+      "value": 1,
+      "mode": "verify",
+      "pred": [
+        0,
+        1,
+        1
+      ],
+      "accepted": true,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        0,
+        2,
+        1
+      ],
+      "key": 2,
+      "value": 0,
+      "mode": "one",
+      "pred": [
+        0,
+        2,
+        null
+      ],
+      "accepted": null,
+      "attempts": 1,
+      "updated": false,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        0,
+        2,
+        1
+      ],
+      "key": 2,
+      "value": 0,
+      "mode": "verify",
+      "pred": [
+        0,
+        2,
+        0
+      ],
+      "accepted": true,
+      "attempts": 3,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        0,
+        2,
+        1
+      ],
+      "key": 2,
+      "value": 2,
+      "mode": "one",
+      "pred": [
+        0,
+        2,
+        null
+      ],
+      "accepted": null,
+      "attempts": 1,
+      "updated": false,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        0,
+        2,
+        1
+      ],
+      "key": 2,
+      "value": 2,
+      "mode": "verify",
+      "pred": [
+        0,
+        2,
+        2
+      ],
+      "accepted": true,
+      "attempts": 3,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        1,
+        0,
+        2
+      ],
+      "key": 0,
+      "value": 0,
+      "mode": "one",
+      "pred": [
+        0,
+        0,
+        2
+      ],
+      "accepted": null,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        1,
+        0,
+        2
+      ],
+      "key": 0,
+      "value": 0,
+      "mode": "verify",
+      "pred": [
+        0,
+        0,
+        2
+      ],
+      "accepted": true,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        1,
+        0,
+        2
+      ],
+      "key": 0,
+      "value": 2,
+      "mode": "one",
+      "pred": [
+        2,
+        0,
+        2
+      ],
+      "accepted": null,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        1,
+        0,
+        2
+      ],
+      "key": 0,
+      "value": 2,
+      "mode": "verify",
+      "pred": [
+        2,
+        0,
+        2
+      ],
+      "accepted": true,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        1,
+        0,
+        2
+      ],
+      "key": 1,
+      "value": 1,
+      "mode": "one",
+      "pred": [
+        1,
+        1,
+        2
+      ],
+      "accepted": null,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        1,
+        0,
+        2
+      ],
+      "key": 1,
+      "value": 1,
+      "mode": "verify",
+      "pred": [
+        1,
+        1,
+        2
+      ],
+      "accepted": true,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        1,
+        0,
+        2
+      ],
+      "key": 1,
+      "value": 2,
+      "mode": "one",
+      "pred": [
+        1,
+        2,
+        2
+      ],
+      "accepted": null,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        1,
+        0,
+        2
+      ],
+      "key": 1,
+      "value": 2,
+      "mode": "verify",
+      "pred": [
+        1,
+        2,
+        2
+      ],
+      "accepted": true,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        1,
+        0,
+        2
+      ],
+      "key": 2,
+      "value": 0,
+      "mode": "one",
+      "pred": [
+        1,
+        0,
+        null
+      ],
+      "accepted": null,
+      "attempts": 1,
+      "updated": false,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        1,
+        0,
+        2
+      ],
+      "key": 2,
+      "value": 0,
+      "mode": "verify",
+      "pred": [
+        1,
+        0,
+        2
+      ],
+      "accepted": false,
+      "attempts": 3,
+      "updated": false,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        1,
+        0,
+        2
+      ],
+      "key": 2,
+      "value": 1,
+      "mode": "one",
+      "pred": [
+        1,
+        0,
+        null
+      ],
+      "accepted": null,
+      "attempts": 1,
+      "updated": false,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        1,
+        0,
+        2
+      ],
+      "key": 2,
+      "value": 1,
+      "mode": "verify",
+      "pred": [
+        1,
+        0,
+        1
+      ],
+      "accepted": true,
+      "attempts": 3,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        1,
+        2,
+        0
+      ],
+      "key": 0,
+      "value": 0,
+      "mode": "one",
+      "pred": [
+        0,
+        2,
+        0
+      ],
+      "accepted": null,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        1,
+        2,
+        0
+      ],
+      "key": 0,
+      "value": 0,
+      "mode": "verify",
+      "pred": [
+        0,
+        2,
+        0
+      ],
+      "accepted": true,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        1,
+        2,
+        0
+      ],
+      "key": 0,
+      "value": 2,
+      "mode": "one",
+      "pred": [
+        2,
+        2,
+        0
+      ],
+      "accepted": null,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        1,
+        2,
+        0
+      ],
+      "key": 0,
+      "value": 2,
+      "mode": "verify",
+      "pred": [
+        2,
+        2,
+        0
+      ],
+      "accepted": true,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        1,
+        2,
+        0
+      ],
+      "key": 1,
+      "value": 0,
+      "mode": "one",
+      "pred": [
+        1,
+        0,
+        0
+      ],
+      "accepted": null,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        1,
+        2,
+        0
+      ],
+      "key": 1,
+      "value": 0,
+      "mode": "verify",
+      "pred": [
+        1,
+        0,
+        0
+      ],
+      "accepted": true,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        1,
+        2,
+        0
+      ],
+      "key": 1,
+      "value": 1,
+      "mode": "one",
+      "pred": [
+        1,
+        1,
+        0
+      ],
+      "accepted": null,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        1,
+        2,
+        0
+      ],
+      "key": 1,
+      "value": 1,
+      "mode": "verify",
+      "pred": [
+        1,
+        1,
+        0
+      ],
+      "accepted": true,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        1,
+        2,
+        0
+      ],
+      "key": 2,
+      "value": 1,
+      "mode": "one",
+      "pred": [
+        1,
+        2,
+        null
+      ],
+      "accepted": null,
+      "attempts": 1,
+      "updated": false,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        1,
+        2,
+        0
+      ],
+      "key": 2,
+      "value": 1,
+      "mode": "verify",
+      "pred": [
+        1,
+        2,
+        1
+      ],
+      "accepted": true,
+      "attempts": 2,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        1,
+        2,
+        0
+      ],
+      "key": 2,
+      "value": 2,
+      "mode": "one",
+      "pred": [
+        1,
+        2,
+        null
+      ],
+      "accepted": null,
+      "attempts": 1,
+      "updated": false,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        1,
+        2,
+        0
+      ],
+      "key": 2,
+      "value": 2,
+      "mode": "verify",
+      "pred": [
+        1,
+        2,
+        2
+      ],
+      "accepted": true,
+      "attempts": 2,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        2,
+        0,
+        1
+      ],
+      "key": 0,
+      "value": 0,
+      "mode": "one",
+      "pred": [
+        0,
+        0,
+        1
+      ],
+      "accepted": null,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        2,
+        0,
+        1
+      ],
+      "key": 0,
+      "value": 0,
+      "mode": "verify",
+      "pred": [
+        0,
+        0,
+        1
+      ],
+      "accepted": true,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        2,
+        0,
+        1
+      ],
+      "key": 0,
+      "value": 1,
+      "mode": "one",
+      "pred": [
+        1,
+        0,
+        1
+      ],
+      "accepted": null,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        2,
+        0,
+        1
+      ],
+      "key": 0,
+      "value": 1,
+      "mode": "verify",
+      "pred": [
+        1,
+        0,
+        1
+      ],
+      "accepted": true,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        2,
+        0,
+        1
+      ],
+      "key": 1,
+      "value": 1,
+      "mode": "one",
+      "pred": [
+        2,
+        1,
+        1
+      ],
+      "accepted": null,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        2,
+        0,
+        1
+      ],
+      "key": 1,
+      "value": 1,
+      "mode": "verify",
+      "pred": [
+        2,
+        1,
+        1
+      ],
+      "accepted": true,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        2,
+        0,
+        1
+      ],
+      "key": 1,
+      "value": 2,
+      "mode": "one",
+      "pred": [
+        2,
+        2,
+        1
+      ],
+      "accepted": null,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        2,
+        0,
+        1
+      ],
+      "key": 1,
+      "value": 2,
+      "mode": "verify",
+      "pred": [
+        2,
+        2,
+        1
+      ],
+      "accepted": true,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        2,
+        0,
+        1
+      ],
+      "key": 2,
+      "value": 0,
+      "mode": "one",
+      "pred": [
+        2,
+        0,
+        null
+      ],
+      "accepted": null,
+      "attempts": 1,
+      "updated": false,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        2,
+        0,
+        1
+      ],
+      "key": 2,
+      "value": 0,
+      "mode": "verify",
+      "pred": [
+        2,
+        0,
+        0
+      ],
+      "accepted": true,
+      "attempts": 3,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        2,
+        0,
+        1
+      ],
+      "key": 2,
+      "value": 2,
+      "mode": "one",
+      "pred": [
+        2,
+        0,
+        null
+      ],
+      "accepted": null,
+      "attempts": 1,
+      "updated": false,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        2,
+        0,
+        1
+      ],
+      "key": 2,
+      "value": 2,
+      "mode": "verify",
+      "pred": [
+        2,
+        0,
+        2
+      ],
+      "accepted": true,
+      "attempts": 2,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        2,
+        1,
+        0
+      ],
+      "key": 0,
+      "value": 0,
+      "mode": "one",
+      "pred": [
+        0,
+        1,
+        0
+      ],
+      "accepted": null,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        2,
+        1,
+        0
+      ],
+      "key": 0,
+      "value": 0,
+      "mode": "verify",
+      "pred": [
+        0,
+        1,
+        0
+      ],
+      "accepted": true,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        2,
+        1,
+        0
+      ],
+      "key": 0,
+      "value": 1,
+      "mode": "one",
+      "pred": [
+        1,
+        1,
+        0
+      ],
+      "accepted": null,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        2,
+        1,
+        0
+      ],
+      "key": 0,
+      "value": 1,
+      "mode": "verify",
+      "pred": [
+        1,
+        1,
+        0
+      ],
+      "accepted": true,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        2,
+        1,
+        0
+      ],
+      "key": 1,
+      "value": 0,
+      "mode": "one",
+      "pred": [
+        2,
+        0,
+        0
+      ],
+      "accepted": null,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        2,
+        1,
+        0
+      ],
+      "key": 1,
+      "value": 0,
+      "mode": "verify",
+      "pred": [
+        2,
+        0,
+        0
+      ],
+      "accepted": true,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        2,
+        1,
+        0
+      ],
+      "key": 1,
+      "value": 2,
+      "mode": "one",
+      "pred": [
+        2,
+        2,
+        0
+      ],
+      "accepted": null,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        2,
+        1,
+        0
+      ],
+      "key": 1,
+      "value": 2,
+      "mode": "verify",
+      "pred": [
+        2,
+        2,
+        0
+      ],
+      "accepted": true,
+      "attempts": 1,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        2,
+        1,
+        0
+      ],
+      "key": 2,
+      "value": 1,
+      "mode": "one",
+      "pred": [
+        2,
+        1,
+        null
+      ],
+      "accepted": null,
+      "attempts": 1,
+      "updated": false,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        2,
+        1,
+        0
+      ],
+      "key": 2,
+      "value": 1,
+      "mode": "verify",
+      "pred": [
+        2,
+        1,
+        1
+      ],
+      "accepted": true,
+      "attempts": 2,
+      "updated": true,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        2,
+        1,
+        0
+      ],
+      "key": 2,
+      "value": 2,
+      "mode": "one",
+      "pred": [
+        2,
+        1,
+        null
+      ],
+      "accepted": null,
+      "attempts": 1,
+      "updated": false,
+      "retained": 2
+    },
+    {
+      "mapping": [
+        2,
+        1,
+        0
+      ],
+      "key": 2,
+      "value": 2,
+      "mode": "verify",
+      "pred": [
+        2,
+        1,
+        2
+      ],
+      "accepted": true,
+      "attempts": 2,
+      "updated": true,
+      "retained": 2
+    }
+  ],
+  "activity": {
+    "distinct_spiking_cells": 114672,
+    "invalid_cells": 0
+  }
+}

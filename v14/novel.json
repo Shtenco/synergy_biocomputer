@@ -1,0 +1,902 @@
+{
+  "n": 128,
+  "exact": 128,
+  "rows": [
+    {
+      "prompt": "вечером кот заметил след.",
+      "expected": "потом он подошёл.",
+      "output": "потом он подошёл.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером кот нашёл лист.",
+      "expected": "потом он подошёл.",
+      "output": "потом он подошёл.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером кот нашёл мяч.",
+      "expected": "потом он подошёл.",
+      "output": "потом он подошёл.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером кот нашёл след.",
+      "expected": "потом он подошёл.",
+      "output": "потом он подошёл.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером кот увидел лист.",
+      "expected": "потом он подошёл.",
+      "output": "потом он подошёл.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером пёс нашёл камень.",
+      "expected": "потом он подошёл.",
+      "output": "потом он подошёл.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером пёс нашёл лист.",
+      "expected": "потом он подошёл.",
+      "output": "потом он подошёл.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером пёс нашёл след.",
+      "expected": "потом он подошёл.",
+      "output": "потом он подошёл.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером пёс увидел камень.",
+      "expected": "потом он подошёл.",
+      "output": "потом он подошёл.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером пёс увидел лист.",
+      "expected": "потом он подошёл.",
+      "output": "потом он подошёл.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "днём кот заметил камень.",
+      "expected": "потом он подошёл.",
+      "output": "потом он подошёл.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "днём кот заметил след.",
+      "expected": "потом он подошёл.",
+      "output": "потом он подошёл.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "днём кот нашёл камень.",
+      "expected": "потом он подошёл.",
+      "output": "потом он подошёл.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "днём пёс заметил камень.",
+      "expected": "потом он подошёл.",
+      "output": "потом он подошёл.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "днём пёс заметил лист.",
+      "expected": "потом он подошёл.",
+      "output": "потом он подошёл.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "днём пёс заметил след.",
+      "expected": "потом он подошёл.",
+      "output": "потом он подошёл.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "днём пёс нашёл лист.",
+      "expected": "потом он подошёл.",
+      "output": "потом он подошёл.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "днём пёс нашёл след.",
+      "expected": "потом он подошёл.",
+      "output": "потом он подошёл.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "днём пёс увидел камень.",
+      "expected": "потом он подошёл.",
+      "output": "потом он подошёл.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "днём пёс увидел мяч.",
+      "expected": "потом он подошёл.",
+      "output": "потом он подошёл.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром кот заметил камень.",
+      "expected": "потом он подошёл.",
+      "output": "потом он подошёл.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром кот заметил мяч.",
+      "expected": "потом он подошёл.",
+      "output": "потом он подошёл.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром кот заметил след.",
+      "expected": "потом он подошёл.",
+      "output": "потом он подошёл.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром кот нашёл камень.",
+      "expected": "потом он подошёл.",
+      "output": "потом он подошёл.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром кот увидел мяч.",
+      "expected": "потом он подошёл.",
+      "output": "потом он подошёл.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром кот увидел след.",
+      "expected": "потом он подошёл.",
+      "output": "потом он подошёл.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром пёс заметил камень.",
+      "expected": "потом он подошёл.",
+      "output": "потом он подошёл.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром пёс нашёл мяч.",
+      "expected": "потом он подошёл.",
+      "output": "потом он подошёл.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром пёс нашёл след.",
+      "expected": "потом он подошёл.",
+      "output": "потом он подошёл.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром пёс увидел камень.",
+      "expected": "потом он подошёл.",
+      "output": "потом он подошёл.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром пёс увидел лист.",
+      "expected": "потом он подошёл.",
+      "output": "потом он подошёл.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром пёс увидел мяч.",
+      "expected": "потом он подошёл.",
+      "output": "потом он подошёл.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером девочка взяла записку.",
+      "expected": "потом она улыбнулась.",
+      "output": "потом она улыбнулась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером девочка открыла газету.",
+      "expected": "потом она улыбнулась.",
+      "output": "потом она улыбнулась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером девочка прочитала газету.",
+      "expected": "потом она улыбнулась.",
+      "output": "потом она улыбнулась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером девочка прочитала записку.",
+      "expected": "потом она улыбнулась.",
+      "output": "потом она улыбнулась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером девочка прочитала тетрадь.",
+      "expected": "потом она улыбнулась.",
+      "output": "потом она улыбнулась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером мама взяла записку.",
+      "expected": "потом она улыбнулась.",
+      "output": "потом она улыбнулась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером мама взяла книгу.",
+      "expected": "потом она улыбнулась.",
+      "output": "потом она улыбнулась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером мама взяла тетрадь.",
+      "expected": "потом она улыбнулась.",
+      "output": "потом она улыбнулась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером мама открыла газету.",
+      "expected": "потом она улыбнулась.",
+      "output": "потом она улыбнулась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером мама открыла записку.",
+      "expected": "потом она улыбнулась.",
+      "output": "потом она улыбнулась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером мама открыла книгу.",
+      "expected": "потом она улыбнулась.",
+      "output": "потом она улыбнулась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером мама открыла тетрадь.",
+      "expected": "потом она улыбнулась.",
+      "output": "потом она улыбнулась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером мама прочитала тетрадь.",
+      "expected": "потом она улыбнулась.",
+      "output": "потом она улыбнулась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "днём девочка открыла тетрадь.",
+      "expected": "потом она улыбнулась.",
+      "output": "потом она улыбнулась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "днём девочка прочитала газету.",
+      "expected": "потом она улыбнулась.",
+      "output": "потом она улыбнулась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "днём мама взяла газету.",
+      "expected": "потом она улыбнулась.",
+      "output": "потом она улыбнулась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "днём мама взяла книгу.",
+      "expected": "потом она улыбнулась.",
+      "output": "потом она улыбнулась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "днём мама взяла тетрадь.",
+      "expected": "потом она улыбнулась.",
+      "output": "потом она улыбнулась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "днём мама открыла газету.",
+      "expected": "потом она улыбнулась.",
+      "output": "потом она улыбнулась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "днём мама прочитала газету.",
+      "expected": "потом она улыбнулась.",
+      "output": "потом она улыбнулась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "днём мама прочитала записку.",
+      "expected": "потом она улыбнулась.",
+      "output": "потом она улыбнулась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром девочка взяла книгу.",
+      "expected": "потом она улыбнулась.",
+      "output": "потом она улыбнулась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром девочка взяла тетрадь.",
+      "expected": "потом она улыбнулась.",
+      "output": "потом она улыбнулась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром девочка открыла записку.",
+      "expected": "потом она улыбнулась.",
+      "output": "потом она улыбнулась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром девочка прочитала тетрадь.",
+      "expected": "потом она улыбнулась.",
+      "output": "потом она улыбнулась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром мама взяла газету.",
+      "expected": "потом она улыбнулась.",
+      "output": "потом она улыбнулась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром мама взяла записку.",
+      "expected": "потом она улыбнулась.",
+      "output": "потом она улыбнулась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром мама взяла тетрадь.",
+      "expected": "потом она улыбнулась.",
+      "output": "потом она улыбнулась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром мама открыла газету.",
+      "expected": "потом она улыбнулась.",
+      "output": "потом она улыбнулась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром мама открыла записку.",
+      "expected": "потом она улыбнулась.",
+      "output": "потом она улыбнулась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром мама прочитала газету.",
+      "expected": "потом она улыбнулась.",
+      "output": "потом она улыбнулась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром мама прочитала книгу.",
+      "expected": "потом она улыбнулась.",
+      "output": "потом она улыбнулась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером белка нашла ветку.",
+      "expected": "потом она спряталась.",
+      "output": "потом она спряталась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером белка увидела ветку.",
+      "expected": "потом она спряталась.",
+      "output": "потом она спряталась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером белка увидела шишку.",
+      "expected": "потом она спряталась.",
+      "output": "потом она спряталась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером птица заметила ветку.",
+      "expected": "потом она спряталась.",
+      "output": "потом она спряталась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером птица нашла ветку.",
+      "expected": "потом она спряталась.",
+      "output": "потом она спряталась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером птица нашла траву.",
+      "expected": "потом она спряталась.",
+      "output": "потом она спряталась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером птица нашла шишку.",
+      "expected": "потом она спряталась.",
+      "output": "потом она спряталась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером птица увидела ветку.",
+      "expected": "потом она спряталась.",
+      "output": "потом она спряталась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером птица увидела траву.",
+      "expected": "потом она спряталась.",
+      "output": "потом она спряталась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером птица увидела ягоду.",
+      "expected": "потом она спряталась.",
+      "output": "потом она спряталась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "днём белка заметила шишку.",
+      "expected": "потом она спряталась.",
+      "output": "потом она спряталась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "днём белка заметила ягоду.",
+      "expected": "потом она спряталась.",
+      "output": "потом она спряталась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "днём белка увидела ягоду.",
+      "expected": "потом она спряталась.",
+      "output": "потом она спряталась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "днём птица заметила траву.",
+      "expected": "потом она спряталась.",
+      "output": "потом она спряталась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "днём птица заметила шишку.",
+      "expected": "потом она спряталась.",
+      "output": "потом она спряталась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "днём птица заметила ягоду.",
+      "expected": "потом она спряталась.",
+      "output": "потом она спряталась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "днём птица нашла траву.",
+      "expected": "потом она спряталась.",
+      "output": "потом она спряталась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "днём птица увидела ветку.",
+      "expected": "потом она спряталась.",
+      "output": "потом она спряталась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "днём птица увидела шишку.",
+      "expected": "потом она спряталась.",
+      "output": "потом она спряталась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром белка заметила траву.",
+      "expected": "потом она спряталась.",
+      "output": "потом она спряталась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром белка заметила шишку.",
+      "expected": "потом она спряталась.",
+      "output": "потом она спряталась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром белка нашла ветку.",
+      "expected": "потом она спряталась.",
+      "output": "потом она спряталась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром белка нашла шишку.",
+      "expected": "потом она спряталась.",
+      "output": "потом она спряталась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром белка увидела траву.",
+      "expected": "потом она спряталась.",
+      "output": "потом она спряталась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром белка увидела шишку.",
+      "expected": "потом она спряталась.",
+      "output": "потом она спряталась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром птица заметила ветку.",
+      "expected": "потом она спряталась.",
+      "output": "потом она спряталась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром птица заметила шишку.",
+      "expected": "потом она спряталась.",
+      "output": "потом она спряталась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром птица нашла ветку.",
+      "expected": "потом она спряталась.",
+      "output": "потом она спряталась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром птица нашла траву.",
+      "expected": "потом она спряталась.",
+      "output": "потом она спряталась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром птица нашла ягоду.",
+      "expected": "потом она спряталась.",
+      "output": "потом она спряталась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром птица увидела ветку.",
+      "expected": "потом она спряталась.",
+      "output": "потом она спряталась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром птица увидела шишку.",
+      "expected": "потом она спряталась.",
+      "output": "потом она спряталась.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером мальчик нарисовал дом.",
+      "expected": "потом он рассказал.",
+      "output": "потом он рассказал.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером мальчик сделал дом.",
+      "expected": "потом он рассказал.",
+      "output": "потом он рассказал.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером мальчик сделал корабль.",
+      "expected": "потом он рассказал.",
+      "output": "потом он рассказал.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером мальчик сделал круг.",
+      "expected": "потом он рассказал.",
+      "output": "потом он рассказал.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером мальчик сделал рисунок.",
+      "expected": "потом он рассказал.",
+      "output": "потом он рассказал.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером мальчик увидел корабль.",
+      "expected": "потом он рассказал.",
+      "output": "потом он рассказал.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером мальчик увидел рисунок.",
+      "expected": "потом он рассказал.",
+      "output": "потом он рассказал.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером ученик нарисовал дом.",
+      "expected": "потом он рассказал.",
+      "output": "потом он рассказал.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером ученик нарисовал корабль.",
+      "expected": "потом он рассказал.",
+      "output": "потом он рассказал.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером ученик нарисовал круг.",
+      "expected": "потом он рассказал.",
+      "output": "потом он рассказал.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером ученик сделал корабль.",
+      "expected": "потом он рассказал.",
+      "output": "потом он рассказал.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "вечером ученик увидел рисунок.",
+      "expected": "потом он рассказал.",
+      "output": "потом он рассказал.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "днём мальчик нарисовал круг.",
+      "expected": "потом он рассказал.",
+      "output": "потом он рассказал.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "днём мальчик нарисовал рисунок.",
+      "expected": "потом он рассказал.",
+      "output": "потом он рассказал.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "днём мальчик сделал корабль.",
+      "expected": "потом он рассказал.",
+      "output": "потом он рассказал.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "днём мальчик сделал рисунок.",
+      "expected": "потом он рассказал.",
+      "output": "потом он рассказал.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "днём ученик нарисовал круг.",
+      "expected": "потом он рассказал.",
+      "output": "потом он рассказал.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "днём ученик сделал круг.",
+      "expected": "потом он рассказал.",
+      "output": "потом он рассказал.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "днём ученик сделал рисунок.",
+      "expected": "потом он рассказал.",
+      "output": "потом он рассказал.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "днём ученик увидел дом.",
+      "expected": "потом он рассказал.",
+      "output": "потом он рассказал.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "днём ученик увидел круг.",
+      "expected": "потом он рассказал.",
+      "output": "потом он рассказал.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром мальчик нарисовал круг.",
+      "expected": "потом он рассказал.",
+      "output": "потом он рассказал.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром мальчик сделал корабль.",
+      "expected": "потом он рассказал.",
+      "output": "потом он рассказал.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром мальчик сделал рисунок.",
+      "expected": "потом он рассказал.",
+      "output": "потом он рассказал.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром мальчик увидел дом.",
+      "expected": "потом он рассказал.",
+      "output": "потом он рассказал.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром мальчик увидел круг.",
+      "expected": "потом он рассказал.",
+      "output": "потом он рассказал.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром мальчик увидел рисунок.",
+      "expected": "потом он рассказал.",
+      "output": "потом он рассказал.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром ученик нарисовал корабль.",
+      "expected": "потом он рассказал.",
+      "output": "потом он рассказал.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром ученик нарисовал круг.",
+      "expected": "потом он рассказал.",
+      "output": "потом он рассказал.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром ученик сделал круг.",
+      "expected": "потом он рассказал.",
+      "output": "потом он рассказал.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром ученик увидел круг.",
+      "expected": "потом он рассказал.",
+      "output": "потом он рассказал.",
+      "stopped": true,
+      "correct": true
+    },
+    {
+      "prompt": "утром ученик увидел рисунок.",
+      "expected": "потом он рассказал.",
+      "output": "потом он рассказал.",
+      "stopped": true,
+      "correct": true
+    }
+  ]
+}
