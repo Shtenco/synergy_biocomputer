@@ -1,0 +1,53 @@
+{
+  "scope": "Two fresh synthetic chain worlds, independently trained concept and lexical associations; not natural language or far-domain transfer.",
+  "cells": 10000,
+  "training_episodes_per_seed": 14,
+  "contacts_per_seed": 3584,
+  "results": {
+    "3901": {
+      "intact": [
+        8,
+        8
+      ],
+      "relation_cut": [
+        0,
+        2
+      ],
+      "lexical_cut": [
+        0,
+        2
+      ],
+      "restored": [
+        2,
+        2
+      ],
+      "distinct_spiking_cells": 321,
+      "invalid_compartment_steps": 0
+    },
+    "3902": {
+      "intact": [
+        8,
+        8
+      ],
+      "relation_cut": [
+        0,
+        2
+      ],
+      "lexical_cut": [
+        0,
+        2
+      ],
+      "restored": [
+        2,
+        2
+      ],
+      "distinct_spiking_cells": 324,
+      "invalid_compartment_steps": 0
+    }
+  },
+  "source_sha256": "43e498e67f2938c09c79e31e1911d626eb2387376cc6cd659c1347751bb40985",
+  "local_raw_evidence_sha256": {
+    "sequence3901.json": "73442af6c1cc85b14326210ad8c38711daa1d1183b178150b18be6313d1becd1",
+    "sequence3902.json": "052030068b156c0406b5374b521482269c90402971c2d5a6abb5c291943f3803"
+  }
+}
