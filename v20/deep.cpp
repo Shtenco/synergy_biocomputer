@@ -1,0 +1,110 @@
+// V20: 8-compartment conductance network. Approximate reduced model, NOT calibrated human tissue.
+#include <algorithm>
+#include <array>
+#include <cmath>
+#include <cstdint>
+#include <cstdio>
+#include <vector>
+#include <omp.h>
+namespace {
+constexpr int C=8,G=11,Q=24,F=22,LR=16,BR=64; constexpr float DT=.1f;
+constexpr int parent[C]={-1,0,0,0,0,4,4,5};
+constexpr float cap[C]={1.f,.18f,.8f,.8f,.7f,.5f,.5f,.35f};
+constexpr float ax[C]={0,1.0f,.35f,.35f,.32f,.23f,.23f,.15f};
+constexpr float dens[C][G]={
+{65,.018,18,.20,.12,.018,.035,.015,.10,.25,.10},
+{115,.027,28,.15,.05,.003,.015,.008,.03,.12,.11},
+{7,.016,4,.55,.06,.033,.09,.045,.10,.12,.09},
+{7,.016,4,.55,.06,.033,.09,.045,.10,.12,.09},
+{4,.018,3,.50,.06,.045,.14,.045,.12,.15,.08},
+{2,.016,2,.40,.04,.06,.22,.07,.13,.14,.075},
+{2,.016,2,.40,.04,.06,.22,.07,.13,.14,.075},
+{2,.016,2,.40,.04,.06,.22,.07,.13,.14,.075}};
+// V1 field identities. Concentrations are dimensionless proxies; not a mass-balanced pharmacological model.
+constexpr float base[F]={.08,.03,.04,.04,.03,.02,.08,.015,.01,.01,.01,.01,.01,.01,.015,.01,.01,.01,.35,.15,.02,.02};
+constexpr float tau[F]={80,250,180,220,250,35,250,180,50,450,450,500,450,500,600,600,600,450,1000,1000,18,45};
+struct Gate {float inf[G],a[G];};
+struct Comp {float v,na,ki,cl,ca,revNa,revK,revCl,revCa,g[G],s[5];};
+struct Cell {Comp c[C]; float atp,pre,post,rate,home,spikes,load,kout; int type,zone,gap;};
+struct Syn {uint32_t pre;float w,r,u,elig;uint32_t last;uint8_t d,comp,exc,pad;};
+struct Zone {float f[F],ko,glia,km,hcn,girk,release,plastic,direct,coag,camod;};
+int N,H,Z,seed;uint32_t t;int bridge_on=1;bool chem_on=true;std::vector<Gate> tab;std::vector<Cell> cell;std::vector<Syn> loc,br;std::vector<Zone> zone;std::vector<uint8_t> hist,ever;std::vector<float> stim,prev_soma,prev_pre;std::vector<float> decayR,decayU,decayE;
+std::vector<uint64_t> arrivals,releases,bad,changed;std::vector<double> relsum;std::vector<float> minv,maxv;
+uint32_t mix(uint32_t x){x^=x>>16;x*=0x7feb352d;x^=x>>15;x*=0x846ca68b;x^=x>>16;return x;}
+float sig(float x){return 1.f/(1.f+std::exp(-x));}float cl(float x,float a,float b){return std::clamp(x,a,b);}float sq(float x){return x*x;}float fourth(float x){return sq(sq(x));}
+float occ(float x,float k){return x/(x+k);}
+void modulate(Zone &z){float f[F];for(int k=0;k<F;k++)f[k]=occ(z.f[k],.35f)-occ(base[k],.35f);
+// Reduced effects from V1 receptor pathways, not individual receptor kinetics.
+z.km=cl(1-.65f*f[0]-.4f*f[2]-.35f*f[3]-.3f*f[4]-.4f*f[14]-.35f*f[17],.2f,2.f);
+z.hcn=cl(1+.5f*f[2]+.3f*f[10],.2f,2.f);z.girk=cl(.018f*f[1]+.025f*f[3]+.02f*f[6]+.022f*f[9]+.03f*f[13]+.018f*f[21],0,.15f);
+z.release=cl(1-.45f*f[0]-.45f*f[2]-.3f*f[4]-.6f*f[6]-.7f*f[7]-.4f*f[11]-.25f*f[20],.05f,1.8f);z.plastic=cl(.25f+.8f*f[1]+.35f*f[8],0,1.5f);
+z.direct=cl(.02f*f[0]+.03f*f[5]+.02f*f[3]+.003f*f[19]+.03f*f[20],0,.1f);z.coag=cl(.8f+.7f*f[18]+.3f*f[19],.1f,1.2f);z.camod=cl(1+.25f*f[15]+.2f*f[16],.25f,3.f);}
+void make_syn(Syn &s,int p,int i,int k,bool legacy){uint32_t a=mix(uint32_t(i)*1619u+uint32_t(k)*137u+seed*23u);s.pre=p;s.exc=(p%5!=0);s.d=1+a%(Q-1);s.comp=s.exc?2+a%6:((p/5)%4==0?0:2+a%6);s.w=legacy?.005f:(s.exc?.09f:.18f);s.r=1;s.u=0;s.elig=0;s.last=0;}
+void reset_comp(Comp &c){c.v=-68;c.na=12;c.ki=140;c.cl=7;c.ca=.05f;c.revNa=26.73f*logf(145.f/12);c.revK=26.73f*logf(3.5f/140);c.revCl=26.73f*logf(7.f/130);c.revCa=13.365f*logf(2000.f/.05f);auto &g=tab[520];for(int k=0;k<G;k++)c.g[k]=g.inf[k];for(float &x:c.s)x=0;}
+void receive(Syn &s,Cell &b,int i,const uint8_t *ring,bool learn){if(!ring[((t+Q-s.d)%Q)*N+s.pre])return;arrivals[i]++;uint32_t elapsed=std::min(t-s.last,uint32_t(decayR.size()-1));float U=s.exc?.25f:.42f;
+if(chem_on){s.r=1-(1-s.r)*decayR[elapsed];s.u=s.u*decayU[elapsed];s.u+=U*(1-s.u);}else{s.r=1;s.u=U;}
+float amp=cl(s.u*(chem_on?zone[b.zone].release:1.f),0,.98f)*s.r;s.r-=amp;s.last=t;relsum[i]+=amp;releases[i]+=amp>0;
+float w=s.w*amp;auto &c=b.c[s.comp];if(s.exc){c.s[0]+=w;c.s[1]+=.45f*w;c.s[2]+=.12f*w;}else{c.s[3]+=w;c.s[4]+=.16f*w;}
+if(learn&&s.exc){s.elig=cl(s.elig*decayE[elapsed]-.012f*b.post,-.2f,.2f);}
+}
+}
+extern "C" int init(int cells,int topology,int threads){if(cells<100||cells%100||threads<1)return -1;N=cells;H=N/2;Z=N/100;seed=topology;t=0;omp_set_dynamic(0);omp_set_num_threads(threads);tab.resize(2001);for(int i=0;i<=2000;i++){float v=-120+i*.1f;float *g=tab[i].inf,*a=tab[i].a;float inf[G]={sig((v+35)/7.8f),sig(-(v+55)/7),sig((v+35)/10),sig((v+52)/5),sig((v+50)/11),sig(-(v+75)/7),sig((v+35)/10),sig(-(v+82)/7),sig((v+20)/7),sig((v+57)/6),sig(-(v+77)/5)};auto ga=[v](float c,float w){return expf(-sq((v-c)/w));};float ts[G]={.065f+.16f*ga(-40,20),.5f+4.5f*sig(-(v+40)/8),.65f+2.3f*ga(-40,30),.4f+ga(-45,25),.7f+1.3f*ga(-50,22),12+20*ga(-65,20),25+60*ga(-45,25),30+180*ga(-80,30),1.5f+3*ga(-30,20),2+5*ga(-60,25),15+30*ga(-70,25)};for(int k=0;k<G;k++){g[k]=inf[k];a[k]=-expm1f(-DT/ts[k]);}}
+decayR.resize(30001);decayU.resize(30001);decayE.resize(30001);for(int i=0;i<30001;i++){decayR[i]=expf(-i*DT/400);decayU[i]=expf(-i*DT/70);decayE[i]=expf(-i*DT/1000);}
+cell.resize(N);loc.resize((size_t)N*LR);br.resize((size_t)H*BR);zone.resize(Z);hist.assign((size_t)Q*N,0);ever.assign(N,0);arrivals.assign(N,0);releases.assign(N,0);relsum.assign(N,0);bad.assign(N,0);changed.assign(N,0);minv.assign(N,1e6f);maxv.assign(N,-1e6f);
+prev_soma.assign(N,-68);prev_pre.assign(N,0);
+for(auto &z:zone){for(int k=0;k<F;k++)z.f[k]=base[k];z.ko=3.5f;z.glia=.1f;modulate(z);}
+#pragma omp parallel for
+for(int i=0;i<N;i++){auto &b=cell[i];b.zone=i/100;uint32_t a=mix(i+seed);b.type=i%5?int(a%4):4+int(a%4);b.gap=-1;if(i%5==0){int x=i/5;b.gap=(x%2?i-5:i+5);if(b.gap<0||b.gap>=N)b.gap=-1;}b.atp=1;b.pre=b.post=b.rate=b.home=b.spikes=b.load=b.kout=0;for(auto &c:b.c)reset_comp(c);
+for(int k=0;k<LR;k++){uint32_t a=mix(i*137u+k*31u+seed*17u);int start=i/100*100;int p;if(k<12)p=start+5*(a%20)+1+(a%4);else p=start+5*(a%20);if(k%4==0){int base=(i/H)*H;p=base+5*(a%(H/5))+(k<12?1+a%4:0);}if(p==i)p=start+((p-start+5)%100);make_syn(loc[(size_t)i*LR+k],p,i,k,false);}
+if(i>=H)for(int k=0;k<BR;k++){size_t idx=(size_t)(i-H)*BR+k;uint32_t a=mix((uint32_t)idx+seed*137u);int p=5*(a%(H/5))+(k<BR/2?1+(a%4):0);make_syn(br[idx],p,i,k,true);}}
+return 0;}
+extern "C" void configure(int bridge,int chemistry){bridge_on=bridge;chem_on=chemistry;}
+extern "C" void load_bridge(const float* w){for(size_t i=0;i<br.size();i++)br[i].w=w[i];}
+extern "C" void save_bridge(float* w){for(size_t i=0;i<br.size();i++)w[i]=br[i].w;}
+extern "C" void learn_bridge(const float *count,float lr){
+#pragma omp parallel for
+for(int i=H;i<N;i++){float err=std::min(1.f,count[i])-.25f;for(int k=0;k<BR;k++){auto &s=br[(size_t)(i-H)*BR+k];float pre=std::min(1.f,count[s.pre])-.25f;float old=s.w;s.w=cl(old+lr*(s.exc?1.f:-1.f)*err*pre,0.f,1.5f);changed[i]+=s.w!=old;}}}
+extern "C" void advance(const float* visual,const float* sound,int steps,int learning,float reward,float *out){
+// Continuous membrane, ionic, synaptic and glial states across calls.
+#pragma omp parallel for
+for(int i=0;i<N;i++)cell[i].spikes=0;
+for(int step=0;step<steps;step++,t++){
+// Gather from immutable past ring, then publish all next spikes after barrier.
+#pragma omp parallel for schedule(static)
+for(int i=0;i<N;i++){
+auto &b=cell[i];auto &z=zone[b.zone];float oldais=b.c[1].v;float gap=0;if(b.gap>=0)gap=.025f*(prev_soma[b.gap]-prev_soma[i]);
+for(auto &c:b.c){c.s[0]*=.967216f;c.s[1]*=.998668f;c.s[2]*=.991701f;c.s[3]*=.987578f;c.s[4]*=.999334f;}
+for(int k=0;k<LR;k++)receive(loc[(size_t)i*LR+k],b,i,hist.data(),learning);
+if(bridge_on&&i>=H)for(int k=0;k<BR;k++)receive(br[(size_t)(i-H)*BR+k],b,i,hist.data(),learning);
+float diag[C],rhs[C],naI[C],kI[C],clI[C],caI[C],pump[C];float cost=0;
+for(int c=0;c<C;c++){auto &a=b.c[c];float v=a.v;auto &gt=tab[std::clamp(int((v+120)*10+.5f),0,2000)];for(int k=0;k<G;k++)a.g[k]+=(gt.inf[k]-a.g[k])*gt.a[k]*(b.type==4&&(k==1||k==2)?1.25f:1.f);auto *g=a.g;auto *d=dens[c];float ex=b.type<4?1.f:(b.type==4?1.1f:.8f);float na=(d[0]*g[0]*g[0]*g[0]*g[1]+d[1]*g[3])*ex;float potassium=d[2]*fourth(g[2])*(b.type==4?1.5f:1.f)+d[3]*g[4]*g[4]*g[4]*g[5]+d[4]*g[6]*z.km*(b.type==4?.35f:1.f)+d[8]*sq(a.ca)/(sq(a.ca)+.1225f)+d[9]*a.ca/(a.ca+1.5f)*g[8];float hc=d[5]*g[7]*z.hcn;float calcium=(d[6]*sq(g[8])+d[7]*sq(g[9])*g[10])*z.camod;float nmda=a.s[1]/(1+.28f*expf(cl(-.062f*v,-8,8)))*z.coag;float gc=calcium+.08f*nmda;float e=a.s[0]+a.s[2]+.92f*nmda+z.direct;float inh=a.s[3];potassium+=a.s[4]+z.girk;float leak=d[10];pump[c]=chem_on?.06f*b.atp*(a.na/12)*(a.na/12)/(.5f+sq(a.na/12))*z.ko/(z.ko+2):0;float I=(c==0?(i<H?visual[i]:sound[i-H]):0);if(c==0)I+=b.home+gap;diag[c]=cap[c]/DT+na+potassium+hc+gc+e+inh+leak;rhs[c]=cap[c]*v/DT+na*a.revNa+potassium*a.revK-34*hc+gc*a.revCa+inh*a.revCl-69*leak-pump[c]+I;
+naI[c]=na*(v-a.revNa)+.65f*e*v+.5f*hc*(v+34);kI[c]=potassium*(v-a.revK)+.35f*e*v+.5f*hc*(v+34);clI[c]=inh*(v-a.revCl);caI[c]=gc*(v-a.revCa);cost+=pump[c];}
+for(int c=1;c<C;c++){diag[c]+=ax[c];diag[parent[c]]+=ax[c];}
+for(int c=C-1;c>0;c--){float r=ax[c]/diag[c];diag[parent[c]]-=ax[c]*r;rhs[parent[c]]+=r*rhs[c];}rhs[0]/=diag[0];for(int c=1;c<C;c++)rhs[c]=(rhs[c]+ax[c]*rhs[parent[c]])/diag[c];
+for(int c=0;c<C;c++){auto &a=b.c[c];a.v=rhs[c];if(!std::isfinite(a.v)||a.v<-150||a.v>150)bad[i]++;minv[i]=std::min(minv[i],a.v);maxv[i]=std::max(maxv[i],a.v);if(chem_on){float k=.00006f/cap[c];a.na=cl(a.na+DT*(-k*(naI[c]+3*pump[c])+(12-a.na)/5000),5,45);a.ki=cl(a.ki+DT*(-k*(kI[c]-2*pump[c])+(140-a.ki)/5000),100,155);a.cl=cl(a.cl+DT*(k*clI[c]+(7-a.cl)/1500),3,25);a.ca=cl(a.ca+DT*(-.0015f*caI[c]+(.05f-a.ca)/80),.005f,30);b.kout+=DT*k*(kI[c]-2*pump[c]);if(t%10==0){a.revNa=26.73f*logf(145/a.na);a.revK=26.73f*logf(z.ko/a.ki);a.revCl=26.73f*logf(a.cl/130);a.revCa=13.365f*logf(2000/a.ca);}}}
+if(chem_on)b.atp=cl(b.atp+DT*((1-b.atp)/2000-.000002f*cost),.1f,1.f);
+uint8_t spike=oldais<-15&&b.c[1].v>=-15;hist[(t%Q)*N+i]=spike;b.spikes+=spike;ever[i]|=spike;b.post=b.post*.996008f+spike;b.pre=b.pre*.995012f+spike;b.rate=b.rate*.999f+.001f*spike;b.load=b.load*.999f+.001f*spike;
+if(learning&&spike){for(int k=0;k<LR;k++){auto &s=loc[(size_t)i*LR+k];if(s.exc){s.elig=cl(s.elig+.01f*prev_pre[s.pre],-.2f,.2f);}}}
+}
+// Snapshot gap junction voltages and pre-spike traces only after all cells advance.
+#pragma omp parallel for
+for(int i=0;i<N;i++){prev_soma[i]=cell[i].c[0].v;prev_pre[i]=cell[i].pre;}
+// Slow extracellular chemistry and modulatory update on disjoint zones.
+if(t%10==0){
+#pragma omp parallel for
+for(int j=0;j<Z;j++){auto &z=zone[j];float activity=0,kout=0,ca=0;for(int i=j*100;i<(j+1)*100;i++){activity+=cell[i].load;kout+=cell[i].kout;cell[i].kout=0;ca+=cell[i].c[0].ca;}activity/=100;ca/=100;kout/=100;if(chem_on){z.glia=cl(z.glia+.01f*(activity+std::max(0.f,z.ko-3.5f)-z.glia),0,2);z.ko=cl(z.ko+kout*.02f-.005f*(z.ko-3.5f)*(1+z.glia),2.5f,8);for(int k=0;k<F;k++)z.f[k]+=(base[k]-z.f[k])/tau[k];z.f[20]+=activity*.01f;z.f[21]+=activity*.003f;z.f[5]+=activity*.005f;z.f[7]+=std::max(0.f,ca-.05f)*.0004f;z.f[8]+=ca*.0001f;z.f[6]+=z.glia*.0003f;z.f[20]=std::max(0.f,z.f[20]-.02f*z.glia*z.f[20]);z.f[1]=cl(z.f[1]+.01f*reward,0,1);modulate(z);}}
+if(learning){
+#pragma omp parallel for
+for(int i=0;i<N;i++){auto &b=cell[i];b.home=cl(b.home+.02f*(.005f-b.rate),-10,10);for(int k=0;k<LR;k++){auto &s=loc[(size_t)i*LR+k];if(s.exc){float old=s.w;s.w=cl(s.w+.002f*(reward+zone[b.zone].plastic)*s.elig,.005f,1.5f);changed[i]+=s.w!=old;s.elig*=.999f;}}}}
+}
+}
+#pragma omp parallel for
+for(int i=0;i<N;i++)out[i]=cell[i].spikes;}
+extern "C" void summary(double* o){for(int k=0;k<16;k++)o[k]=0;o[0]=N;o[1]=t*DT;o[2]=1e9;o[3]=-1e9;o[4]=1e9;o[5]=0;o[6]=1e9;o[7]=1e9;o[8]=0;for(int i=0;i<N;i++){o[2]=std::min(o[2],(double)minv[i]);o[3]=std::max(o[3],(double)maxv[i]);o[9]+=ever[i];o[10]+=bad[i];o[11]+=arrivals[i];o[12]+=relsum[i];o[13]+=changed[i];o[14]+=cell[i].spikes;o[6]=std::min(o[6],(double)cell[i].atp);for(auto &c:cell[i].c){o[4]=std::min(o[4],(double)c.ca);o[5]=std::max(o[5],(double)c.ca);}}for(auto &z:zone){o[7]=std::min(o[7],(double)z.ko);o[8]=std::max(o[8],(double)z.ko);o[15]+=z.glia/Z;}}
+
+extern "C" void local_weights(float* w,int load){for(size_t i=0;i<loc.size();i++){if(load)loc[i].w=w[i];else w[i]=loc[i].w;}}
+extern "C" void soma(float* w){for(int i=0;i<N;i++)w[i]=cell[i].c[0].v;}
+// Diagnostic reset for independent probe episodes only. Weights and homeostasis retained.
+extern "C" void reset_probe(){std::fill(hist.begin(),hist.end(),0);for(auto &z:zone){for(int k=0;k<F;k++)z.f[k]=base[k];z.ko=3.5f;z.glia=.1f;modulate(z);}
+#pragma omp parallel for
+for(int i=0;i<N;i++){auto &b=cell[i];b.atp=1;b.pre=b.post=b.rate=b.spikes=b.load=b.kout=0;prev_soma[i]=-68;prev_pre[i]=0;for(auto &c:b.c)reset_comp(c);for(int k=0;k<LR;k++){auto &s=loc[(size_t)i*LR+k];s.r=1;s.u=0;s.elig=0;s.last=t;}if(i>=H)for(int k=0;k<BR;k++){auto &s=br[(size_t)(i-H)*BR+k];s.r=1;s.u=0;s.elig=0;s.last=t;}}}
