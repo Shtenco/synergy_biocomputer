@@ -1,0 +1,42 @@
+{
+  "seed": 42,
+  "modules": 5000,
+  "principal_cells": 400000,
+  "inhibitory_proxies": 100000,
+  "tokens": [
+    "<bos>",
+    "днём",
+    "белка",
+    "нашла",
+    "ягоду",
+    ".",
+    "потом",
+    "она",
+    "спряталась",
+    ".",
+    "<eos>"
+  ],
+  "winners_per_step": [
+    30000,
+    30000,
+    30000,
+    30000,
+    30000,
+    30000,
+    30000,
+    30000,
+    30000,
+    30000,
+    30000
+  ],
+  "distinct_winners": 161358,
+  "sensory_slots": 9600000,
+  "recurrent_slots": 6400000,
+  "changed_sensory": 3872592,
+  "changed_recurrent": 2581728,
+  "finite": true,
+  "init_seconds": 5.332511420999992,
+  "encode_seconds_including_JIT": 3.2159781409999937,
+  "peak_process_mib_linux": 544.71484375,
+  "output_sha256": "5e4142fe4d92ed02e5ad919c11c29296d8e5b6eaac62f9141ee76fad3fc7df00"
+}

@@ -1,0 +1,3515 @@
+{
+  "language": {
+    "weights_HH_V4_V7": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "mixture_weights": [
+      0.0,
+      0.5,
+      0.5
+    ],
+    "selected_for_stories": "V7",
+    "validation_exact_stories": {
+      "V4": 19,
+      "V7": 32,
+      "mix": 24
+    },
+    "test": {
+      "HH": {
+        "targets": 320,
+        "correct": 159,
+        "nats": 1.2421072456478934,
+        "perplexity": 3.4629029688876094
+      },
+      "V4": {
+        "targets": 320,
+        "correct": 203,
+        "nats": 0.9637598848026336,
+        "perplexity": 2.621534634889572
+      },
+      "V7": {
+        "targets": 320,
+        "correct": 219,
+        "nats": 0.9380730373338111,
+        "perplexity": 2.5550531795010847
+      },
+      "mix": {
+        "targets": 320,
+        "correct": 211,
+        "nats": 0.913012852914189,
+        "perplexity": 2.4918187185505563
+      }
+    },
+    "exact_stories": 32,
+    "stories": [
+      {
+        "prompt": "утром птица увидела траву.",
+        "expected": "потом она спряталась.",
+        "output": "потом она спряталась.",
+        "eos": true
+      },
+      {
+        "prompt": "вечером мальчик нарисовал корабль.",
+        "expected": "потом он рассказал.",
+        "output": "потом он рассказал.",
+        "eos": true
+      },
+      {
+        "prompt": "вечером белка заметила ягоду.",
+        "expected": "потом она спряталась.",
+        "output": "потом она спряталась.",
+        "eos": true
+      },
+      {
+        "prompt": "вечером ученик сделал рисунок.",
+        "expected": "потом он рассказал.",
+        "output": "потом он рассказал.",
+        "eos": true
+      },
+      {
+        "prompt": "днём мама открыла записку.",
+        "expected": "потом она улыбнулась.",
+        "output": "потом она улыбнулась.",
+        "eos": true
+      },
+      {
+        "prompt": "утром кот заметил лист.",
+        "expected": "потом он подошёл.",
+        "output": "потом он подошёл.",
+        "eos": true
+      },
+      {
+        "prompt": "утром мама прочитала тетрадь.",
+        "expected": "потом она улыбнулась.",
+        "output": "потом она улыбнулась.",
+        "eos": true
+      },
+      {
+        "prompt": "вечером мама прочитала книгу.",
+        "expected": "потом она улыбнулась.",
+        "output": "потом она улыбнулась.",
+        "eos": true
+      },
+      {
+        "prompt": "вечером птица увидела шишку.",
+        "expected": "потом она спряталась.",
+        "output": "потом она спряталась.",
+        "eos": true
+      },
+      {
+        "prompt": "утром белка заметила ягоду.",
+        "expected": "потом она спряталась.",
+        "output": "потом она спряталась.",
+        "eos": true
+      },
+      {
+        "prompt": "вечером кот нашёл камень.",
+        "expected": "потом он подошёл.",
+        "output": "потом он подошёл.",
+        "eos": true
+      },
+      {
+        "prompt": "днём девочка взяла записку.",
+        "expected": "потом она улыбнулась.",
+        "output": "потом она улыбнулась.",
+        "eos": true
+      },
+      {
+        "prompt": "днём мальчик увидел рисунок.",
+        "expected": "потом он рассказал.",
+        "output": "потом он рассказал.",
+        "eos": true
+      },
+      {
+        "prompt": "днём девочка открыла книгу.",
+        "expected": "потом она улыбнулась.",
+        "output": "потом она улыбнулась.",
+        "eos": true
+      },
+      {
+        "prompt": "днём мальчик сделал дом.",
+        "expected": "потом он рассказал.",
+        "output": "потом он рассказал.",
+        "eos": true
+      },
+      {
+        "prompt": "днём ученик нарисовал корабль.",
+        "expected": "потом он рассказал.",
+        "output": "потом он рассказал.",
+        "eos": true
+      },
+      {
+        "prompt": "утром девочка открыла тетрадь.",
+        "expected": "потом она улыбнулась.",
+        "output": "потом она улыбнулась.",
+        "eos": true
+      },
+      {
+        "prompt": "утром пёс заметил след.",
+        "expected": "потом он подошёл.",
+        "output": "потом он подошёл.",
+        "eos": true
+      },
+      {
+        "prompt": "днём кот нашёл след.",
+        "expected": "потом он подошёл.",
+        "output": "потом он подошёл.",
+        "eos": true
+      },
+      {
+        "prompt": "вечером мальчик нарисовал рисунок.",
+        "expected": "потом он рассказал.",
+        "output": "потом он рассказал.",
+        "eos": true
+      },
+      {
+        "prompt": "утром птица увидела ягоду.",
+        "expected": "потом она спряталась.",
+        "output": "потом она спряталась.",
+        "eos": true
+      },
+      {
+        "prompt": "днём пёс нашёл камень.",
+        "expected": "потом он подошёл.",
+        "output": "потом он подошёл.",
+        "eos": true
+      },
+      {
+        "prompt": "вечером кот заметил камень.",
+        "expected": "потом он подошёл.",
+        "output": "потом он подошёл.",
+        "eos": true
+      },
+      {
+        "prompt": "вечером девочка открыла книгу.",
+        "expected": "потом она улыбнулась.",
+        "output": "потом она улыбнулась.",
+        "eos": true
+      },
+      {
+        "prompt": "вечером белка заметила шишку.",
+        "expected": "потом она спряталась.",
+        "output": "потом она спряталась.",
+        "eos": true
+      },
+      {
+        "prompt": "днём птица нашла шишку.",
+        "expected": "потом она спряталась.",
+        "output": "потом она спряталась.",
+        "eos": true
+      },
+      {
+        "prompt": "днём девочка взяла газету.",
+        "expected": "потом она улыбнулась.",
+        "output": "потом она улыбнулась.",
+        "eos": true
+      },
+      {
+        "prompt": "утром белка нашла траву.",
+        "expected": "потом она спряталась.",
+        "output": "потом она спряталась.",
+        "eos": true
+      },
+      {
+        "prompt": "днём мальчик нарисовал дом.",
+        "expected": "потом он рассказал.",
+        "output": "потом он рассказал.",
+        "eos": true
+      },
+      {
+        "prompt": "утром пёс увидел след.",
+        "expected": "потом он подошёл.",
+        "output": "потом он подошёл.",
+        "eos": true
+      },
+      {
+        "prompt": "днём мальчик сделал круг.",
+        "expected": "потом он рассказал.",
+        "output": "потом он рассказал.",
+        "eos": true
+      },
+      {
+        "prompt": "днём кот заметил мяч.",
+        "expected": "потом он подошёл.",
+        "output": "потом он подошёл.",
+        "eos": true
+      }
+    ]
+  },
+  "memory": {
+    "original_changed": {
+      "n": 18,
+      "memory": 18,
+      "ending": 18
+    },
+    "original_other": {
+      "n": 36,
+      "memory": 36,
+      "ending": 36
+    },
+    "revised_changed": {
+      "n": 18,
+      "memory": 16,
+      "ending": 16
+    },
+    "revised_other": {
+      "n": 36,
+      "memory": 34,
+      "ending": 34
+    },
+    "erased_changed": {
+      "n": 18,
+      "memory": 2,
+      "ending": 2
+    },
+    "erased_other": {
+      "n": 36,
+      "memory": 10,
+      "ending": 10
+    }
+  },
+  "queries": [
+    {
+      "seed": 305,
+      "episode": 0,
+      "key": 0,
+      "changed": false,
+      "phase": "original",
+      "desired_index": 1,
+      "prediction": 1,
+      "spikes": [
+        14,
+        21,
+        13
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "белка",
+      "text": "днём белка нашла ягоду. потом она спряталась.",
+      "ending": "потом она спряталась .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 0,
+      "key": 1,
+      "changed": true,
+      "phase": "original",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        17,
+        14,
+        19
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 0,
+      "key": 2,
+      "changed": false,
+      "phase": "original",
+      "desired_index": 0,
+      "prediction": 0,
+      "spikes": [
+        20,
+        13,
+        14
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 0,
+      "key": 0,
+      "changed": false,
+      "phase": "revised",
+      "desired_index": 1,
+      "prediction": 1,
+      "spikes": [
+        14,
+        21,
+        13
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "белка",
+      "text": "днём белка нашла ягоду. потом она спряталась.",
+      "ending": "потом она спряталась .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 0,
+      "key": 1,
+      "changed": true,
+      "phase": "revised",
+      "desired_index": 0,
+      "prediction": 0,
+      "spikes": [
+        20,
+        14,
+        14
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 0,
+      "key": 2,
+      "changed": false,
+      "phase": "revised",
+      "desired_index": 0,
+      "prediction": 0,
+      "spikes": [
+        21,
+        13,
+        14
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 0,
+      "key": 0,
+      "changed": false,
+      "phase": "erased",
+      "desired_index": 1,
+      "prediction": 0,
+      "spikes": [
+        14,
+        11,
+        12
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 0,
+      "key": 1,
+      "changed": true,
+      "phase": "erased",
+      "desired_index": 0,
+      "prediction": null,
+      "spikes": [
+        14,
+        14,
+        12
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": null,
+      "text": "",
+      "ending": "",
+      "eos": false
+    },
+    {
+      "seed": 305,
+      "episode": 0,
+      "key": 2,
+      "changed": false,
+      "phase": "erased",
+      "desired_index": 0,
+      "prediction": 0,
+      "spikes": [
+        15,
+        13,
+        14
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 1,
+      "key": 0,
+      "changed": false,
+      "phase": "original",
+      "desired_index": 1,
+      "prediction": 1,
+      "spikes": [
+        14,
+        21,
+        13
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "белка",
+      "text": "днём белка нашла ягоду. потом она спряталась.",
+      "ending": "потом она спряталась .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 1,
+      "key": 1,
+      "changed": true,
+      "phase": "original",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        17,
+        14,
+        19
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 1,
+      "key": 2,
+      "changed": false,
+      "phase": "original",
+      "desired_index": 0,
+      "prediction": 0,
+      "spikes": [
+        20,
+        13,
+        14
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 1,
+      "key": 0,
+      "changed": false,
+      "phase": "revised",
+      "desired_index": 1,
+      "prediction": 1,
+      "spikes": [
+        14,
+        21,
+        13
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "белка",
+      "text": "днём белка нашла ягоду. потом она спряталась.",
+      "ending": "потом она спряталась .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 1,
+      "key": 1,
+      "changed": true,
+      "phase": "revised",
+      "desired_index": 1,
+      "prediction": 1,
+      "spikes": [
+        14,
+        21,
+        14
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "белка",
+      "text": "днём белка нашла ягоду. потом она спряталась.",
+      "ending": "потом она спряталась .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 1,
+      "key": 2,
+      "changed": false,
+      "phase": "revised",
+      "desired_index": 0,
+      "prediction": 0,
+      "spikes": [
+        21,
+        17,
+        14
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 1,
+      "key": 0,
+      "changed": false,
+      "phase": "erased",
+      "desired_index": 1,
+      "prediction": 0,
+      "spikes": [
+        14,
+        11,
+        12
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 1,
+      "key": 1,
+      "changed": true,
+      "phase": "erased",
+      "desired_index": 1,
+      "prediction": null,
+      "spikes": [
+        14,
+        14,
+        12
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": null,
+      "text": "",
+      "ending": "",
+      "eos": false
+    },
+    {
+      "seed": 305,
+      "episode": 1,
+      "key": 2,
+      "changed": false,
+      "phase": "erased",
+      "desired_index": 0,
+      "prediction": 0,
+      "spikes": [
+        15,
+        13,
+        14
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 2,
+      "key": 0,
+      "changed": false,
+      "phase": "original",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        14,
+        11,
+        21
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 2,
+      "key": 1,
+      "changed": false,
+      "phase": "original",
+      "desired_index": 1,
+      "prediction": 1,
+      "spikes": [
+        17,
+        21,
+        14
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "белка",
+      "text": "днём белка нашла ягоду. потом она спряталась.",
+      "ending": "потом она спряталась .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 2,
+      "key": 2,
+      "changed": true,
+      "phase": "original",
+      "desired_index": 0,
+      "prediction": 0,
+      "spikes": [
+        20,
+        14,
+        13
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 2,
+      "key": 0,
+      "changed": false,
+      "phase": "revised",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        14,
+        11,
+        21
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 2,
+      "key": 1,
+      "changed": false,
+      "phase": "revised",
+      "desired_index": 1,
+      "prediction": 1,
+      "spikes": [
+        14,
+        21,
+        17
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "белка",
+      "text": "днём белка нашла ягоду. потом она спряталась.",
+      "ending": "потом она спряталась .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 2,
+      "key": 2,
+      "changed": true,
+      "phase": "revised",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        15,
+        15,
+        22
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 2,
+      "key": 0,
+      "changed": false,
+      "phase": "erased",
+      "desired_index": 2,
+      "prediction": 0,
+      "spikes": [
+        14,
+        11,
+        12
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 2,
+      "key": 1,
+      "changed": false,
+      "phase": "erased",
+      "desired_index": 1,
+      "prediction": null,
+      "spikes": [
+        14,
+        14,
+        12
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": null,
+      "text": "",
+      "ending": "",
+      "eos": false
+    },
+    {
+      "seed": 305,
+      "episode": 2,
+      "key": 2,
+      "changed": true,
+      "phase": "erased",
+      "desired_index": 2,
+      "prediction": 0,
+      "spikes": [
+        15,
+        13,
+        14
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 3,
+      "key": 0,
+      "changed": false,
+      "phase": "original",
+      "desired_index": 1,
+      "prediction": 1,
+      "spikes": [
+        14,
+        21,
+        13
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "белка",
+      "text": "днём белка нашла ягоду. потом она спряталась.",
+      "ending": "потом она спряталась .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 3,
+      "key": 1,
+      "changed": true,
+      "phase": "original",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        17,
+        14,
+        19
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 3,
+      "key": 2,
+      "changed": false,
+      "phase": "original",
+      "desired_index": 0,
+      "prediction": 0,
+      "spikes": [
+        20,
+        13,
+        14
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 3,
+      "key": 0,
+      "changed": false,
+      "phase": "revised",
+      "desired_index": 1,
+      "prediction": 1,
+      "spikes": [
+        14,
+        21,
+        13
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "белка",
+      "text": "днём белка нашла ягоду. потом она спряталась.",
+      "ending": "потом она спряталась .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 3,
+      "key": 1,
+      "changed": true,
+      "phase": "revised",
+      "desired_index": 1,
+      "prediction": 1,
+      "spikes": [
+        14,
+        21,
+        14
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "белка",
+      "text": "днём белка нашла ягоду. потом она спряталась.",
+      "ending": "потом она спряталась .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 3,
+      "key": 2,
+      "changed": false,
+      "phase": "revised",
+      "desired_index": 0,
+      "prediction": 0,
+      "spikes": [
+        20,
+        17,
+        14
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 3,
+      "key": 0,
+      "changed": false,
+      "phase": "erased",
+      "desired_index": 1,
+      "prediction": 0,
+      "spikes": [
+        14,
+        11,
+        12
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 3,
+      "key": 1,
+      "changed": true,
+      "phase": "erased",
+      "desired_index": 1,
+      "prediction": null,
+      "spikes": [
+        14,
+        14,
+        12
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": null,
+      "text": "",
+      "ending": "",
+      "eos": false
+    },
+    {
+      "seed": 305,
+      "episode": 3,
+      "key": 2,
+      "changed": false,
+      "phase": "erased",
+      "desired_index": 0,
+      "prediction": 0,
+      "spikes": [
+        15,
+        13,
+        14
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 4,
+      "key": 0,
+      "changed": false,
+      "phase": "original",
+      "desired_index": 0,
+      "prediction": 0,
+      "spikes": [
+        21,
+        12,
+        13
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 4,
+      "key": 1,
+      "changed": false,
+      "phase": "original",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        14,
+        14,
+        20
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 4,
+      "key": 2,
+      "changed": true,
+      "phase": "original",
+      "desired_index": 1,
+      "prediction": 1,
+      "spikes": [
+        15,
+        22,
+        16
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "белка",
+      "text": "днём белка нашла ягоду. потом она спряталась.",
+      "ending": "потом она спряталась .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 4,
+      "key": 0,
+      "changed": false,
+      "phase": "revised",
+      "desired_index": 0,
+      "prediction": 0,
+      "spikes": [
+        21,
+        12,
+        13
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 4,
+      "key": 1,
+      "changed": false,
+      "phase": "revised",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        14,
+        14,
+        19
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 4,
+      "key": 2,
+      "changed": true,
+      "phase": "revised",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        15,
+        15,
+        22
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 4,
+      "key": 0,
+      "changed": false,
+      "phase": "erased",
+      "desired_index": 0,
+      "prediction": 0,
+      "spikes": [
+        14,
+        11,
+        12
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 4,
+      "key": 1,
+      "changed": false,
+      "phase": "erased",
+      "desired_index": 2,
+      "prediction": null,
+      "spikes": [
+        14,
+        14,
+        12
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": null,
+      "text": "",
+      "ending": "",
+      "eos": false
+    },
+    {
+      "seed": 305,
+      "episode": 4,
+      "key": 2,
+      "changed": true,
+      "phase": "erased",
+      "desired_index": 2,
+      "prediction": 0,
+      "spikes": [
+        15,
+        13,
+        14
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 5,
+      "key": 0,
+      "changed": false,
+      "phase": "original",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        14,
+        11,
+        21
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 5,
+      "key": 1,
+      "changed": true,
+      "phase": "original",
+      "desired_index": 0,
+      "prediction": 0,
+      "spikes": [
+        20,
+        18,
+        12
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 5,
+      "key": 2,
+      "changed": false,
+      "phase": "original",
+      "desired_index": 1,
+      "prediction": 1,
+      "spikes": [
+        15,
+        21,
+        13
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "белка",
+      "text": "днём белка нашла ягоду. потом она спряталась.",
+      "ending": "потом она спряталась .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 5,
+      "key": 0,
+      "changed": false,
+      "phase": "revised",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        14,
+        11,
+        21
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 5,
+      "key": 1,
+      "changed": true,
+      "phase": "revised",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        14,
+        14,
+        21
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 5,
+      "key": 2,
+      "changed": false,
+      "phase": "revised",
+      "desired_index": 1,
+      "prediction": 1,
+      "spikes": [
+        15,
+        22,
+        16
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "белка",
+      "text": "днём белка нашла ягоду. потом она спряталась.",
+      "ending": "потом она спряталась .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 5,
+      "key": 0,
+      "changed": false,
+      "phase": "erased",
+      "desired_index": 2,
+      "prediction": 0,
+      "spikes": [
+        14,
+        11,
+        12
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 305,
+      "episode": 5,
+      "key": 1,
+      "changed": true,
+      "phase": "erased",
+      "desired_index": 2,
+      "prediction": null,
+      "spikes": [
+        14,
+        14,
+        12
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": null,
+      "text": "",
+      "ending": "",
+      "eos": false
+    },
+    {
+      "seed": 305,
+      "episode": 5,
+      "key": 2,
+      "changed": false,
+      "phase": "erased",
+      "desired_index": 1,
+      "prediction": 0,
+      "spikes": [
+        15,
+        13,
+        14
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 0,
+      "key": 0,
+      "changed": false,
+      "phase": "original",
+      "desired_index": 1,
+      "prediction": 1,
+      "spikes": [
+        18,
+        19,
+        16
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "белка",
+      "text": "днём белка нашла ягоду. потом она спряталась.",
+      "ending": "потом она спряталась .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 0,
+      "key": 1,
+      "changed": true,
+      "phase": "original",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        17,
+        12,
+        20
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 0,
+      "key": 2,
+      "changed": false,
+      "phase": "original",
+      "desired_index": 0,
+      "prediction": 0,
+      "spikes": [
+        23,
+        12,
+        15
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 0,
+      "key": 0,
+      "changed": false,
+      "phase": "revised",
+      "desired_index": 1,
+      "prediction": null,
+      "spikes": [
+        18,
+        18,
+        16
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": null,
+      "text": "",
+      "ending": "",
+      "eos": false
+    },
+    {
+      "seed": 306,
+      "episode": 0,
+      "key": 1,
+      "changed": true,
+      "phase": "revised",
+      "desired_index": 1,
+      "prediction": 1,
+      "spikes": [
+        17,
+        20,
+        15
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "белка",
+      "text": "днём белка нашла ягоду. потом она спряталась.",
+      "ending": "потом она спряталась .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 0,
+      "key": 2,
+      "changed": false,
+      "phase": "revised",
+      "desired_index": 0,
+      "prediction": 0,
+      "spikes": [
+        23,
+        12,
+        15
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 0,
+      "key": 0,
+      "changed": false,
+      "phase": "erased",
+      "desired_index": 1,
+      "prediction": 0,
+      "spikes": [
+        18,
+        11,
+        16
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 0,
+      "key": 1,
+      "changed": true,
+      "phase": "erased",
+      "desired_index": 1,
+      "prediction": 0,
+      "spikes": [
+        17,
+        12,
+        13
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 0,
+      "key": 2,
+      "changed": false,
+      "phase": "erased",
+      "desired_index": 0,
+      "prediction": 0,
+      "spikes": [
+        17,
+        12,
+        15
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 1,
+      "key": 0,
+      "changed": false,
+      "phase": "original",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        19,
+        11,
+        22
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 1,
+      "key": 1,
+      "changed": true,
+      "phase": "original",
+      "desired_index": 0,
+      "prediction": 0,
+      "spikes": [
+        22,
+        12,
+        13
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 1,
+      "key": 2,
+      "changed": false,
+      "phase": "original",
+      "desired_index": 1,
+      "prediction": 1,
+      "spikes": [
+        17,
+        19,
+        15
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "белка",
+      "text": "днём белка нашла ягоду. потом она спряталась.",
+      "ending": "потом она спряталась .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 1,
+      "key": 0,
+      "changed": false,
+      "phase": "revised",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        19,
+        11,
+        22
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 1,
+      "key": 1,
+      "changed": true,
+      "phase": "revised",
+      "desired_index": 2,
+      "prediction": null,
+      "spikes": [
+        20,
+        12,
+        20
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": null,
+      "text": "",
+      "ending": "",
+      "eos": false
+    },
+    {
+      "seed": 306,
+      "episode": 1,
+      "key": 2,
+      "changed": false,
+      "phase": "revised",
+      "desired_index": 1,
+      "prediction": 1,
+      "spikes": [
+        17,
+        19,
+        15
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "белка",
+      "text": "днём белка нашла ягоду. потом она спряталась.",
+      "ending": "потом она спряталась .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 1,
+      "key": 0,
+      "changed": false,
+      "phase": "erased",
+      "desired_index": 2,
+      "prediction": 0,
+      "spikes": [
+        18,
+        11,
+        16
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 1,
+      "key": 1,
+      "changed": true,
+      "phase": "erased",
+      "desired_index": 2,
+      "prediction": 0,
+      "spikes": [
+        17,
+        12,
+        13
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 1,
+      "key": 2,
+      "changed": false,
+      "phase": "erased",
+      "desired_index": 1,
+      "prediction": 0,
+      "spikes": [
+        17,
+        12,
+        15
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 2,
+      "key": 0,
+      "changed": true,
+      "phase": "original",
+      "desired_index": 0,
+      "prediction": 0,
+      "spikes": [
+        23,
+        11,
+        16
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 2,
+      "key": 1,
+      "changed": false,
+      "phase": "original",
+      "desired_index": 1,
+      "prediction": 1,
+      "spikes": [
+        17,
+        20,
+        13
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "белка",
+      "text": "днём белка нашла ягоду. потом она спряталась.",
+      "ending": "потом она спряталась .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 2,
+      "key": 2,
+      "changed": false,
+      "phase": "original",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        17,
+        12,
+        22
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 2,
+      "key": 0,
+      "changed": true,
+      "phase": "revised",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        20,
+        11,
+        22
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 2,
+      "key": 1,
+      "changed": false,
+      "phase": "revised",
+      "desired_index": 1,
+      "prediction": 1,
+      "spikes": [
+        17,
+        20,
+        13
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "белка",
+      "text": "днём белка нашла ягоду. потом она спряталась.",
+      "ending": "потом она спряталась .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 2,
+      "key": 2,
+      "changed": false,
+      "phase": "revised",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        17,
+        12,
+        22
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 2,
+      "key": 0,
+      "changed": true,
+      "phase": "erased",
+      "desired_index": 2,
+      "prediction": 0,
+      "spikes": [
+        18,
+        11,
+        16
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 2,
+      "key": 1,
+      "changed": false,
+      "phase": "erased",
+      "desired_index": 1,
+      "prediction": 0,
+      "spikes": [
+        17,
+        12,
+        13
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 2,
+      "key": 2,
+      "changed": false,
+      "phase": "erased",
+      "desired_index": 2,
+      "prediction": 0,
+      "spikes": [
+        17,
+        12,
+        15
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 3,
+      "key": 0,
+      "changed": false,
+      "phase": "original",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        19,
+        11,
+        22
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 3,
+      "key": 1,
+      "changed": false,
+      "phase": "original",
+      "desired_index": 1,
+      "prediction": 1,
+      "spikes": [
+        17,
+        20,
+        13
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "белка",
+      "text": "днём белка нашла ягоду. потом она спряталась.",
+      "ending": "потом она спряталась .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 3,
+      "key": 2,
+      "changed": true,
+      "phase": "original",
+      "desired_index": 0,
+      "prediction": 0,
+      "spikes": [
+        23,
+        12,
+        15
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 3,
+      "key": 0,
+      "changed": false,
+      "phase": "revised",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        19,
+        11,
+        21
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 3,
+      "key": 1,
+      "changed": false,
+      "phase": "revised",
+      "desired_index": 1,
+      "prediction": 1,
+      "spikes": [
+        17,
+        20,
+        13
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "белка",
+      "text": "днём белка нашла ягоду. потом она спряталась.",
+      "ending": "потом она спряталась .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 3,
+      "key": 2,
+      "changed": true,
+      "phase": "revised",
+      "desired_index": 1,
+      "prediction": 0,
+      "spikes": [
+        20,
+        19,
+        15
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 3,
+      "key": 0,
+      "changed": false,
+      "phase": "erased",
+      "desired_index": 2,
+      "prediction": 0,
+      "spikes": [
+        18,
+        11,
+        16
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 3,
+      "key": 1,
+      "changed": false,
+      "phase": "erased",
+      "desired_index": 1,
+      "prediction": 0,
+      "spikes": [
+        17,
+        12,
+        13
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 3,
+      "key": 2,
+      "changed": true,
+      "phase": "erased",
+      "desired_index": 1,
+      "prediction": 0,
+      "spikes": [
+        17,
+        12,
+        15
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 4,
+      "key": 0,
+      "changed": false,
+      "phase": "original",
+      "desired_index": 1,
+      "prediction": 1,
+      "spikes": [
+        18,
+        19,
+        16
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "белка",
+      "text": "днём белка нашла ягоду. потом она спряталась.",
+      "ending": "потом она спряталась .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 4,
+      "key": 1,
+      "changed": true,
+      "phase": "original",
+      "desired_index": 0,
+      "prediction": 0,
+      "spikes": [
+        21,
+        12,
+        13
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 4,
+      "key": 2,
+      "changed": false,
+      "phase": "original",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        17,
+        12,
+        22
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 4,
+      "key": 0,
+      "changed": false,
+      "phase": "revised",
+      "desired_index": 1,
+      "prediction": null,
+      "spikes": [
+        18,
+        18,
+        16
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": null,
+      "text": "",
+      "ending": "",
+      "eos": false
+    },
+    {
+      "seed": 306,
+      "episode": 4,
+      "key": 1,
+      "changed": true,
+      "phase": "revised",
+      "desired_index": 1,
+      "prediction": 1,
+      "spikes": [
+        19,
+        20,
+        13
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "белка",
+      "text": "днём белка нашла ягоду. потом она спряталась.",
+      "ending": "потом она спряталась .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 4,
+      "key": 2,
+      "changed": false,
+      "phase": "revised",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        17,
+        12,
+        22
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 4,
+      "key": 0,
+      "changed": false,
+      "phase": "erased",
+      "desired_index": 1,
+      "prediction": 0,
+      "spikes": [
+        18,
+        11,
+        16
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 4,
+      "key": 1,
+      "changed": true,
+      "phase": "erased",
+      "desired_index": 1,
+      "prediction": 0,
+      "spikes": [
+        17,
+        12,
+        13
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 4,
+      "key": 2,
+      "changed": false,
+      "phase": "erased",
+      "desired_index": 2,
+      "prediction": 0,
+      "spikes": [
+        17,
+        12,
+        15
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 5,
+      "key": 0,
+      "changed": false,
+      "phase": "original",
+      "desired_index": 0,
+      "prediction": 0,
+      "spikes": [
+        23,
+        11,
+        16
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 5,
+      "key": 1,
+      "changed": true,
+      "phase": "original",
+      "desired_index": 1,
+      "prediction": 1,
+      "spikes": [
+        17,
+        20,
+        13
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "белка",
+      "text": "днём белка нашла ягоду. потом она спряталась.",
+      "ending": "потом она спряталась .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 5,
+      "key": 2,
+      "changed": false,
+      "phase": "original",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        17,
+        12,
+        22
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 5,
+      "key": 0,
+      "changed": false,
+      "phase": "revised",
+      "desired_index": 0,
+      "prediction": 0,
+      "spikes": [
+        24,
+        11,
+        16
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 5,
+      "key": 1,
+      "changed": true,
+      "phase": "revised",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        17,
+        12,
+        20
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 5,
+      "key": 2,
+      "changed": false,
+      "phase": "revised",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        17,
+        12,
+        22
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 5,
+      "key": 0,
+      "changed": false,
+      "phase": "erased",
+      "desired_index": 0,
+      "prediction": 0,
+      "spikes": [
+        18,
+        11,
+        16
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 5,
+      "key": 1,
+      "changed": true,
+      "phase": "erased",
+      "desired_index": 2,
+      "prediction": 0,
+      "spikes": [
+        17,
+        12,
+        13
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 306,
+      "episode": 5,
+      "key": 2,
+      "changed": false,
+      "phase": "erased",
+      "desired_index": 2,
+      "prediction": 0,
+      "spikes": [
+        17,
+        12,
+        15
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 0,
+      "key": 0,
+      "changed": true,
+      "phase": "original",
+      "desired_index": 1,
+      "prediction": 1,
+      "spikes": [
+        15,
+        21,
+        16
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "белка",
+      "text": "днём белка нашла ягоду. потом она спряталась.",
+      "ending": "потом она спряталась .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 0,
+      "key": 1,
+      "changed": false,
+      "phase": "original",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        15,
+        13,
+        23
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 0,
+      "key": 2,
+      "changed": false,
+      "phase": "original",
+      "desired_index": 0,
+      "prediction": 0,
+      "spikes": [
+        21,
+        14,
+        16
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 0,
+      "key": 0,
+      "changed": true,
+      "phase": "revised",
+      "desired_index": 0,
+      "prediction": 0,
+      "spikes": [
+        21,
+        16,
+        16
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 0,
+      "key": 1,
+      "changed": false,
+      "phase": "revised",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        15,
+        13,
+        23
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 0,
+      "key": 2,
+      "changed": false,
+      "phase": "revised",
+      "desired_index": 0,
+      "prediction": 0,
+      "spikes": [
+        21,
+        14,
+        16
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 0,
+      "key": 0,
+      "changed": true,
+      "phase": "erased",
+      "desired_index": 0,
+      "prediction": 2,
+      "spikes": [
+        15,
+        15,
+        16
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 0,
+      "key": 1,
+      "changed": false,
+      "phase": "erased",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        15,
+        14,
+        16
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 0,
+      "key": 2,
+      "changed": false,
+      "phase": "erased",
+      "desired_index": 0,
+      "prediction": 2,
+      "spikes": [
+        13,
+        14,
+        16
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 1,
+      "key": 0,
+      "changed": false,
+      "phase": "original",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        15,
+        15,
+        23
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 1,
+      "key": 1,
+      "changed": true,
+      "phase": "original",
+      "desired_index": 1,
+      "prediction": 1,
+      "spikes": [
+        15,
+        20,
+        16
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "белка",
+      "text": "днём белка нашла ягоду. потом она спряталась.",
+      "ending": "потом она спряталась .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 1,
+      "key": 2,
+      "changed": false,
+      "phase": "original",
+      "desired_index": 0,
+      "prediction": 0,
+      "spikes": [
+        21,
+        14,
+        16
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 1,
+      "key": 0,
+      "changed": false,
+      "phase": "revised",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        15,
+        15,
+        23
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 1,
+      "key": 1,
+      "changed": true,
+      "phase": "revised",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        15,
+        16,
+        23
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 1,
+      "key": 2,
+      "changed": false,
+      "phase": "revised",
+      "desired_index": 0,
+      "prediction": 0,
+      "spikes": [
+        21,
+        14,
+        16
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 1,
+      "key": 0,
+      "changed": false,
+      "phase": "erased",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        15,
+        15,
+        16
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 1,
+      "key": 1,
+      "changed": true,
+      "phase": "erased",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        15,
+        14,
+        16
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 1,
+      "key": 2,
+      "changed": false,
+      "phase": "erased",
+      "desired_index": 0,
+      "prediction": 2,
+      "spikes": [
+        13,
+        14,
+        16
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 2,
+      "key": 0,
+      "changed": false,
+      "phase": "original",
+      "desired_index": 1,
+      "prediction": 1,
+      "spikes": [
+        15,
+        19,
+        16
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "белка",
+      "text": "днём белка нашла ягоду. потом она спряталась.",
+      "ending": "потом она спряталась .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 2,
+      "key": 1,
+      "changed": true,
+      "phase": "original",
+      "desired_index": 0,
+      "prediction": 0,
+      "spikes": [
+        21,
+        14,
+        16
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 2,
+      "key": 2,
+      "changed": false,
+      "phase": "original",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        13,
+        13,
+        23
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 2,
+      "key": 0,
+      "changed": false,
+      "phase": "revised",
+      "desired_index": 1,
+      "prediction": 1,
+      "spikes": [
+        15,
+        20,
+        16
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "белка",
+      "text": "днём белка нашла ягоду. потом она спряталась.",
+      "ending": "потом она спряталась .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 2,
+      "key": 1,
+      "changed": true,
+      "phase": "revised",
+      "desired_index": 1,
+      "prediction": 1,
+      "spikes": [
+        16,
+        20,
+        16
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "белка",
+      "text": "днём белка нашла ягоду. потом она спряталась.",
+      "ending": "потом она спряталась .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 2,
+      "key": 2,
+      "changed": false,
+      "phase": "revised",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        13,
+        13,
+        23
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 2,
+      "key": 0,
+      "changed": false,
+      "phase": "erased",
+      "desired_index": 1,
+      "prediction": 2,
+      "spikes": [
+        15,
+        15,
+        16
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 2,
+      "key": 1,
+      "changed": true,
+      "phase": "erased",
+      "desired_index": 1,
+      "prediction": 2,
+      "spikes": [
+        15,
+        14,
+        16
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 2,
+      "key": 2,
+      "changed": false,
+      "phase": "erased",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        13,
+        14,
+        16
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 3,
+      "key": 0,
+      "changed": false,
+      "phase": "original",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        15,
+        16,
+        23
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 3,
+      "key": 1,
+      "changed": false,
+      "phase": "original",
+      "desired_index": 1,
+      "prediction": 1,
+      "spikes": [
+        15,
+        20,
+        16
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "белка",
+      "text": "днём белка нашла ягоду. потом она спряталась.",
+      "ending": "потом она спряталась .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 3,
+      "key": 2,
+      "changed": true,
+      "phase": "original",
+      "desired_index": 0,
+      "prediction": 0,
+      "spikes": [
+        21,
+        14,
+        16
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 3,
+      "key": 0,
+      "changed": false,
+      "phase": "revised",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        15,
+        15,
+        23
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 3,
+      "key": 1,
+      "changed": false,
+      "phase": "revised",
+      "desired_index": 1,
+      "prediction": 1,
+      "spikes": [
+        15,
+        20,
+        16
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "белка",
+      "text": "днём белка нашла ягоду. потом она спряталась.",
+      "ending": "потом она спряталась .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 3,
+      "key": 2,
+      "changed": true,
+      "phase": "revised",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        16,
+        13,
+        23
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 3,
+      "key": 0,
+      "changed": false,
+      "phase": "erased",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        15,
+        15,
+        16
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 3,
+      "key": 1,
+      "changed": false,
+      "phase": "erased",
+      "desired_index": 1,
+      "prediction": 2,
+      "spikes": [
+        15,
+        14,
+        16
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 3,
+      "key": 2,
+      "changed": true,
+      "phase": "erased",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        13,
+        14,
+        16
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 4,
+      "key": 0,
+      "changed": false,
+      "phase": "original",
+      "desired_index": 1,
+      "prediction": 1,
+      "spikes": [
+        15,
+        19,
+        16
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "белка",
+      "text": "днём белка нашла ягоду. потом она спряталась.",
+      "ending": "потом она спряталась .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 4,
+      "key": 1,
+      "changed": true,
+      "phase": "original",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        15,
+        13,
+        23
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 4,
+      "key": 2,
+      "changed": false,
+      "phase": "original",
+      "desired_index": 0,
+      "prediction": 0,
+      "spikes": [
+        21,
+        14,
+        16
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 4,
+      "key": 0,
+      "changed": false,
+      "phase": "revised",
+      "desired_index": 1,
+      "prediction": 1,
+      "spikes": [
+        15,
+        20,
+        16
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "белка",
+      "text": "днём белка нашла ягоду. потом она спряталась.",
+      "ending": "потом она спряталась .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 4,
+      "key": 1,
+      "changed": true,
+      "phase": "revised",
+      "desired_index": 0,
+      "prediction": 0,
+      "spikes": [
+        21,
+        14,
+        19
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 4,
+      "key": 2,
+      "changed": false,
+      "phase": "revised",
+      "desired_index": 0,
+      "prediction": 0,
+      "spikes": [
+        21,
+        14,
+        16
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 4,
+      "key": 0,
+      "changed": false,
+      "phase": "erased",
+      "desired_index": 1,
+      "prediction": 2,
+      "spikes": [
+        15,
+        15,
+        16
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 4,
+      "key": 1,
+      "changed": true,
+      "phase": "erased",
+      "desired_index": 0,
+      "prediction": 2,
+      "spikes": [
+        15,
+        14,
+        16
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 4,
+      "key": 2,
+      "changed": false,
+      "phase": "erased",
+      "desired_index": 0,
+      "prediction": 2,
+      "spikes": [
+        13,
+        14,
+        16
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 5,
+      "key": 0,
+      "changed": false,
+      "phase": "original",
+      "desired_index": 0,
+      "prediction": 0,
+      "spikes": [
+        22,
+        15,
+        16
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 5,
+      "key": 1,
+      "changed": false,
+      "phase": "original",
+      "desired_index": 1,
+      "prediction": 1,
+      "spikes": [
+        15,
+        20,
+        16
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "белка",
+      "text": "днём белка нашла ягоду. потом она спряталась.",
+      "ending": "потом она спряталась .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 5,
+      "key": 2,
+      "changed": true,
+      "phase": "original",
+      "desired_index": 2,
+      "prediction": 2,
+      "spikes": [
+        13,
+        13,
+        23
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 5,
+      "key": 0,
+      "changed": false,
+      "phase": "revised",
+      "desired_index": 0,
+      "prediction": 0,
+      "spikes": [
+        23,
+        15,
+        16
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 5,
+      "key": 1,
+      "changed": false,
+      "phase": "revised",
+      "desired_index": 1,
+      "prediction": 1,
+      "spikes": [
+        15,
+        21,
+        16
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "белка",
+      "text": "днём белка нашла ягоду. потом она спряталась.",
+      "ending": "потом она спряталась .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 5,
+      "key": 2,
+      "changed": true,
+      "phase": "revised",
+      "desired_index": 0,
+      "prediction": 0,
+      "spikes": [
+        21,
+        14,
+        16
+      ],
+      "memory_correct": true,
+      "ending_correct": true,
+      "subject": "пёс",
+      "text": "днём пёс увидел корабль. потом он подошёл.",
+      "ending": "потом он подошёл .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 5,
+      "key": 0,
+      "changed": false,
+      "phase": "erased",
+      "desired_index": 0,
+      "prediction": 2,
+      "spikes": [
+        15,
+        15,
+        16
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 5,
+      "key": 1,
+      "changed": false,
+      "phase": "erased",
+      "desired_index": 1,
+      "prediction": 2,
+      "spikes": [
+        15,
+        14,
+        16
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    },
+    {
+      "seed": 307,
+      "episode": 5,
+      "key": 2,
+      "changed": true,
+      "phase": "erased",
+      "desired_index": 0,
+      "prediction": 2,
+      "spikes": [
+        13,
+        14,
+        16
+      ],
+      "memory_correct": false,
+      "ending_correct": false,
+      "subject": "мальчик",
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "ending": "потом он рассказал .",
+      "eos": true
+    }
+  ]
+}

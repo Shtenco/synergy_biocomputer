@@ -1,0 +1,1532 @@
+{
+  "summary": {
+    "single": {
+      "episodes": 18,
+      "updated": 16,
+      "retained": 34,
+      "attempts": 18,
+      "rejected": 0
+    },
+    "verified": {
+      "episodes": 18,
+      "updated": 16,
+      "retained": 36,
+      "attempts": 24,
+      "rejected": 2
+    }
+  },
+  "rows": [
+    {
+      "seed": 305,
+      "episode": 0,
+      "mode": "single",
+      "attempts": 1,
+      "accepted": null,
+      "results": [
+        {
+          "key": 0,
+          "expected": 1,
+          "prediction": 1,
+          "changed": false,
+          "success": true,
+          "subject": "белка",
+          "text": "днём белка нашла ягоду. потом она спряталась.",
+          "ending": "потом она спряталась .",
+          "eos": true
+        },
+        {
+          "key": 1,
+          "expected": 0,
+          "prediction": 0,
+          "changed": true,
+          "success": true,
+          "subject": "пёс",
+          "text": "днём пёс увидел корабль. потом он подошёл.",
+          "ending": "потом он подошёл .",
+          "eos": true
+        },
+        {
+          "key": 2,
+          "expected": 0,
+          "prediction": 0,
+          "changed": false,
+          "success": true,
+          "subject": "пёс",
+          "text": "днём пёс увидел корабль. потом он подошёл.",
+          "ending": "потом он подошёл .",
+          "eos": true
+        }
+      ]
+    },
+    {
+      "seed": 305,
+      "episode": 0,
+      "mode": "verified",
+      "attempts": 1,
+      "accepted": true,
+      "results": [
+        {
+          "key": 0,
+          "expected": 1,
+          "prediction": 1,
+          "changed": false,
+          "success": true,
+          "subject": "белка",
+          "text": "днём белка нашла ягоду. потом она спряталась.",
+          "ending": "потом она спряталась .",
+          "eos": true
+        },
+        {
+          "key": 1,
+          "expected": 0,
+          "prediction": 0,
+          "changed": true,
+          "success": true,
+          "subject": "пёс",
+          "text": "днём пёс увидел корабль. потом он подошёл.",
+          "ending": "потом он подошёл .",
+          "eos": true
+        },
+        {
+          "key": 2,
+          "expected": 0,
+          "prediction": 0,
+          "changed": false,
+          "success": true,
+          "subject": "пёс",
+          "text": "днём пёс увидел корабль. потом он подошёл.",
+          "ending": "потом он подошёл .",
+          "eos": true
+        }
+      ]
+    },
+    {
+      "seed": 305,
+      "episode": 1,
+      "mode": "single",
+      "attempts": 1,
+      "accepted": null,
+      "results": [
+        {
+          "key": 0,
+          "expected": 1,
+          "prediction": 1,
+          "changed": false,
+          "success": true,
+          "subject": "белка",
+          "text": "днём белка нашла ягоду. потом она спряталась.",
+          "ending": "потом она спряталась .",
+          "eos": true
+        },
+        {
+          "key": 1,
+          "expected": 1,
+          "prediction": 1,
+          "changed": true,
+          "success": true,
+          "subject": "белка",
+          "text": "днём белка нашла ягоду. потом она спряталась.",
+          "ending": "потом она спряталась .",
+          "eos": true
+        },
+        {
+          "key": 2,
+          "expected": 0,
+          "prediction": 0,
+          "changed": false,
+          "success": true,
+          "subject": "пёс",
+          "text": "днём пёс увидел корабль. потом он подошёл.",
+          "ending": "потом он подошёл .",
+          "eos": true
+        }
+      ]
+    },
+    {
+      "seed": 305,
+      "episode": 1,
+      "mode": "verified",
+      "attempts": 1,
+      "accepted": true,
+      "results": [
+        {
+          "key": 0,
+          "expected": 1,
+          "prediction": 1,
+          "changed": false,
+          "success": true,
+          "subject": "белка",
+          "text": "днём белка нашла ягоду. потом она спряталась.",
+          "ending": "потом она спряталась .",
+          "eos": true
+        },
+        {
+          "key": 1,
+          "expected": 1,
+          "prediction": 1,
+          "changed": true,
+          "success": true,
+          "subject": "белка",
+          "text": "днём белка нашла ягоду. потом она спряталась.",
+          "ending": "потом она спряталась .",
+          "eos": true
+        },
+        {
+          "key": 2,
+          "expected": 0,
+          "prediction": 0,
+          "changed": false,
+          "success": true,
+          "subject": "пёс",
+          "text": "днём пёс увидел корабль. потом он подошёл.",
+          "ending": "потом он подошёл .",
+          "eos": true
+        }
+      ]
+    },
+    {
+      "seed": 305,
+      "episode": 2,
+      "mode": "single",
+      "attempts": 1,
+      "accepted": null,
+      "results": [
+        {
+          "key": 0,
+          "expected": 2,
+          "prediction": 2,
+          "changed": false,
+          "success": true,
+          "subject": "мальчик",
+          "text": "днём мальчик увидел корабль. потом он рассказал.",
+          "ending": "потом он рассказал .",
+          "eos": true
+        },
+        {
+          "key": 1,
+          "expected": 1,
+          "prediction": 1,
+          "changed": false,
+          "success": true,
+          "subject": "белка",
+          "text": "днём белка нашла ягоду. потом она спряталась.",
+          "ending": "потом она спряталась .",
+          "eos": true
+        },
+        {
+          "key": 2,
+          "expected": 2,
+          "prediction": 2,
+          "changed": true,
+          "success": true,
+          "subject": "мальчик",
+          "text": "днём мальчик увидел корабль. потом он рассказал.",
+          "ending": "потом он рассказал .",
+          "eos": true
+        }
+      ]
+    },
+    {
+      "seed": 305,
+      "episode": 2,
+      "mode": "verified",
+      "attempts": 1,
+      "accepted": true,
+      "results": [
+        {
+          "key": 0,
+          "expected": 2,
+          "prediction": 2,
+          "changed": false,
+          "success": true,
+          "subject": "мальчик",
+          "text": "днём мальчик увидел корабль. потом он рассказал.",
+          "ending": "потом он рассказал .",
+          "eos": true
+        },
+        {
+          "key": 1,
+          "expected": 1,
+          "prediction": 1,
+          "changed": false,
+          "success": true,
+          "subject": "белка",
+          "text": "днём белка нашла ягоду. потом она спряталась.",
+          "ending": "потом она спряталась .",
+          "eos": true
+        },
+        {
+          "key": 2,
+          "expected": 2,
+          "prediction": 2,
+          "changed": true,
+          "success": true,
+          "subject": "мальчик",
+          "text": "днём мальчик увидел корабль. потом он рассказал.",
+          "ending": "потом он рассказал .",
+          "eos": true
+        }
+      ]
+    },
+    {
+      "seed": 305,
+      "episode": 3,
+      "mode": "single",
+      "attempts": 1,
+      "accepted": null,
+      "results": [
+        {
+          "key": 0,
+          "expected": 1,
+          "prediction": 1,
+          "changed": false,
+          "success": true,
+          "subject": "белка",
+          "text": "днём белка нашла ягоду. потом она спряталась.",
+          "ending": "потом она спряталась .",
+          "eos": true
+        },
+        {
+          "key": 1,
+          "expected": 1,
+          "prediction": 1,
+          "changed": true,
+          "success": true,
+          "subject": "белка",
+          "text": "днём белка нашла ягоду. потом она спряталась.",
+          "ending": "потом она спряталась .",
+          "eos": true
+        },
+        {
+          "key": 2,
+          "expected": 0,
+          "prediction": 0,
+          "changed": false,
+          "success": true,
+          "subject": "пёс",
+          "text": "днём пёс увидел корабль. потом он подошёл.",
+          "ending": "потом он подошёл .",
+          "eos": true
+        }
+      ]
+    },
+    {
+      "seed": 305,
+      "episode": 3,
+      "mode": "verified",
+      "attempts": 1,
+      "accepted": true,
+      "results": [
+        {
+          "key": 0,
+          "expected": 1,
+          "prediction": 1,
+          "changed": false,
+          "success": true,
+          "subject": "белка",
+          "text": "днём белка нашла ягоду. потом она спряталась.",
+          "ending": "потом она спряталась .",
+          "eos": true
+        },
+        {
+          "key": 1,
+          "expected": 1,
+          "prediction": 1,
+          "changed": true,
+          "success": true,
+          "subject": "белка",
+          "text": "днём белка нашла ягоду. потом она спряталась.",
+          "ending": "потом она спряталась .",
+          "eos": true
+        },
+        {
+          "key": 2,
+          "expected": 0,
+          "prediction": 0,
+          "changed": false,
+          "success": true,
+          "subject": "пёс",
+          "text": "днём пёс увидел корабль. потом он подошёл.",
+          "ending": "потом он подошёл .",
+          "eos": true
+        }
+      ]
+    },
+    {
+      "seed": 305,
+      "episode": 4,
+      "mode": "single",
+      "attempts": 1,
+      "accepted": null,
+      "results": [
+        {
+          "key": 0,
+          "expected": 0,
+          "prediction": 0,
+          "changed": false,
+          "success": true,
+          "subject": "пёс",
+          "text": "днём пёс увидел корабль. потом он подошёл.",
+          "ending": "потом он подошёл .",
+          "eos": true
+        },
+        {
+          "key": 1,
+          "expected": 2,
+          "prediction": 2,
+          "changed": false,
+          "success": true,
+          "subject": "мальчик",
+          "text": "днём мальчик увидел корабль. потом он рассказал.",
+          "ending": "потом он рассказал .",
+          "eos": true
+        },
+        {
+          "key": 2,
+          "expected": 2,
+          "prediction": 2,
+          "changed": true,
+          "success": true,
+          "subject": "мальчик",
+          "text": "днём мальчик увидел корабль. потом он рассказал.",
+          "ending": "потом он рассказал .",
+          "eos": true
+        }
+      ]
+    },
+    {
+      "seed": 305,
+      "episode": 4,
+      "mode": "verified",
+      "attempts": 1,
+      "accepted": true,
+      "results": [
+        {
+          "key": 0,
+          "expected": 0,
+          "prediction": 0,
+          "changed": false,
+          "success": true,
+          "subject": "пёс",
+          "text": "днём пёс увидел корабль. потом он подошёл.",
+          "ending": "потом он подошёл .",
+          "eos": true
+        },
+        {
+          "key": 1,
+          "expected": 2,
+          "prediction": 2,
+          "changed": false,
+          "success": true,
+          "subject": "мальчик",
+          "text": "днём мальчик увидел корабль. потом он рассказал.",
+          "ending": "потом он рассказал .",
+          "eos": true
+        },
+        {
+          "key": 2,
+          "expected": 2,
+          "prediction": 2,
+          "changed": true,
+          "success": true,
+          "subject": "мальчик",
+          "text": "днём мальчик увидел корабль. потом он рассказал.",
+          "ending": "потом он рассказал .",
+          "eos": true
+        }
+      ]
+    },
+    {
+      "seed": 305,
+      "episode": 5,
+      "mode": "single",
+      "attempts": 1,
+      "accepted": null,
+      "results": [
+        {
+          "key": 0,
+          "expected": 2,
+          "prediction": 2,
+          "changed": false,
+          "success": true,
+          "subject": "мальчик",
+          "text": "днём мальчик увидел корабль. потом он рассказал.",
+          "ending": "потом он рассказал .",
+          "eos": true
+        },
+        {
+          "key": 1,
+          "expected": 2,
+          "prediction": 2,
+          "changed": true,
+          "success": true,
+          "subject": "мальчик",
+          "text": "днём мальчик увидел корабль. потом он рассказал.",
+          "ending": "потом он рассказал .",
+          "eos": true
+        },
+        {
+          "key": 2,
+          "expected": 1,
+          "prediction": 1,
+          "changed": false,
+          "success": true,
+          "subject": "белка",
+          "text": "днём белка нашла ягоду. потом она спряталась.",
+          "ending": "потом она спряталась .",
+          "eos": true
+        }
+      ]
+    },
+    {
+      "seed": 305,
+      "episode": 5,
+      "mode": "verified",
+      "attempts": 1,
+      "accepted": true,
+      "results": [
+        {
+          "key": 0,
+          "expected": 2,
+          "prediction": 2,
+          "changed": false,
+          "success": true,
+          "subject": "мальчик",
+          "text": "днём мальчик увидел корабль. потом он рассказал.",
+          "ending": "потом он рассказал .",
+          "eos": true
+        },
+        {
+          "key": 1,
+          "expected": 2,
+          "prediction": 2,
+          "changed": true,
+          "success": true,
+          "subject": "мальчик",
+          "text": "днём мальчик увидел корабль. потом он рассказал.",
+          "ending": "потом он рассказал .",
+          "eos": true
+        },
+        {
+          "key": 2,
+          "expected": 1,
+          "prediction": 1,
+          "changed": false,
+          "success": true,
+          "subject": "белка",
+          "text": "днём белка нашла ягоду. потом она спряталась.",
+          "ending": "потом она спряталась .",
+          "eos": true
+        }
+      ]
+    },
+    {
+      "seed": 306,
+      "episode": 0,
+      "mode": "single",
+      "attempts": 1,
+      "accepted": null,
+      "results": [
+        {
+          "key": 0,
+          "expected": 1,
+          "prediction": null,
+          "changed": false,
+          "success": false,
+          "subject": null,
+          "text": "",
+          "ending": "",
+          "eos": false
+        },
+        {
+          "key": 1,
+          "expected": 1,
+          "prediction": 1,
+          "changed": true,
+          "success": true,
+          "subject": "белка",
+          "text": "днём белка нашла ягоду. потом она спряталась.",
+          "ending": "потом она спряталась .",
+          "eos": true
+        },
+        {
+          "key": 2,
+          "expected": 0,
+          "prediction": 0,
+          "changed": false,
+          "success": true,
+          "subject": "пёс",
+          "text": "днём пёс увидел корабль. потом он подошёл.",
+          "ending": "потом он подошёл .",
+          "eos": true
+        }
+      ]
+    },
+    {
+      "seed": 306,
+      "episode": 0,
+      "mode": "verified",
+      "attempts": 3,
+      "accepted": false,
+      "results": [
+        {
+          "key": 0,
+          "expected": 1,
+          "prediction": 1,
+          "changed": false,
+          "success": true,
+          "subject": "белка",
+          "text": "днём белка нашла ягоду. потом она спряталась.",
+          "ending": "потом она спряталась .",
+          "eos": true
+        },
+        {
+          "key": 1,
+          "expected": 1,
+          "prediction": 2,
+          "changed": true,
+          "success": false,
+          "subject": "мальчик",
+          "text": "днём мальчик увидел корабль. потом он рассказал.",
+          "ending": "потом он рассказал .",
+          "eos": true
+        },
+        {
+          "key": 2,
+          "expected": 0,
+          "prediction": 0,
+          "changed": false,
+          "success": true,
+          "subject": "пёс",
+          "text": "днём пёс увидел корабль. потом он подошёл.",
+          "ending": "потом он подошёл .",
+          "eos": true
+        }
+      ]
+    },
+    {
+      "seed": 306,
+      "episode": 1,
+      "mode": "single",
+      "attempts": 1,
+      "accepted": null,
+      "results": [
+        {
+          "key": 0,
+          "expected": 2,
+          "prediction": 2,
+          "changed": false,
+          "success": true,
+          "subject": "мальчик",
+          "text": "днём мальчик увидел корабль. потом он рассказал.",
+          "ending": "потом он рассказал .",
+          "eos": true
+        },
+        {
+          "key": 1,
+          "expected": 2,
+          "prediction": null,
+          "changed": true,
+          "success": false,
+          "subject": null,
+          "text": "",
+          "ending": "",
+          "eos": false
+        },
+        {
+          "key": 2,
+          "expected": 1,
+          "prediction": 1,
+          "changed": false,
+          "success": true,
+          "subject": "белка",
+          "text": "днём белка нашла ягоду. потом она спряталась.",
+          "ending": "потом она спряталась .",
+          "eos": true
+        }
+      ]
+    },
+    {
+      "seed": 306,
+      "episode": 1,
+      "mode": "verified",
+      "attempts": 2,
+      "accepted": true,
+      "results": [
+        {
+          "key": 0,
+          "expected": 2,
+          "prediction": 2,
+          "changed": false,
+          "success": true,
+          "subject": "мальчик",
+          "text": "днём мальчик увидел корабль. потом он рассказал.",
+          "ending": "потом он рассказал .",
+          "eos": true
+        },
+        {
+          "key": 1,
+          "expected": 2,
+          "prediction": 2,
+          "changed": true,
+          "success": true,
+          "subject": "мальчик",
+          "text": "днём мальчик увидел корабль. потом он рассказал.",
+          "ending": "потом он рассказал .",
+          "eos": true
+        },
+        {
+          "key": 2,
+          "expected": 1,
+          "prediction": 1,
+          "changed": false,
+          "success": true,
+          "subject": "белка",
+          "text": "днём белка нашла ягоду. потом она спряталась.",
+          "ending": "потом она спряталась .",
+          "eos": true
+        }
+      ]
+    },
+    {
+      "seed": 306,
+      "episode": 2,
+      "mode": "single",
+      "attempts": 1,
+      "accepted": null,
+      "results": [
+        {
+          "key": 0,
+          "expected": 2,
+          "prediction": 2,
+          "changed": true,
+          "success": true,
+          "subject": "мальчик",
+          "text": "днём мальчик увидел корабль. потом он рассказал.",
+          "ending": "потом он рассказал .",
+          "eos": true
+        },
+        {
+          "key": 1,
+          "expected": 1,
+          "prediction": 1,
+          "changed": false,
+          "success": true,
+          "subject": "белка",
+          "text": "днём белка нашла ягоду. потом она спряталась.",
+          "ending": "потом она спряталась .",
+          "eos": true
+        },
+        {
+          "key": 2,
+          "expected": 2,
+          "prediction": 2,
+          "changed": false,
+          "success": true,
+          "subject": "мальчик",
+          "text": "днём мальчик увидел корабль. потом он рассказал.",
+          "ending": "потом он рассказал .",
+          "eos": true
+        }
+      ]
+    },
+    {
+      "seed": 306,
+      "episode": 2,
+      "mode": "verified",
+      "attempts": 1,
+      "accepted": true,
+      "results": [
+        {
+          "key": 0,
+          "expected": 2,
+          "prediction": 2,
+          "changed": true,
+          "success": true,
+          "subject": "мальчик",
+          "text": "днём мальчик увидел корабль. потом он рассказал.",
+          "ending": "потом он рассказал .",
+          "eos": true
+        },
+        {
+          "key": 1,
+          "expected": 1,
+          "prediction": 1,
+          "changed": false,
+          "success": true,
+          "subject": "белка",
+          "text": "днём белка нашла ягоду. потом она спряталась.",
+          "ending": "потом она спряталась .",
+          "eos": true
+        },
+        {
+          "key": 2,
+          "expected": 2,
+          "prediction": 2,
+          "changed": false,
+          "success": true,
+          "subject": "мальчик",
+          "text": "днём мальчик увидел корабль. потом он рассказал.",
+          "ending": "потом он рассказал .",
+          "eos": true
+        }
+      ]
+    },
+    {
+      "seed": 306,
+      "episode": 3,
+      "mode": "single",
+      "attempts": 1,
+      "accepted": null,
+      "results": [
+        {
+          "key": 0,
+          "expected": 2,
+          "prediction": 2,
+          "changed": false,
+          "success": true,
+          "subject": "мальчик",
+          "text": "днём мальчик увидел корабль. потом он рассказал.",
+          "ending": "потом он рассказал .",
+          "eos": true
+        },
+        {
+          "key": 1,
+          "expected": 1,
+          "prediction": 1,
+          "changed": false,
+          "success": true,
+          "subject": "белка",
+          "text": "днём белка нашла ягоду. потом она спряталась.",
+          "ending": "потом она спряталась .",
+          "eos": true
+        },
+        {
+          "key": 2,
+          "expected": 1,
+          "prediction": 0,
+          "changed": true,
+          "success": false,
+          "subject": "пёс",
+          "text": "днём пёс увидел корабль. потом он подошёл.",
+          "ending": "потом он подошёл .",
+          "eos": true
+        }
+      ]
+    },
+    {
+      "seed": 306,
+      "episode": 3,
+      "mode": "verified",
+      "attempts": 2,
+      "accepted": true,
+      "results": [
+        {
+          "key": 0,
+          "expected": 2,
+          "prediction": 2,
+          "changed": false,
+          "success": true,
+          "subject": "мальчик",
+          "text": "днём мальчик увидел корабль. потом он рассказал.",
+          "ending": "потом он рассказал .",
+          "eos": true
+        },
+        {
+          "key": 1,
+          "expected": 1,
+          "prediction": 1,
+          "changed": false,
+          "success": true,
+          "subject": "белка",
+          "text": "днём белка нашла ягоду. потом она спряталась.",
+          "ending": "потом она спряталась .",
+          "eos": true
+        },
+        {
+          "key": 2,
+          "expected": 1,
+          "prediction": 1,
+          "changed": true,
+          "success": true,
+          "subject": "белка",
+          "text": "днём белка нашла ягоду. потом она спряталась.",
+          "ending": "потом она спряталась .",
+          "eos": true
+        }
+      ]
+    },
+    {
+      "seed": 306,
+      "episode": 4,
+      "mode": "single",
+      "attempts": 1,
+      "accepted": null,
+      "results": [
+        {
+          "key": 0,
+          "expected": 1,
+          "prediction": null,
+          "changed": false,
+          "success": false,
+          "subject": null,
+          "text": "",
+          "ending": "",
+          "eos": false
+        },
+        {
+          "key": 1,
+          "expected": 1,
+          "prediction": 1,
+          "changed": true,
+          "success": true,
+          "subject": "белка",
+          "text": "днём белка нашла ягоду. потом она спряталась.",
+          "ending": "потом она спряталась .",
+          "eos": true
+        },
+        {
+          "key": 2,
+          "expected": 2,
+          "prediction": 2,
+          "changed": false,
+          "success": true,
+          "subject": "мальчик",
+          "text": "днём мальчик увидел корабль. потом он рассказал.",
+          "ending": "потом он рассказал .",
+          "eos": true
+        }
+      ]
+    },
+    {
+      "seed": 306,
+      "episode": 4,
+      "mode": "verified",
+      "attempts": 3,
+      "accepted": false,
+      "results": [
+        {
+          "key": 0,
+          "expected": 1,
+          "prediction": 1,
+          "changed": false,
+          "success": true,
+          "subject": "белка",
+          "text": "днём белка нашла ягоду. потом она спряталась.",
+          "ending": "потом она спряталась .",
+          "eos": true
+        },
+        {
+          "key": 1,
+          "expected": 1,
+          "prediction": 0,
+          "changed": true,
+          "success": false,
+          "subject": "пёс",
+          "text": "днём пёс увидел корабль. потом он подошёл.",
+          "ending": "потом он подошёл .",
+          "eos": true
+        },
+        {
+          "key": 2,
+          "expected": 2,
+          "prediction": 2,
+          "changed": false,
+          "success": true,
+          "subject": "мальчик",
+          "text": "днём мальчик увидел корабль. потом он рассказал.",
+          "ending": "потом он рассказал .",
+          "eos": true
+        }
+      ]
+    },
+    {
+      "seed": 306,
+      "episode": 5,
+      "mode": "single",
+      "attempts": 1,
+      "accepted": null,
+      "results": [
+        {
+          "key": 0,
+          "expected": 0,
+          "prediction": 0,
+          "changed": false,
+          "success": true,
+          "subject": "пёс",
+          "text": "днём пёс увидел корабль. потом он подошёл.",
+          "ending": "потом он подошёл .",
+          "eos": true
+        },
+        {
+          "key": 1,
+          "expected": 2,
+          "prediction": 2,
+          "changed": true,
+          "success": true,
+          "subject": "мальчик",
+          "text": "днём мальчик увидел корабль. потом он рассказал.",
+          "ending": "потом он рассказал .",
+          "eos": true
+        },
+        {
+          "key": 2,
+          "expected": 2,
+          "prediction": 2,
+          "changed": false,
+          "success": true,
+          "subject": "мальчик",
+          "text": "днём мальчик увидел корабль. потом он рассказал.",
+          "ending": "потом он рассказал .",
+          "eos": true
+        }
+      ]
+    },
+    {
+      "seed": 306,
+      "episode": 5,
+      "mode": "verified",
+      "attempts": 1,
+      "accepted": true,
+      "results": [
+        {
+          "key": 0,
+          "expected": 0,
+          "prediction": 0,
+          "changed": false,
+          "success": true,
+          "subject": "пёс",
+          "text": "днём пёс увидел корабль. потом он подошёл.",
+          "ending": "потом он подошёл .",
+          "eos": true
+        },
+        {
+          "key": 1,
+          "expected": 2,
+          "prediction": 2,
+          "changed": true,
+          "success": true,
+          "subject": "мальчик",
+          "text": "днём мальчик увидел корабль. потом он рассказал.",
+          "ending": "потом он рассказал .",
+          "eos": true
+        },
+        {
+          "key": 2,
+          "expected": 2,
+          "prediction": 2,
+          "changed": false,
+          "success": true,
+          "subject": "мальчик",
+          "text": "днём мальчик увидел корабль. потом он рассказал.",
+          "ending": "потом он рассказал .",
+          "eos": true
+        }
+      ]
+    },
+    {
+      "seed": 307,
+      "episode": 0,
+      "mode": "single",
+      "attempts": 1,
+      "accepted": null,
+      "results": [
+        {
+          "key": 0,
+          "expected": 0,
+          "prediction": 0,
+          "changed": true,
+          "success": true,
+          "subject": "пёс",
+          "text": "днём пёс увидел корабль. потом он подошёл.",
+          "ending": "потом он подошёл .",
+          "eos": true
+        },
+        {
+          "key": 1,
+          "expected": 2,
+          "prediction": 2,
+          "changed": false,
+          "success": true,
+          "subject": "мальчик",
+          "text": "днём мальчик увидел корабль. потом он рассказал.",
+          "ending": "потом он рассказал .",
+          "eos": true
+        },
+        {
+          "key": 2,
+          "expected": 0,
+          "prediction": 0,
+          "changed": false,
+          "success": true,
+          "subject": "пёс",
+          "text": "днём пёс увидел корабль. потом он подошёл.",
+          "ending": "потом он подошёл .",
+          "eos": true
+        }
+      ]
+    },
+    {
+      "seed": 307,
+      "episode": 0,
+      "mode": "verified",
+      "attempts": 1,
+      "accepted": true,
+      "results": [
+        {
+          "key": 0,
+          "expected": 0,
+          "prediction": 0,
+          "changed": true,
+          "success": true,
+          "subject": "пёс",
+          "text": "днём пёс увидел корабль. потом он подошёл.",
+          "ending": "потом он подошёл .",
+          "eos": true
+        },
+        {
+          "key": 1,
+          "expected": 2,
+          "prediction": 2,
+          "changed": false,
+          "success": true,
+          "subject": "мальчик",
+          "text": "днём мальчик увидел корабль. потом он рассказал.",
+          "ending": "потом он рассказал .",
+          "eos": true
+        },
+        {
+          "key": 2,
+          "expected": 0,
+          "prediction": 0,
+          "changed": false,
+          "success": true,
+          "subject": "пёс",
+          "text": "днём пёс увидел корабль. потом он подошёл.",
+          "ending": "потом он подошёл .",
+          "eos": true
+        }
+      ]
+    },
+    {
+      "seed": 307,
+      "episode": 1,
+      "mode": "single",
+      "attempts": 1,
+      "accepted": null,
+      "results": [
+        {
+          "key": 0,
+          "expected": 2,
+          "prediction": 2,
+          "changed": false,
+          "success": true,
+          "subject": "мальчик",
+          "text": "днём мальчик увидел корабль. потом он рассказал.",
+          "ending": "потом он рассказал .",
+          "eos": true
+        },
+        {
+          "key": 1,
+          "expected": 2,
+          "prediction": 2,
+          "changed": true,
+          "success": true,
+          "subject": "мальчик",
+          "text": "днём мальчик увидел корабль. потом он рассказал.",
+          "ending": "потом он рассказал .",
+          "eos": true
+        },
+        {
+          "key": 2,
+          "expected": 0,
+          "prediction": 0,
+          "changed": false,
+          "success": true,
+          "subject": "пёс",
+          "text": "днём пёс увидел корабль. потом он подошёл.",
+          "ending": "потом он подошёл .",
+          "eos": true
+        }
+      ]
+    },
+    {
+      "seed": 307,
+      "episode": 1,
+      "mode": "verified",
+      "attempts": 1,
+      "accepted": true,
+      "results": [
+        {
+          "key": 0,
+          "expected": 2,
+          "prediction": 2,
+          "changed": false,
+          "success": true,
+          "subject": "мальчик",
+          "text": "днём мальчик увидел корабль. потом он рассказал.",
+          "ending": "потом он рассказал .",
+          "eos": true
+        },
+        {
+          "key": 1,
+          "expected": 2,
+          "prediction": 2,
+          "changed": true,
+          "success": true,
+          "subject": "мальчик",
+          "text": "днём мальчик увидел корабль. потом он рассказал.",
+          "ending": "потом он рассказал .",
+          "eos": true
+        },
+        {
+          "key": 2,
+          "expected": 0,
+          "prediction": 0,
+          "changed": false,
+          "success": true,
+          "subject": "пёс",
+          "text": "днём пёс увидел корабль. потом он подошёл.",
+          "ending": "потом он подошёл .",
+          "eos": true
+        }
+      ]
+    },
+    {
+      "seed": 307,
+      "episode": 2,
+      "mode": "single",
+      "attempts": 1,
+      "accepted": null,
+      "results": [
+        {
+          "key": 0,
+          "expected": 1,
+          "prediction": 1,
+          "changed": false,
+          "success": true,
+          "subject": "белка",
+          "text": "днём белка нашла ягоду. потом она спряталась.",
+          "ending": "потом она спряталась .",
+          "eos": true
+        },
+        {
+          "key": 1,
+          "expected": 1,
+          "prediction": 1,
+          "changed": true,
+          "success": true,
+          "subject": "белка",
+          "text": "днём белка нашла ягоду. потом она спряталась.",
+          "ending": "потом она спряталась .",
+          "eos": true
+        },
+        {
+          "key": 2,
+          "expected": 2,
+          "prediction": 2,
+          "changed": false,
+          "success": true,
+          "subject": "мальчик",
+          "text": "днём мальчик увидел корабль. потом он рассказал.",
+          "ending": "потом он рассказал .",
+          "eos": true
+        }
+      ]
+    },
+    {
+      "seed": 307,
+      "episode": 2,
+      "mode": "verified",
+      "attempts": 1,
+      "accepted": true,
+      "results": [
+        {
+          "key": 0,
+          "expected": 1,
+          "prediction": 1,
+          "changed": false,
+          "success": true,
+          "subject": "белка",
+          "text": "днём белка нашла ягоду. потом она спряталась.",
+          "ending": "потом она спряталась .",
+          "eos": true
+        },
+        {
+          "key": 1,
+          "expected": 1,
+          "prediction": 1,
+          "changed": true,
+          "success": true,
+          "subject": "белка",
+          "text": "днём белка нашла ягоду. потом она спряталась.",
+          "ending": "потом она спряталась .",
+          "eos": true
+        },
+        {
+          "key": 2,
+          "expected": 2,
+          "prediction": 2,
+          "changed": false,
+          "success": true,
+          "subject": "мальчик",
+          "text": "днём мальчик увидел корабль. потом он рассказал.",
+          "ending": "потом он рассказал .",
+          "eos": true
+        }
+      ]
+    },
+    {
+      "seed": 307,
+      "episode": 3,
+      "mode": "single",
+      "attempts": 1,
+      "accepted": null,
+      "results": [
+        {
+          "key": 0,
+          "expected": 2,
+          "prediction": 2,
+          "changed": false,
+          "success": true,
+          "subject": "мальчик",
+          "text": "днём мальчик увидел корабль. потом он рассказал.",
+          "ending": "потом он рассказал .",
+          "eos": true
+        },
+        {
+          "key": 1,
+          "expected": 1,
+          "prediction": 1,
+          "changed": false,
+          "success": true,
+          "subject": "белка",
+          "text": "днём белка нашла ягоду. потом она спряталась.",
+          "ending": "потом она спряталась .",
+          "eos": true
+        },
+        {
+          "key": 2,
+          "expected": 2,
+          "prediction": 2,
+          "changed": true,
+          "success": true,
+          "subject": "мальчик",
+          "text": "днём мальчик увидел корабль. потом он рассказал.",
+          "ending": "потом он рассказал .",
+          "eos": true
+        }
+      ]
+    },
+    {
+      "seed": 307,
+      "episode": 3,
+      "mode": "verified",
+      "attempts": 1,
+      "accepted": true,
+      "results": [
+        {
+          "key": 0,
+          "expected": 2,
+          "prediction": 2,
+          "changed": false,
+          "success": true,
+          "subject": "мальчик",
+          "text": "днём мальчик увидел корабль. потом он рассказал.",
+          "ending": "потом он рассказал .",
+          "eos": true
+        },
+        {
+          "key": 1,
+          "expected": 1,
+          "prediction": 1,
+          "changed": false,
+          "success": true,
+          "subject": "белка",
+          "text": "днём белка нашла ягоду. потом она спряталась.",
+          "ending": "потом она спряталась .",
+          "eos": true
+        },
+        {
+          "key": 2,
+          "expected": 2,
+          "prediction": 2,
+          "changed": true,
+          "success": true,
+          "subject": "мальчик",
+          "text": "днём мальчик увидел корабль. потом он рассказал.",
+          "ending": "потом он рассказал .",
+          "eos": true
+        }
+      ]
+    },
+    {
+      "seed": 307,
+      "episode": 4,
+      "mode": "single",
+      "attempts": 1,
+      "accepted": null,
+      "results": [
+        {
+          "key": 0,
+          "expected": 1,
+          "prediction": 1,
+          "changed": false,
+          "success": true,
+          "subject": "белка",
+          "text": "днём белка нашла ягоду. потом она спряталась.",
+          "ending": "потом она спряталась .",
+          "eos": true
+        },
+        {
+          "key": 1,
+          "expected": 0,
+          "prediction": 0,
+          "changed": true,
+          "success": true,
+          "subject": "пёс",
+          "text": "днём пёс увидел корабль. потом он подошёл.",
+          "ending": "потом он подошёл .",
+          "eos": true
+        },
+        {
+          "key": 2,
+          "expected": 0,
+          "prediction": 0,
+          "changed": false,
+          "success": true,
+          "subject": "пёс",
+          "text": "днём пёс увидел корабль. потом он подошёл.",
+          "ending": "потом он подошёл .",
+          "eos": true
+        }
+      ]
+    },
+    {
+      "seed": 307,
+      "episode": 4,
+      "mode": "verified",
+      "attempts": 1,
+      "accepted": true,
+      "results": [
+        {
+          "key": 0,
+          "expected": 1,
+          "prediction": 1,
+          "changed": false,
+          "success": true,
+          "subject": "белка",
+          "text": "днём белка нашла ягоду. потом она спряталась.",
+          "ending": "потом она спряталась .",
+          "eos": true
+        },
+        {
+          "key": 1,
+          "expected": 0,
+          "prediction": 0,
+          "changed": true,
+          "success": true,
+          "subject": "пёс",
+          "text": "днём пёс увидел корабль. потом он подошёл.",
+          "ending": "потом он подошёл .",
+          "eos": true
+        },
+        {
+          "key": 2,
+          "expected": 0,
+          "prediction": 0,
+          "changed": false,
+          "success": true,
+          "subject": "пёс",
+          "text": "днём пёс увидел корабль. потом он подошёл.",
+          "ending": "потом он подошёл .",
+          "eos": true
+        }
+      ]
+    },
+    {
+      "seed": 307,
+      "episode": 5,
+      "mode": "single",
+      "attempts": 1,
+      "accepted": null,
+      "results": [
+        {
+          "key": 0,
+          "expected": 0,
+          "prediction": 0,
+          "changed": false,
+          "success": true,
+          "subject": "пёс",
+          "text": "днём пёс увидел корабль. потом он подошёл.",
+          "ending": "потом он подошёл .",
+          "eos": true
+        },
+        {
+          "key": 1,
+          "expected": 1,
+          "prediction": 1,
+          "changed": false,
+          "success": true,
+          "subject": "белка",
+          "text": "днём белка нашла ягоду. потом она спряталась.",
+          "ending": "потом она спряталась .",
+          "eos": true
+        },
+        {
+          "key": 2,
+          "expected": 0,
+          "prediction": 0,
+          "changed": true,
+          "success": true,
+          "subject": "пёс",
+          "text": "днём пёс увидел корабль. потом он подошёл.",
+          "ending": "потом он подошёл .",
+          "eos": true
+        }
+      ]
+    },
+    {
+      "seed": 307,
+      "episode": 5,
+      "mode": "verified",
+      "attempts": 1,
+      "accepted": true,
+      "results": [
+        {
+          "key": 0,
+          "expected": 0,
+          "prediction": 0,
+          "changed": false,
+          "success": true,
+          "subject": "пёс",
+          "text": "днём пёс увидел корабль. потом он подошёл.",
+          "ending": "потом он подошёл .",
+          "eos": true
+        },
+        {
+          "key": 1,
+          "expected": 1,
+          "prediction": 1,
+          "changed": false,
+          "success": true,
+          "subject": "белка",
+          "text": "днём белка нашла ягоду. потом она спряталась.",
+          "ending": "потом она спряталась .",
+          "eos": true
+        },
+        {
+          "key": 2,
+          "expected": 0,
+          "prediction": 0,
+          "changed": true,
+          "success": true,
+          "subject": "пёс",
+          "text": "днём пёс увидел корабль. потом он подошёл.",
+          "ending": "потом он подошёл .",
+          "eos": true
+        }
+      ]
+    }
+  ]
+}
