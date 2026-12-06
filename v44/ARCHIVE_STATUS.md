@@ -1,0 +1,2 @@
+# V44 partial source archive
+Three exact tested Python files and a measured summary. Full source dependencies, native engine, checkpoint, generators, raw evidence and reproduction instructions remain in the local V44 release ZIP. State labels, temporal windows and action banks are engineered. No official AGI score. The model uses resets between requests. No-action outcomes conflate achieved and unreachable goals. Prior graph and capacity bank weights unchanged in all completed planning experiments.
