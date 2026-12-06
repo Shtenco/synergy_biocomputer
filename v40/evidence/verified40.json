@@ -1,0 +1,116 @@
+{
+  "stories": {
+    "story4001.json": {
+      "isolated": [
+        0,
+        2
+      ],
+      "continuous": [
+        0,
+        2
+      ]
+    },
+    "inhib4001.json": {
+      "isolated": [
+        0,
+        2
+      ],
+      "continuous": [
+        0,
+        2
+      ]
+    },
+    "inhib2_4001.json": {
+      "isolated": [
+        2,
+        2
+      ],
+      "continuous": [
+        2,
+        2
+      ]
+    },
+    "inhib2_4002.json": {
+      "isolated": [
+        2,
+        2
+      ],
+      "suffix": [
+        2,
+        2
+      ],
+      "relation_cut": [
+        0,
+        1
+      ],
+      "lexical_cut": [
+        0,
+        1
+      ],
+      "restored": [
+        1,
+        1
+      ],
+      "continuous": [
+        3,
+        4
+      ]
+    }
+  },
+  "agreement": {
+    "intact": [
+      24,
+      24
+    ],
+    "gender_cut": [
+      0,
+      4
+    ],
+    "object_cut": [
+      0,
+      4
+    ],
+    "restored": [
+      4,
+      4
+    ]
+  },
+  "stream": {
+    "arrays_exact": {
+      "weights": true,
+      "soma": true,
+      "chemical_cells": true,
+      "chemical_zones": true
+    },
+    "native_files_exact": {
+      "base.bin": true,
+      "bank.bin": true,
+      "chem.bin": true,
+      "active.npy": true
+    },
+    "counts": {
+      "parent_slots": 480000,
+      "new_slots": 480000,
+      "total_slots": 960000,
+      "update_events": 12361678,
+      "new_nonzero": 407826
+    }
+  },
+  "corpus": {
+    "train": {
+      "n": 160000,
+      "combinations": 460,
+      "sha256": "31ebc1a5385c53abe88365dba039551f0839941126a18ae8ede13aa4c4e71e09"
+    },
+    "dev": {
+      "n": 20000,
+      "combinations": 58,
+      "sha256": "6a68d0c510e22de8b8bad31ea3d11b0d52a022fc9c7bade0d01c50b50918b0bf"
+    },
+    "test": {
+      "n": 20000,
+      "combinations": 58,
+      "sha256": "79e3d16b879baa24a285fc56316482b205ba56bf70aebaacc429270aef3d0447"
+    }
+  }
+}
