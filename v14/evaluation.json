@@ -1,0 +1,267 @@
+{
+  "identical_features_after_reload": true,
+  "teacher_forced": {
+    "n": 320,
+    "correct": 218,
+    "perplexity": 2.207087514169168,
+    "nats": 0.7916737794876099
+  },
+  "reset_recurrent_weights": {
+    "n": 320,
+    "correct": 211,
+    "perplexity": 2.1813101968605566,
+    "nats": 0.7799257040023804
+  },
+  "exact_stories": 32,
+  "stopped_stories": 32,
+  "stories": [
+    {
+      "prompt": "утром птица увидела траву.",
+      "expected": "потом она спряталась.",
+      "output": "потом она спряталась.",
+      "stopped": true,
+      "exact": true
+    },
+    {
+      "prompt": "вечером мальчик нарисовал корабль.",
+      "expected": "потом он рассказал.",
+      "output": "потом он рассказал.",
+      "stopped": true,
+      "exact": true
+    },
+    {
+      "prompt": "вечером белка заметила ягоду.",
+      "expected": "потом она спряталась.",
+      "output": "потом она спряталась.",
+      "stopped": true,
+      "exact": true
+    },
+    {
+      "prompt": "вечером ученик сделал рисунок.",
+      "expected": "потом он рассказал.",
+      "output": "потом он рассказал.",
+      "stopped": true,
+      "exact": true
+    },
+    {
+      "prompt": "днём мама открыла записку.",
+      "expected": "потом она улыбнулась.",
+      "output": "потом она улыбнулась.",
+      "stopped": true,
+      "exact": true
+    },
+    {
+      "prompt": "утром кот заметил лист.",
+      "expected": "потом он подошёл.",
+      "output": "потом он подошёл.",
+      "stopped": true,
+      "exact": true
+    },
+    {
+      "prompt": "утром мама прочитала тетрадь.",
+      "expected": "потом она улыбнулась.",
+      "output": "потом она улыбнулась.",
+      "stopped": true,
+      "exact": true
+    },
+    {
+      "prompt": "вечером мама прочитала книгу.",
+      "expected": "потом она улыбнулась.",
+      "output": "потом она улыбнулась.",
+      "stopped": true,
+      "exact": true
+    },
+    {
+      "prompt": "вечером птица увидела шишку.",
+      "expected": "потом она спряталась.",
+      "output": "потом она спряталась.",
+      "stopped": true,
+      "exact": true
+    },
+    {
+      "prompt": "утром белка заметила ягоду.",
+      "expected": "потом она спряталась.",
+      "output": "потом она спряталась.",
+      "stopped": true,
+      "exact": true
+    },
+    {
+      "prompt": "вечером кот нашёл камень.",
+      "expected": "потом он подошёл.",
+      "output": "потом он подошёл.",
+      "stopped": true,
+      "exact": true
+    },
+    {
+      "prompt": "днём девочка взяла записку.",
+      "expected": "потом она улыбнулась.",
+      "output": "потом она улыбнулась.",
+      "stopped": true,
+      "exact": true
+    },
+    {
+      "prompt": "днём мальчик увидел рисунок.",
+      "expected": "потом он рассказал.",
+      "output": "потом он рассказал.",
+      "stopped": true,
+      "exact": true
+    },
+    {
+      "prompt": "днём девочка открыла книгу.",
+      "expected": "потом она улыбнулась.",
+      "output": "потом она улыбнулась.",
+      "stopped": true,
+      "exact": true
+    },
+    {
+      "prompt": "днём мальчик сделал дом.",
+      "expected": "потом он рассказал.",
+      "output": "потом он рассказал.",
+      "stopped": true,
+      "exact": true
+    },
+    {
+      "prompt": "днём ученик нарисовал корабль.",
+      "expected": "потом он рассказал.",
+      "output": "потом он рассказал.",
+      "stopped": true,
+      "exact": true
+    },
+    {
+      "prompt": "утром девочка открыла тетрадь.",
+      "expected": "потом она улыбнулась.",
+      "output": "потом она улыбнулась.",
+      "stopped": true,
+      "exact": true
+    },
+    {
+      "prompt": "утром пёс заметил след.",
+      "expected": "потом он подошёл.",
+      "output": "потом он подошёл.",
+      "stopped": true,
+      "exact": true
+    },
+    {
+      "prompt": "днём кот нашёл след.",
+      "expected": "потом он подошёл.",
+      "output": "потом он подошёл.",
+      "stopped": true,
+      "exact": true
+    },
+    {
+      "prompt": "вечером мальчик нарисовал рисунок.",
+      "expected": "потом он рассказал.",
+      "output": "потом он рассказал.",
+      "stopped": true,
+      "exact": true
+    },
+    {
+      "prompt": "утром птица увидела ягоду.",
+      "expected": "потом она спряталась.",
+      "output": "потом она спряталась.",
+      "stopped": true,
+      "exact": true
+    },
+    {
+      "prompt": "днём пёс нашёл камень.",
+      "expected": "потом он подошёл.",
+      "output": "потом он подошёл.",
+      "stopped": true,
+      "exact": true
+    },
+    {
+      "prompt": "вечером кот заметил камень.",
+      "expected": "потом он подошёл.",
+      "output": "потом он подошёл.",
+      "stopped": true,
+      "exact": true
+    },
+    {
+      "prompt": "вечером девочка открыла книгу.",
+      "expected": "потом она улыбнулась.",
+      "output": "потом она улыбнулась.",
+      "stopped": true,
+      "exact": true
+    },
+    {
+      "prompt": "вечером белка заметила шишку.",
+      "expected": "потом она спряталась.",
+      "output": "потом она спряталась.",
+      "stopped": true,
+      "exact": true
+    },
+    {
+      "prompt": "днём птица нашла шишку.",
+      "expected": "потом она спряталась.",
+      "output": "потом она спряталась.",
+      "stopped": true,
+      "exact": true
+    },
+    {
+      "prompt": "днём девочка взяла газету.",
+      "expected": "потом она улыбнулась.",
+      "output": "потом она улыбнулась.",
+      "stopped": true,
+      "exact": true
+    },
+    {
+      "prompt": "утром белка нашла траву.",
+      "expected": "потом она спряталась.",
+      "output": "потом она спряталась.",
+      "stopped": true,
+      "exact": true
+    },
+    {
+      "prompt": "днём мальчик нарисовал дом.",
+      "expected": "потом он рассказал.",
+      "output": "потом он рассказал.",
+      "stopped": true,
+      "exact": true
+    },
+    {
+      "prompt": "утром пёс увидел след.",
+      "expected": "потом он подошёл.",
+      "output": "потом он подошёл.",
+      "stopped": true,
+      "exact": true
+    },
+    {
+      "prompt": "днём мальчик сделал круг.",
+      "expected": "потом он рассказал.",
+      "output": "потом он рассказал.",
+      "stopped": true,
+      "exact": true
+    },
+    {
+      "prompt": "днём кот заметил мяч.",
+      "expected": "потом он подошёл.",
+      "output": "потом он подошёл.",
+      "stopped": true,
+      "exact": true
+    }
+  ],
+  "examples": {
+    "<bos>": {
+      "suffix": "вечером пёс увидел след. потом он подошёл.",
+      "stopped": true,
+      "unknown_words": []
+    },
+    "днём белка": {
+      "suffix": "увидела ветку. потом она спряталась.",
+      "stopped": true,
+      "unknown_words": []
+    },
+    "утром мальчик": {
+      "suffix": "увидел дом. потом он рассказал.",
+      "stopped": true,
+      "unknown_words": []
+    },
+    "наука": {
+      "suffix": "мальчик увидел дом. потом он рассказал.",
+      "stopped": true,
+      "unknown_words": [
+        "наука"
+      ]
+    }
+  }
+}

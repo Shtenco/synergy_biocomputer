@@ -1,0 +1,949 @@
+{
+  "summary": {
+    "initial": {
+      "n": 18,
+      "correct": 18,
+      "endings": 18,
+      "revised": 6,
+      "other": 12
+    },
+    "revised": {
+      "n": 18,
+      "correct": 16,
+      "endings": 16,
+      "revised": 4,
+      "other": 12
+    },
+    "erased": {
+      "n": 18,
+      "correct": 5,
+      "endings": 5,
+      "revised": 2,
+      "other": 3
+    }
+  },
+  "trials": [
+    {
+      "ep": 0,
+      "key": 0,
+      "changed": true,
+      "phase": "initial",
+      "expected": 0,
+      "prediction": 0,
+      "signal": [
+        0.9889912605285645,
+        0.19273099303245544,
+        0.48591914772987366
+      ],
+      "correct": true,
+      "ending": true,
+      "text": "днём пёс увидел след. потом он подошёл.",
+      "stopped": true
+    },
+    {
+      "ep": 0,
+      "key": 1,
+      "changed": false,
+      "phase": "initial",
+      "expected": 1,
+      "prediction": 1,
+      "signal": [
+        0.19252431392669678,
+        0.983363151550293,
+        0.2153097689151764
+      ],
+      "correct": true,
+      "ending": true,
+      "text": "днём белка увидела ветку. потом она спряталась.",
+      "stopped": true
+    },
+    {
+      "ep": 0,
+      "key": 2,
+      "changed": false,
+      "phase": "initial",
+      "expected": 2,
+      "prediction": 2,
+      "signal": [
+        0.39989757537841797,
+        0.19605833292007446,
+        1.0
+      ],
+      "correct": true,
+      "ending": true,
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "stopped": true
+    },
+    {
+      "ep": 0,
+      "key": 0,
+      "changed": true,
+      "phase": "revised",
+      "expected": 1,
+      "prediction": 1,
+      "signal": [
+        0.9871991872787476,
+        1.0,
+        0.41577059030532837
+      ],
+      "correct": true,
+      "ending": true,
+      "text": "днём белка увидела ветку. потом она спряталась.",
+      "stopped": true
+    },
+    {
+      "ep": 0,
+      "key": 1,
+      "changed": false,
+      "phase": "revised",
+      "expected": 1,
+      "prediction": 1,
+      "signal": [
+        0.16410648822784424,
+        0.999488115310669,
+        0.1738351285457611
+      ],
+      "correct": true,
+      "ending": true,
+      "text": "днём белка увидела ветку. потом она спряталась.",
+      "stopped": true
+    },
+    {
+      "ep": 0,
+      "key": 2,
+      "changed": false,
+      "phase": "revised",
+      "expected": 2,
+      "prediction": 2,
+      "signal": [
+        0.3343574106693268,
+        0.4479140043258667,
+        0.9403481483459473
+      ],
+      "correct": true,
+      "ending": true,
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "stopped": true
+    },
+    {
+      "ep": 0,
+      "key": 0,
+      "changed": true,
+      "phase": "erased",
+      "expected": 1,
+      "prediction": 0,
+      "signal": [
+        0.15719406306743622,
+        0.1502431482076645,
+        0.1441372185945511
+      ],
+      "correct": false,
+      "ending": false,
+      "text": "днём пёс увидел след. потом он подошёл.",
+      "stopped": true
+    },
+    {
+      "ep": 0,
+      "key": 1,
+      "changed": false,
+      "phase": "erased",
+      "expected": 1,
+      "prediction": 0,
+      "signal": [
+        0.15719406306743622,
+        0.1502431482076645,
+        0.1441372185945511
+      ],
+      "correct": false,
+      "ending": false,
+      "text": "днём пёс увидел след. потом он подошёл.",
+      "stopped": true
+    },
+    {
+      "ep": 0,
+      "key": 2,
+      "changed": false,
+      "phase": "erased",
+      "expected": 2,
+      "prediction": 0,
+      "signal": [
+        0.15719406306743622,
+        0.1502431482076645,
+        0.1441372185945511
+      ],
+      "correct": false,
+      "ending": false,
+      "text": "днём пёс увидел след. потом он подошёл.",
+      "stopped": true
+    },
+    {
+      "ep": 1,
+      "key": 0,
+      "changed": false,
+      "phase": "initial",
+      "expected": 0,
+      "prediction": 0,
+      "signal": [
+        0.9889912605285645,
+        0.4481699466705322,
+        0.3886328339576721
+      ],
+      "correct": true,
+      "ending": true,
+      "text": "днём пёс увидел след. потом он подошёл.",
+      "stopped": true
+    },
+    {
+      "ep": 1,
+      "key": 1,
+      "changed": true,
+      "phase": "initial",
+      "expected": 2,
+      "prediction": 2,
+      "signal": [
+        0.19252431392669678,
+        0.21986177563667297,
+        0.9836149215698242
+      ],
+      "correct": true,
+      "ending": true,
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "stopped": true
+    },
+    {
+      "ep": 1,
+      "key": 2,
+      "changed": false,
+      "phase": "initial",
+      "expected": 1,
+      "prediction": 1,
+      "signal": [
+        0.39989757537841797,
+        1.0,
+        0.19201228022575378
+      ],
+      "correct": true,
+      "ending": true,
+      "text": "днём белка увидела ветку. потом она спряталась.",
+      "stopped": true
+    },
+    {
+      "ep": 1,
+      "key": 0,
+      "changed": false,
+      "phase": "revised",
+      "expected": 0,
+      "prediction": 0,
+      "signal": [
+        1.0,
+        0.4243665337562561,
+        0.3778802156448364
+      ],
+      "correct": true,
+      "ending": true,
+      "text": "днём пёс увидел след. потом он подошёл.",
+      "stopped": true
+    },
+    {
+      "ep": 1,
+      "key": 1,
+      "changed": true,
+      "phase": "revised",
+      "expected": 0,
+      "prediction": 0,
+      "signal": [
+        1.0,
+        0.19273099303245544,
+        0.9856630563735962
+      ],
+      "correct": true,
+      "ending": true,
+      "text": "днём пёс увидел след. потом он подошёл.",
+      "stopped": true
+    },
+    {
+      "ep": 1,
+      "key": 2,
+      "changed": false,
+      "phase": "revised",
+      "expected": 1,
+      "prediction": 1,
+      "signal": [
+        0.459293395280838,
+        0.9859226942062378,
+        0.1738351285457611
+      ],
+      "correct": true,
+      "ending": true,
+      "text": "днём белка увидела ветку. потом она спряталась.",
+      "stopped": true
+    },
+    {
+      "ep": 1,
+      "key": 0,
+      "changed": false,
+      "phase": "erased",
+      "expected": 0,
+      "prediction": 0,
+      "signal": [
+        0.15719406306743622,
+        0.1502431482076645,
+        0.1441372185945511
+      ],
+      "correct": true,
+      "ending": true,
+      "text": "днём пёс увидел след. потом он подошёл.",
+      "stopped": true
+    },
+    {
+      "ep": 1,
+      "key": 1,
+      "changed": true,
+      "phase": "erased",
+      "expected": 0,
+      "prediction": 0,
+      "signal": [
+        0.15719406306743622,
+        0.1502431482076645,
+        0.1441372185945511
+      ],
+      "correct": true,
+      "ending": true,
+      "text": "днём пёс увидел след. потом он подошёл.",
+      "stopped": true
+    },
+    {
+      "ep": 1,
+      "key": 2,
+      "changed": false,
+      "phase": "erased",
+      "expected": 1,
+      "prediction": 0,
+      "signal": [
+        0.15719406306743622,
+        0.1502431482076645,
+        0.1441372185945511
+      ],
+      "correct": false,
+      "ending": false,
+      "text": "днём пёс увидел след. потом он подошёл.",
+      "stopped": true
+    },
+    {
+      "ep": 2,
+      "key": 0,
+      "changed": false,
+      "phase": "initial",
+      "expected": 1,
+      "prediction": 1,
+      "signal": [
+        0.2058371901512146,
+        0.989250123500824,
+        0.4523809552192688
+      ],
+      "correct": true,
+      "ending": true,
+      "text": "днём белка увидела ветку. потом она спряталась.",
+      "stopped": true
+    },
+    {
+      "ep": 2,
+      "key": 1,
+      "changed": false,
+      "phase": "initial",
+      "expected": 0,
+      "prediction": 0,
+      "signal": [
+        0.9831028580665588,
+        0.1835167557001114,
+        0.40885818004608154
+      ],
+      "correct": true,
+      "ending": true,
+      "text": "днём пёс увидел след. потом он подошёл.",
+      "stopped": true
+    },
+    {
+      "ep": 2,
+      "key": 2,
+      "changed": true,
+      "phase": "initial",
+      "expected": 2,
+      "prediction": 2,
+      "signal": [
+        0.20865336060523987,
+        0.39390838146209717,
+        1.0
+      ],
+      "correct": true,
+      "ending": true,
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "stopped": true
+    },
+    {
+      "ep": 2,
+      "key": 0,
+      "changed": false,
+      "phase": "revised",
+      "expected": 1,
+      "prediction": 1,
+      "signal": [
+        0.4831029176712036,
+        0.9874584078788757,
+        0.41065025329589844
+      ],
+      "correct": true,
+      "ending": true,
+      "text": "днём белка увидела ветку. потом она спряталась.",
+      "stopped": true
+    },
+    {
+      "ep": 2,
+      "key": 1,
+      "changed": false,
+      "phase": "revised",
+      "expected": 0,
+      "prediction": 0,
+      "signal": [
+        0.9999999403953552,
+        0.1824929416179657,
+        0.3891449272632599
+      ],
+      "correct": true,
+      "ending": true,
+      "text": "днём пёс увидел след. потом он подошёл.",
+      "stopped": true
+    },
+    {
+      "ep": 2,
+      "key": 2,
+      "changed": true,
+      "phase": "revised",
+      "expected": 0,
+      "prediction": null,
+      "signal": [
+        1.0,
+        0.39467623829841614,
+        1.0
+      ],
+      "correct": false,
+      "ending": false,
+      "text": "",
+      "stopped": false
+    },
+    {
+      "ep": 2,
+      "key": 0,
+      "changed": false,
+      "phase": "erased",
+      "expected": 1,
+      "prediction": 0,
+      "signal": [
+        0.15719406306743622,
+        0.1502431482076645,
+        0.1441372185945511
+      ],
+      "correct": false,
+      "ending": false,
+      "text": "днём пёс увидел след. потом он подошёл.",
+      "stopped": true
+    },
+    {
+      "ep": 2,
+      "key": 1,
+      "changed": false,
+      "phase": "erased",
+      "expected": 0,
+      "prediction": 0,
+      "signal": [
+        0.15719406306743622,
+        0.1502431482076645,
+        0.1441372185945511
+      ],
+      "correct": true,
+      "ending": true,
+      "text": "днём пёс увидел след. потом он подошёл.",
+      "stopped": true
+    },
+    {
+      "ep": 2,
+      "key": 2,
+      "changed": true,
+      "phase": "erased",
+      "expected": 0,
+      "prediction": 0,
+      "signal": [
+        0.15719406306743622,
+        0.1502431482076645,
+        0.1441372185945511
+      ],
+      "correct": true,
+      "ending": true,
+      "text": "днём пёс увидел след. потом он подошёл.",
+      "stopped": true
+    },
+    {
+      "ep": 3,
+      "key": 0,
+      "changed": true,
+      "phase": "initial",
+      "expected": 1,
+      "prediction": 1,
+      "signal": [
+        0.45775726437568665,
+        0.989250123500824,
+        0.1981566846370697
+      ],
+      "correct": true,
+      "ending": true,
+      "text": "днём белка увидела ветку. потом она спряталась.",
+      "stopped": true
+    },
+    {
+      "ep": 3,
+      "key": 1,
+      "changed": false,
+      "phase": "initial",
+      "expected": 2,
+      "prediction": 2,
+      "signal": [
+        0.22939066588878632,
+        0.18761198222637177,
+        0.9841269850730896
+      ],
+      "correct": true,
+      "ending": true,
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "stopped": true
+    },
+    {
+      "ep": 3,
+      "key": 2,
+      "changed": false,
+      "phase": "initial",
+      "expected": 0,
+      "prediction": 0,
+      "signal": [
+        1.0,
+        0.3898131251335144,
+        0.3896569013595581
+      ],
+      "correct": true,
+      "ending": true,
+      "text": "днём пёс увидел след. потом он подошёл.",
+      "stopped": true
+    },
+    {
+      "ep": 3,
+      "key": 0,
+      "changed": true,
+      "phase": "revised",
+      "expected": 2,
+      "prediction": 2,
+      "signal": [
+        0.2846902310848236,
+        0.9872024655342102,
+        1.0
+      ],
+      "correct": true,
+      "ending": true,
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "stopped": true
+    },
+    {
+      "ep": 3,
+      "key": 1,
+      "changed": false,
+      "phase": "revised",
+      "expected": 2,
+      "prediction": 2,
+      "signal": [
+        0.18509982526302338,
+        0.15561813116073608,
+        0.9994879961013794
+      ],
+      "correct": true,
+      "ending": true,
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "stopped": true
+    },
+    {
+      "ep": 3,
+      "key": 2,
+      "changed": false,
+      "phase": "revised",
+      "expected": 0,
+      "prediction": 0,
+      "signal": [
+        0.9390681385993958,
+        0.32812899351119995,
+        0.4767025113105774
+      ],
+      "correct": true,
+      "ending": true,
+      "text": "днём пёс увидел след. потом он подошёл.",
+      "stopped": true
+    },
+    {
+      "ep": 3,
+      "key": 0,
+      "changed": true,
+      "phase": "erased",
+      "expected": 2,
+      "prediction": 0,
+      "signal": [
+        0.15719406306743622,
+        0.1502431482076645,
+        0.1441372185945511
+      ],
+      "correct": false,
+      "ending": false,
+      "text": "днём пёс увидел след. потом он подошёл.",
+      "stopped": true
+    },
+    {
+      "ep": 3,
+      "key": 1,
+      "changed": false,
+      "phase": "erased",
+      "expected": 2,
+      "prediction": 0,
+      "signal": [
+        0.15719406306743622,
+        0.1502431482076645,
+        0.1441372185945511
+      ],
+      "correct": false,
+      "ending": false,
+      "text": "днём пёс увидел след. потом он подошёл.",
+      "stopped": true
+    },
+    {
+      "ep": 3,
+      "key": 2,
+      "changed": false,
+      "phase": "erased",
+      "expected": 0,
+      "prediction": 0,
+      "signal": [
+        0.15719406306743622,
+        0.1502431482076645,
+        0.1441372185945511
+      ],
+      "correct": true,
+      "ending": true,
+      "text": "днём пёс увидел след. потом он подошёл.",
+      "stopped": true
+    },
+    {
+      "ep": 4,
+      "key": 0,
+      "changed": false,
+      "phase": "initial",
+      "expected": 2,
+      "prediction": 2,
+      "signal": [
+        0.2058371901512146,
+        0.45252108573913574,
+        0.9895033240318298
+      ],
+      "correct": true,
+      "ending": true,
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "stopped": true
+    },
+    {
+      "ep": 4,
+      "key": 1,
+      "changed": true,
+      "phase": "initial",
+      "expected": 0,
+      "prediction": 0,
+      "signal": [
+        0.9831028580665588,
+        0.2157665491104126,
+        0.38274452090263367
+      ],
+      "correct": true,
+      "ending": true,
+      "text": "днём пёс увидел след. потом он подошёл.",
+      "stopped": true
+    },
+    {
+      "ep": 4,
+      "key": 2,
+      "changed": false,
+      "phase": "initial",
+      "expected": 1,
+      "prediction": 1,
+      "signal": [
+        0.20865336060523987,
+        1.0,
+        0.39196106791496277
+      ],
+      "correct": true,
+      "ending": true,
+      "text": "днём белка увидела ветку. потом она спряталась.",
+      "stopped": true
+    },
+    {
+      "ep": 4,
+      "key": 0,
+      "changed": false,
+      "phase": "revised",
+      "expected": 2,
+      "prediction": 2,
+      "signal": [
+        0.16205838322639465,
+        0.4768364429473877,
+        0.9892472624778748
+      ],
+      "correct": true,
+      "ending": true,
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "stopped": true
+    },
+    {
+      "ep": 4,
+      "key": 1,
+      "changed": true,
+      "phase": "revised",
+      "expected": 1,
+      "prediction": 1,
+      "signal": [
+        0.9838709831237793,
+        1.0,
+        0.3305171728134155
+      ],
+      "correct": true,
+      "ending": true,
+      "text": "днём белка увидела ветку. потом она спряталась.",
+      "stopped": true
+    },
+    {
+      "ep": 4,
+      "key": 2,
+      "changed": false,
+      "phase": "revised",
+      "expected": 1,
+      "prediction": 1,
+      "signal": [
+        0.16333848237991333,
+        1.0,
+        0.39221712946891785
+      ],
+      "correct": true,
+      "ending": true,
+      "text": "днём белка увидела ветку. потом она спряталась.",
+      "stopped": true
+    },
+    {
+      "ep": 4,
+      "key": 0,
+      "changed": false,
+      "phase": "erased",
+      "expected": 2,
+      "prediction": 0,
+      "signal": [
+        0.15719406306743622,
+        0.1502431482076645,
+        0.1441372185945511
+      ],
+      "correct": false,
+      "ending": false,
+      "text": "днём пёс увидел след. потом он подошёл.",
+      "stopped": true
+    },
+    {
+      "ep": 4,
+      "key": 1,
+      "changed": true,
+      "phase": "erased",
+      "expected": 1,
+      "prediction": 0,
+      "signal": [
+        0.15719406306743622,
+        0.1502431482076645,
+        0.1441372185945511
+      ],
+      "correct": false,
+      "ending": false,
+      "text": "днём пёс увидел след. потом он подошёл.",
+      "stopped": true
+    },
+    {
+      "ep": 4,
+      "key": 2,
+      "changed": false,
+      "phase": "erased",
+      "expected": 1,
+      "prediction": 0,
+      "signal": [
+        0.15719406306743622,
+        0.1502431482076645,
+        0.1441372185945511
+      ],
+      "correct": false,
+      "ending": false,
+      "text": "днём пёс увидел след. потом он подошёл.",
+      "stopped": true
+    },
+    {
+      "ep": 5,
+      "key": 0,
+      "changed": false,
+      "phase": "initial",
+      "expected": 2,
+      "prediction": 2,
+      "signal": [
+        0.45775726437568665,
+        0.19682620465755463,
+        0.9895032644271851
+      ],
+      "correct": true,
+      "ending": true,
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "stopped": true
+    },
+    {
+      "ep": 5,
+      "key": 1,
+      "changed": false,
+      "phase": "initial",
+      "expected": 1,
+      "prediction": 1,
+      "signal": [
+        0.22939066588878632,
+        0.983363151550293,
+        0.1902201920747757
+      ],
+      "correct": true,
+      "ending": true,
+      "text": "днём белка увидела ветку. потом она спряталась.",
+      "stopped": true
+    },
+    {
+      "ep": 5,
+      "key": 2,
+      "changed": true,
+      "phase": "initial",
+      "expected": 0,
+      "prediction": 0,
+      "signal": [
+        1.0,
+        0.1945226490497589,
+        0.42677929997444153
+      ],
+      "correct": true,
+      "ending": true,
+      "text": "днём пёс увидел след. потом он подошёл.",
+      "stopped": true
+    },
+    {
+      "ep": 5,
+      "key": 0,
+      "changed": false,
+      "phase": "revised",
+      "expected": 2,
+      "prediction": 2,
+      "signal": [
+        0.3704557418823242,
+        0.4768364429473877,
+        0.9889912605285645
+      ],
+      "correct": true,
+      "ending": true,
+      "text": "днём мальчик увидел корабль. потом он рассказал.",
+      "stopped": true
+    },
+    {
+      "ep": 5,
+      "key": 1,
+      "changed": false,
+      "phase": "revised",
+      "expected": 1,
+      "prediction": 1,
+      "signal": [
+        0.1656426042318344,
+        1.0,
+        0.17639528214931488
+      ],
+      "correct": true,
+      "ending": true,
+      "text": "днём белка увидела ветку. потом она спряталась.",
+      "stopped": true
+    },
+    {
+      "ep": 5,
+      "key": 2,
+      "changed": true,
+      "phase": "revised",
+      "expected": 1,
+      "prediction": null,
+      "signal": [
+        1.0,
+        1.0,
+        0.4178187847137451
+      ],
+      "correct": false,
+      "ending": false,
+      "text": "",
+      "stopped": false
+    },
+    {
+      "ep": 5,
+      "key": 0,
+      "changed": false,
+      "phase": "erased",
+      "expected": 2,
+      "prediction": 0,
+      "signal": [
+        0.15719406306743622,
+        0.1502431482076645,
+        0.1441372185945511
+      ],
+      "correct": false,
+      "ending": false,
+      "text": "днём пёс увидел след. потом он подошёл.",
+      "stopped": true
+    },
+    {
+      "ep": 5,
+      "key": 1,
+      "changed": false,
+      "phase": "erased",
+      "expected": 1,
+      "prediction": 0,
+      "signal": [
+        0.15719406306743622,
+        0.1502431482076645,
+        0.1441372185945511
+      ],
+      "correct": false,
+      "ending": false,
+      "text": "днём пёс увидел след. потом он подошёл.",
+      "stopped": true
+    },
+    {
+      "ep": 5,
+      "key": 2,
+      "changed": true,
+      "phase": "erased",
+      "expected": 1,
+      "prediction": 0,
+      "signal": [
+        0.15719406306743622,
+        0.1502431482076645,
+        0.1441372185945511
+      ],
+      "correct": false,
+      "ending": false,
+      "text": "днём пёс увидел след. потом он подошёл.",
+      "stopped": true
+    }
+  ],
+  "spike_checks": {
+    "distinct_spiking_cells": 360526,
+    "invalid_cells": 0
+  }
+}
