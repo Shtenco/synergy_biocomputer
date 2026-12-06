@@ -1,0 +1,13 @@
+# SYNERGY BIOCOMPUTER V38
+
+Research extension of the hash-verified V37 archive. The original parent ZIP SHA-256 is f56c657ad65a57a4732e6d7d8342fe920307d5fdf938d1dee4177c9f2c66c7ff. The extracted parent files are retained. This is a reduced human-inspired solver, not AGI or a calibrated brain.
+
+## Actual new tests
+
+- Unified native C++ engine: combine V37 chemistry and F27 snapshot functions. New chemistry snapshot validates dimensions, ABI, seed, time, finite nonnegative pools, configuration, and file length before swapping state. Base/graph/chemistry checkpoint exact continuation at 10,000 cells: 10 arrays, 1,995,908 elements, 15 ms resumed after 20.7 ms. Truncated chemistry snapshot rejected without mutation. Relative transmitter-equivalent mass error 7.727066986262798e-14, zero invalid voltage steps. The inherited base snapshot loader is NOT transactional; use trusted hash-verified matching-ABI files only. Other cognitive extensions remain excluded.
+- Transfer38: two random chain worlds, 16 engineered sensory assemblies per world, 12 taught directed edges per world. All possible pairs share one association link; separate pre/post observation windows with a diagnostic reset, measured spike traces and consolidation. 32/32 exact reachable sets, 24/24 held-out multi-hop relations, zero false activations. Cut: 0/16 held-out relations; restored: 16/16. Audited learned direct edges equal only training edges. This tests synthetic compositional reachability, not unrestricted cross-domain transfer. External windows and fixed assembly labels remain. No multi-hop targets during training or intermediate host stimulation during inference.
+- Fresh full speech runs seeds 3803/3804 exceeded the execution limit; no completed evidence or score. No new 160k corpus training, open Russian speech, individual human calibration, or AGI claim.
+
+## Reproduce
+
+Run from this directory on Linux with Python 3 + NumPy and g++ C++17/OpenMP. The V37 archive/source variants are retained. `python build38.py` assembles source. `g++ -std=c++17 -O3 -march=native -ffp-contract=off -fPIC -fopenmp -shared engine/deep_v38.cpp -o engine/deep_v38.so` compiles. Use `OPENBLAS_NUM_THREADS=1 python checkpoint38.py`, `OPENBLAS_NUM_THREADS=1 python transfer38.py --seed 3801 --output evidence/transfer3801.json`, repeat seed 3802, then `python verify38.py`. Rebuilds on different architectures can differ in binary hash; replay generates a new manifest. Save an immutable copy before replay. The verifier checks hashes, stored data, and independent reachability scores; only checkpoint38.py executes an actual continuation equality test.
