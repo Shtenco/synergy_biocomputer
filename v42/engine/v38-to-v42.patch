@@ -1,0 +1,11 @@
+--- engine/deep_v38.cpp	2026-12-06 20:32:37.749472922 +0000
++++ engine/deep_v42.cpp	2026-12-06 20:33:45.823992033 +0000
+@@ -861,7 +861,7 @@
+ // before loading. Non-F27 extension states are deliberately rejected.
+ namespace {
+ struct GraphState37 {uint64_t magic;uint32_t n,topo,time,groups,offset,links,edges,cell_bytes,syn_bytes,edge_bytes,reflects,bio,enabled,fast;int32_t auto_link;float auto_decay,gaba,tr,tu,nmda,gabab,scale;};
+-bool graph_only37(){return fgroups>0&&chain_syn.empty()&&msyn.empty()&&csyn.empty()&&ledges.empty()&&ued.empty()&&bank31.empty()&&!rec29_on;}
++bool graph_only37(){return fgroups>0&&chain_syn.empty()&&msyn.empty()&&csyn.empty()&&ledges.empty()&&ued.empty()&&!rec29_on;} // bank31 companion checkpoint required
+ template<class T>bool wr37(FILE* f,const std::vector<T>& x){uint64_t n=x.size();return fwrite(&n,sizeof(n),1,f)==1&&write_vec(f,x);}
+ template<class T>bool rd37(FILE* f,std::vector<T>& x,size_t limit){uint64_t n=0;if(fread(&n,sizeof(n),1,f)!=1||n>limit)return false;x.resize(n);return read_vec(f,x);}
+ bool same_reflect37(const Reflect34& a,const Reflect34& b){return a.motor==b.motor&&a.hip==b.hip&&a.forward==b.forward&&a.reverse==b.reverse&&a.explore==b.explore&&a.cortex==b.cortex;}
