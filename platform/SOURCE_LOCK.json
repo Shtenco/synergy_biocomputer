@@ -1,0 +1,109 @@
+{
+  "version": "synergy-unified-platform-v1",
+  "asOf": "2026-12-06",
+  "status": "selected_reference_snapshots_not_full_audit_or_import",
+  "developmentBranch": "architecture/unified-platform-v1",
+  "canonical": [
+    {
+      "repo": "Shtenco/synergy_blockchain",
+      "role": "consensus_execution_compute",
+      "base": "ce292e4a54edc623dac50e82bb56387fe3cbad74"
+    },
+    {
+      "repo": "Shtenco/synergy_biocomputer",
+      "role": "model_training_inference",
+      "base": "7f4231d534d351dd926effafb73d1e1b897a388215909efa8413aadcbf7b97cd"
+    },
+    {
+      "repo": "Shtenco/synergy_triangle_money_system",
+      "role": "monetary_policy",
+      "base": "5d23d7eb3c6d9f3ccc93be4cb6d4b3e2896d42be"
+    }
+  ],
+  "references": [
+    {
+      "repo": "Shtenco/synergy_ai_blockchain",
+      "ref": "54de19cb34a80d58f16106bfe6fa1866d0abe9af",
+      "branch": "feat/distributed-ai-foundation-v1-20260922",
+      "paths": [
+        "Cargo.toml",
+        "docs/ARCHITECTURE.md",
+        "src/pq.rs",
+        "src/pq_reference.rs",
+        "src/tx.rs",
+        "src/consensus.rs",
+        "src/inference.rs",
+        "src/model_shard.rs",
+        "src/verification.rs",
+        "src/compute_settlement.rs",
+        "src/network.rs",
+        "contracts/PQSmartAccount.sol"
+      ],
+      "status": "tree_and_selected_files_reviewed"
+    },
+    {
+      "repo": "Shtenco/synergy_shttps",
+      "ref": "f3eda6bb7cdfd5478f9594dad4ee5dd91381e9b8",
+      "branch": "feat/stcp-shttps-remote-mcp-v2-20260925",
+      "paths": [
+        "docs/PROTOCOL_V1.md",
+        "shttps/handshake.py",
+        "shttps/crypto/oqs_provider.py",
+        "shttps/remote_mcp.py",
+        "shttps/remote_mcp_node.py"
+      ],
+      "status": "tree_and_protocol_reviewed"
+    },
+    {
+      "repo": "Shtenco/synergy_metachain",
+      "ref": "57d90ad7bfe75e532da7d92280d521b3cc571e41",
+      "branch": "feat/pq-metachain-bootstrap-v1-20260831",
+      "paths": [
+        "src/bridge.rs",
+        "src/checkpoint.rs",
+        "src/light_client.rs",
+        "src/pq.rs"
+      ],
+      "status": "tree_reviewed"
+    },
+    {
+      "repo": "Shtenco/synergy_biocomputer",
+      "ref": "7f4231d534d351dd926effafb73d1e1b897a388215909efa8413aadcbf7b97cd",
+      "paths": [
+        "v1/bio100.py",
+        "v31/integration/engine/deep.cpp",
+        "v31/integration/stream31.py",
+        "v32/explore32.py",
+        "v32/run7/checkpoint/manifest.json"
+      ],
+      "status": "tree_and_readme_reviewed"
+    },
+    {
+      "repo": "Shtenco/synergy_triangle_money_system",
+      "ref": "5d23d7eb3c6d9f3ccc93be4cb6d4b3e2896d42be",
+      "paths": [
+        "external_cycle/v25/study.js",
+        "growth170/topology.csv",
+        "fork_replay/run.mjs",
+        "fork_replay/v3_multi.mjs",
+        "fork_replay/test/TickSnapshot.t.sol"
+      ],
+      "status": "previous_research_reference"
+    }
+  ],
+  "additionalAuditTargets": [
+    "Shtenco/synergy_chain",
+    "Shtenco/synergy_net",
+    "Shtenco/synergy_post_quantum_radio",
+    "Shtenco/synergy_gllm_nexus",
+    "Shtenco/synergy_agi_nexus",
+    "Shtenco/synergy_hierarchical_cognitive_memory_architecture",
+    "Shtenco/synergy_agentic_ai_economy",
+    "Shtenco/synergy_pay_system"
+  ],
+  "standards": [
+    "https://csrc.nist.gov/pubs/fips/203/final",
+    "https://csrc.nist.gov/pubs/fips/204/final",
+    "https://csrc.nist.gov/pubs/fips/205/final"
+  ]
+}
