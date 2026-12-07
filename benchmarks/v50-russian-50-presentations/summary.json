@@ -1,0 +1,285 @@
+{
+  "scope": "Compact transcription of verified local results, not the original full JSON. Each independent model gets exactly 50 distinct ordered situations, no pretrained task weights. Three test seeds, same corpus family across both protocols. Structured native has engineered role banks and morpheme segmentation (same segmented output for Transformer); text-only native uses generic one/two-token context with host lookup/argmax and physical association weights. Controlled Russian sentence family, not open-ended language or audio.",
+  "hardware": {
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "architecture": "x86_64",
+    "visible_vcpu": 5,
+    "cpu_quota": 4,
+    "ram_limit_bytes": 4294967296,
+    "threads": 2,
+    "gpu": false,
+    "torch": "2.10.0+cpu",
+    "python": "3.13.5",
+    "compiler": "g++ 14.2.0",
+    "kernel": "Linux 6.18.64"
+  },
+  "development_seeds": [
+    50101,
+    50102
+  ],
+  "test_seeds": [
+    50111,
+    50121,
+    50131
+  ],
+  "tuning": {
+    "trials_per_protocol": 10,
+    "model_fits_per_protocol": 20,
+    "learning_rates": [
+      0.0003,
+      0.001,
+      0.003,
+      0.01,
+      0.03
+    ],
+    "widths": [
+      64,
+      128
+    ],
+    "layers": 2,
+    "heads": 4,
+    "optimizer": "AdamW",
+    "weight_decay": 0.01,
+    "structured_selected": {
+      "width": 128,
+      "lr": 0.003,
+      "dev_exact": [
+        13,
+        144
+      ],
+      "dev_grammar": [
+        102,
+        144
+      ]
+    },
+    "text_only_selected": {
+      "width": 64,
+      "lr": 0.003,
+      "dev_grammar": [
+        32,
+        32
+      ]
+    }
+  },
+  "structured": {
+    "native": {
+      "cells": 1000,
+      "contacts": 7424,
+      "exact": 216,
+      "grammar": 216,
+      "n": 216,
+      "train_exact": [
+        150,
+        150
+      ],
+      "unseen_subject_verb": [
+        144,
+        144
+      ],
+      "unseen_triple": [
+        72,
+        72
+      ],
+      "train_presentations": 150,
+      "train_s": 2.2752836739995246,
+      "inference_s": 3.229638882999211,
+      "correct_surface_tokens": 864,
+      "correct_surface_tokens_s": 267.52216928898395,
+      "model_output_units_s": 334.40271161122996,
+      "usd_million_correct_surface_tokens": 0.10383355462317423,
+      "peak_rss_mib": 99.73828125
+    },
+    "transformer": {
+      "parameters": 275968,
+      "exact": 46,
+      "grammar": 142,
+      "n": 216,
+      "train_exact": [
+        59,
+        150
+      ],
+      "unseen_subject_verb": [
+        32,
+        144
+      ],
+      "unseen_triple": [
+        14,
+        72
+      ],
+      "train_presentations": 150,
+      "train_s": 0.5503111789996638,
+      "inference_s": 0.5616619160003893,
+      "correct_surface_tokens": 184,
+      "correct_surface_tokens_s": 327.5992100555247,
+      "model_output_units_s": 1922.8649285867755,
+      "usd_million_correct_surface_tokens": 0.08479195591793318,
+      "peak_rss_mib": 318.9140625
+    },
+    "factorized_lookup": [
+      216,
+      216
+    ],
+    "per_seed_exact": [
+      [
+        72,
+        6
+      ],
+      [
+        72,
+        13
+      ],
+      [
+        72,
+        27
+      ]
+    ],
+    "sample": {
+      "prompt": [
+        "отец",
+        "увидеть",
+        "сумка"
+      ],
+      "native": "Отец увидел сумку.",
+      "transformer": "Учитель увидела книгу."
+    }
+  },
+  "text_only": {
+    "native": {
+      "cells": [
+        2800,
+        2600,
+        2600
+      ],
+      "contacts": [
+        54272,
+        51200,
+        51200
+      ],
+      "grammar": 48,
+      "n": 48,
+      "subject_only": [
+        24,
+        24
+      ],
+      "unseen_subject_verb": [
+        24,
+        24
+      ],
+      "train_presentations": 150,
+      "train_s": 22.059960332999708,
+      "inference_s": 6.798355315999629,
+      "correct_surface_tokens": 120,
+      "correct_surface_tokens_s": 17.651328067184913,
+      "model_output_units_s": 17.651328067184913,
+      "usd_million_correct_surface_tokens": 1.573693360185099,
+      "peak_rss_mib": 107.8359375
+    },
+    "transformer": {
+      "parameters": 71680,
+      "grammar": 45,
+      "n": 48,
+      "subject_only": [
+        21,
+        24
+      ],
+      "unseen_subject_verb": [
+        24,
+        24
+      ],
+      "train_presentations": 150,
+      "train_s": 0.37053627500085895,
+      "inference_s": 0.04098745799956305,
+      "correct_surface_tokens": 111,
+      "correct_surface_tokens_s": 2708.1455015137394,
+      "model_output_units_s": 2927.72486650134,
+      "usd_million_correct_surface_tokens": 0.010257121621512275,
+      "peak_rss_mib": 315.08984375
+    },
+    "ngram": [
+      48,
+      48
+    ],
+    "per_seed_grammar": [
+      [
+        16,
+        16
+      ],
+      [
+        16,
+        13
+      ],
+      [
+        16,
+        16
+      ]
+    ],
+    "transformer_errors": [
+      "Девочка увидел сумку.",
+      "Сестра увидел сумку.",
+      "Мать увидел сумку."
+    ]
+  },
+  "streams": [
+    {
+      "protocol": "structured",
+      "seed": 50111,
+      "sha256": "c6a0c2e1ea91126a1b82205c46a9e2a9ebe952a903bcab27890fb7188410065a",
+      "presentations": 50,
+      "exact_stream": true
+    },
+    {
+      "protocol": "structured",
+      "seed": 50121,
+      "sha256": "98ee6dd7810a7829613182cf4b35388ca77f2710fd14a8100b0d0d4d2b10ccfe",
+      "presentations": 50,
+      "exact_stream": true
+    },
+    {
+      "protocol": "structured",
+      "seed": 50131,
+      "sha256": "c7487d6608e71650a131922bc18aac0601e0bce1ed7060d93a1bffaf21d723de",
+      "presentations": 50,
+      "exact_stream": true
+    },
+    {
+      "protocol": "text_only",
+      "seed": 50111,
+      "sha256": "9f8ea543656e8fdd1e35b1c16d953ecb3eb9abc37d3755f5f78fe4fd0f6e0669",
+      "presentations": 50,
+      "exact_stream": true
+    },
+    {
+      "protocol": "text_only",
+      "seed": 50121,
+      "sha256": "b7b68425b5a569d7bfba73e5e1036eac69921d1589fe92aa008cbd515f43ef24",
+      "presentations": 50,
+      "exact_stream": true
+    },
+    {
+      "protocol": "text_only",
+      "seed": 50131,
+      "sha256": "d36e256808f69f0b236cef0a19e128a6c25f786e34cec50baf1f8afc236f476b",
+      "presentations": 50,
+      "exact_stream": true
+    }
+  ],
+  "cost": {
+    "tariff_usd_hour": 0.1,
+    "scope": "Extrapolated, not actual provider bill. Correct surface words/punctuation in exact structured outputs or grammar-valid text outputs, divided by time of all test queries. No BPE or audio, excludes input, initialization and training."
+  },
+  "source_sha256": {
+    "russian50.py": "1915e9b4706961adc0b7f22e273d11c69505eb85059164c7c324a1c3ba1e08f4",
+    "text50.py": "91fdae5c262e07a2be67e41cd1d065097b49b72569de1aa456e265c87c038a10",
+    "verify50.py": "9fd2e11c3ccc0ec3f449713a510bde1fb8e702e06b8c7421018622774f9f048c",
+    "verified50.json": "02d8d4e843826d4f72e1f4ac70e474c953ddb15646fc85908349a9fef531dbd0",
+    "engine/deep_v50_text.cpp": "0415f979c1240d7fa8bcb81a4c7e433394827df2aaa8d8f73084ab0ff6429c47",
+    "engine/deep_v50_text.so": "1733a5f40325c5f48e86c347b8bb940e68dc4af8383c8585c42f714a62dda908"
+  },
+  "archive": {
+    "name": "SYNERGY_V50_RUSSIAN_50.zip",
+    "bytes": 424007,
+    "files": 35,
+    "sha256": "eab381a6f18e2a0612d1101d526fbf40b9324273810e29be7b5c85187b6d52d7",
+    "full_on_github": false
+  }
+}
