@@ -1,0 +1,225 @@
+{
+  "scope": "Compact transcription from independently recounted local V48 results, not a new rerun or byte-exact copy of the detailed local summary. Fresh task weights; three known-family chain worlds, sequential two-edge revisions, engineered state assemblies and teacher timing. No external relation search in inference. Native weights persist, membrane states reset. Equal approximate local training wall time, optimizer step can overshoot. Full replay has external memory of observed transitions for training only. No minute-budget or external AGI test.",
+  "hardware": {
+    "cpu": "Intel Xeon Platinum 8573C",
+    "architecture": "x86_64",
+    "hypervisor": "KVM",
+    "visible_vcpu": 5,
+    "cpu_quota": 4,
+    "ram_limit_bytes": 4294967296,
+    "threads": 2,
+    "gpu": false,
+    "python": "3.13.5",
+    "torch": "2.10.0+cpu",
+    "compiler": "g++ 14.2.0",
+    "kernel": "Linux 6.18.64"
+  },
+  "seeds": [
+    48111,
+    48121,
+    48131
+  ],
+  "development_seed": 48101,
+  "models": {
+    "native": {
+      "cells": 1000,
+      "learned_contacts": 8448,
+      "unrelated_contacts_preserved_per_revision": 7936
+    },
+    "transformer": {
+      "parameters": 72576,
+      "layers": 2,
+      "heads": 4,
+      "hidden": 64,
+      "ffn": 128,
+      "optimizer": "AdamW",
+      "precision": "FP32"
+    }
+  },
+  "native": {
+    "exact": 495,
+    "total": 495,
+    "multihop": [
+      315,
+      315
+    ],
+    "after_revision": [
+      396,
+      396
+    ],
+    "changed": [
+      59,
+      59
+    ],
+    "retained_after_revision": [
+      337,
+      337
+    ],
+    "train_s": 4.538542860999996,
+    "revision_train_s": 0.5722235219999448,
+    "examples": 123,
+    "revision_examples": 24,
+    "probe_s": 126.61933915300006,
+    "correct_symbols": 1750,
+    "emitted_symbols": 1750,
+    "rss_kib_max": 108016,
+    "setup_s": 0.043074351000029765
+  },
+  "transformer_full_replay": {
+    "exact": 492,
+    "total": 495,
+    "multihop": [
+      312,
+      315
+    ],
+    "after_revision": [
+      393,
+      396
+    ],
+    "changed": [
+      56,
+      59
+    ],
+    "retained_after_revision": [
+      337,
+      337
+    ],
+    "train_s": 4.576259778000065,
+    "revision_train_s": 0.6040400040000691,
+    "examples": 27423,
+    "revision_examples": 3630,
+    "probe_s": 0.8024011559999167,
+    "correct_symbols": 1735,
+    "emitted_symbols": 1756,
+    "rss_kib_max": 323696,
+    "setup_s": 3.1937675690000447
+  },
+  "transformer_balanced_replay": {
+    "exact": 377,
+    "total": 495,
+    "multihop": [
+      205,
+      315
+    ],
+    "after_revision": [
+      278,
+      396
+    ],
+    "changed": [
+      27,
+      59
+    ],
+    "retained_after_revision": [
+      251,
+      337
+    ],
+    "train_s": 4.583232392999889,
+    "examples": 24359,
+    "revision_examples": 1424,
+    "probe_s": 1.5498726259993418
+  },
+  "transformer_no_replay": {
+    "exact": 99,
+    "total": 495,
+    "multihop": [
+      63,
+      315
+    ],
+    "after_revision": [
+      0,
+      396
+    ],
+    "changed": [
+      0,
+      59
+    ],
+    "retained_after_revision": [
+      0,
+      337
+    ],
+    "train_s": 4.589174132000039,
+    "examples": 23736,
+    "revision_examples": 240,
+    "probe_s": 3.21348584600031
+  },
+  "stages": {
+    "native": [
+      99,
+      99,
+      99,
+      99,
+      99
+    ],
+    "full_replay": [
+      99,
+      99,
+      96,
+      99,
+      99
+    ],
+    "balanced_replay": [
+      99,
+      60,
+      66,
+      77,
+      75
+    ],
+    "no_replay": [
+      99,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "controls": {
+    "native_cut": [
+      0,
+      3
+    ],
+    "native_restored": [
+      3,
+      3
+    ],
+    "invalid_compartment_steps": 0,
+    "lookup": [
+      495,
+      495
+    ]
+  },
+  "eos_rerun": {
+    "seed": 48111,
+    "exact": [
+      165,
+      165
+    ],
+    "events_exact": true,
+    "full_probe_s": 45.162524044000236,
+    "early_probe_s": 7.720243776000132,
+    "output_symbols": 587,
+    "speedup": 5.849883158404487,
+    "full_symbols_s": 12.99750207557281,
+    "early_symbols_s": 76.03386849322075,
+    "scope": "Repeated run, VM timing varies; not controlled isolation of optimization contribution."
+  },
+  "cost": {
+    "tariff_usd_hour": 0.1,
+    "full_horizon_native_usd_million_correct_symbols": 2.00983078020635,
+    "full_replay_transformer_usd_million_correct_symbols": 0.01284664034581999,
+    "scope": "Hypothetical tariff, extrapolation of state-symbol throughput, not measured provider bill or BPE cost."
+  },
+  "source_sha256": {
+    "continual48.py": "99b94ac40c02dfd9ff91fca9fee6e5c6f6a9bac6bdb681ed13856acff9ed8014",
+    "engine/local48.inc": "8207219d65c8c7f42cb65b039ee20901d831f9394a77d19662c284fe450cf0ef",
+    "engine/deep_v48.cpp": "64494bdeb117cd6cf85bbbd50f1ddb55d5ca1fc949ea606070d1ae1a769a2ea6",
+    "engine/deep_v48.so": "33b9cb23c0b01d994e14e539e6ff66beba760d2e5f06f242b8597fba26b2b0ee",
+    "verify48.py": "ce46f35b0c47c8374ce702e384b9413c0aa1c823790fb9dbac89c8a6c021fb8e",
+    "continual48_eos.py": "c66e4177f03c89750780c9708072a33ebb451ce1f128f3faac990a6bf9ec82e2"
+  },
+  "local_archive": {
+    "filename": "SYNERGY_CONTINUAL_V48_BENCHMARK.zip",
+    "sha256": "64012004820171336e1ea90d535f2b12ed0b707abbe33cd041aaba8974af176f",
+    "full_summary_sha256": "dfda087c9df92b8630cb7336e65566d23455919a33f0f0561d6169b5523a17e2",
+    "full_archive_on_github": false
+  }
+}

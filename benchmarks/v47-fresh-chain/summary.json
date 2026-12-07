@@ -1,0 +1,57 @@
+{
+  "scope": "Compact transcription of independently recounted saved V47 results. Fresh task weights, engineered chain family, no host relation search. Both models trained on the same 33 adjacent facts per seed. Same local training wall time, not same lifetime compute. State symbols, not natural language.",
+  "seeds": [
+    47301,
+    47311,
+    47321
+  ],
+  "hardware": {
+    "cpu": "AMD EPYC 9V74",
+    "visible_vcpu": 5,
+    "cpu_quota": 4,
+    "threads": 2,
+    "gpu": false,
+    "torch": "2.10.0+cpu"
+  },
+  "native": {
+    "cells": 2000,
+    "exact": 63,
+    "total": 63,
+    "examples": 99,
+    "train_s": 4.092617808000114,
+    "probe_s": 20.021854481001355,
+    "output_symbols": 294
+  },
+  "transformer_one_pass": {
+    "exact": 0,
+    "total": 63,
+    "examples": 99,
+    "train_s": 0.30350752699951045
+  },
+  "transformer_equal_time": {
+    "parameters": 72576,
+    "exact": 63,
+    "total": 63,
+    "examples": 13330,
+    "train_s": 4.098144834999857,
+    "probe_s": 0.10391346100141163,
+    "output_symbols": 294
+  },
+  "controls": {
+    "cut": [
+      0,
+      3
+    ],
+    "restored": [
+      3,
+      3
+    ]
+  },
+  "local_archive": {
+    "filename": "SYNERGY_FRESH_CHAIN_BENCHMARK.zip",
+    "sha256": "440d9eedb9145b4989c1333a83050f4c1b67bfccd7a58b596fe73a0bc5e7b0e7",
+    "summary_sha256": "90a0a24e531c1325be23cab55e02c380975bb0ea6132766c5af16dc93b080c1f",
+    "source_sha256": "b799863bdb1f2ec13353e1409bfec923b3eccc24936790813b20b6d31cc3ca4e",
+    "full_archive_on_github": false
+  }
+}
