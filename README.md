@@ -125,6 +125,20 @@ SYNERGY BIOCOMPUTER исследует именно эту гипотезу. М�
 
 AMD EPYC 9V74, 5 vCPU, квота 4 CPU, 4 GiB RAM, два потока, без GPU. Нативные тексты: 2 336–2 462 знака, семь новых постов и семь новых рассказов. Все нативные 4-граммы встречались при обучении; 10/24 — полные копии документов. Это **извлечение и рекомбинация абзацев**, а не создание оригинальной прозы. Скорость выдачи сохранённых слов не равна скорости пословной генерации. Табличный контроль также решает структурный тест. Отключение/восстановление физического пути 0/3 и 3/3. Неизвестные темы отклоняются хостом; нет независимой человеческой оценки. [Сводка](benchmarks/v51-long-russian/summary.json) · [Протокол](benchmarks/v51-long-russian/README.md). Полный ZIP с исходниками, примерами и сырыми журналами распространяется отдельно, SHA-256 в сводке.
 
+### 2.0.3. V52 — word-level diagnostic, not a new physical engine
+
+Same V51 training draws (50 documents per seed, 51111/51121/51131). A sparse software conditional-count memory emits one word or punctuation symbol at a time, with longest-context backoff, no paragraph retrieval, no minimum length forcing, maximum 480 output units. Context lengths 2, 4, 8 are exploratory controls on the same 24 prompts, not independent held-out model selection.
+
+| Metric | Context 2 | Context 4 | Context 8 | V51 word Transformer |
+|---|---:|---:|---:|---:|
+| At least 2,000 characters | 8/24 | 17/24 | 24/24 | 9/24 |
+| Long and EOS | 3/24 | 11/24 | 24/24 | 4/24 |
+| Topic anchor | 21/24 | 24/24 | 24/24 | 18/24 |
+| Mean fraction of training 4-grams | 88.38% | 100% | 100% | 35.81% |
+| Exact training paragraphs / emitted paragraphs | 0/101 | 103/142 | 131/144 | — |
+
+Manual diagnostic of actual output: context 4 switches from a garden post to a lighthouse story and changes characters; context 8 produces longer coherent passages but mostly reproduces training paragraphs. Lexical anchor and length are not semantic adequacy or creativity scores. No independent human evaluation. This is an algorithmic n-gram control, not a physical neural result; it must not be counted as a SYNERGY biophysical victory. The next physical model needs learned long-range context and genuinely novel sentence generation.
+
 ### 2.1. Когнитивная панель — строгая точность по конкретным протоколам
 
 | Испытание | Визуальная шкала | Точный результат | Доля | Протокол |
