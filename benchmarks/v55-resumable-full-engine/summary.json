@@ -1,0 +1,130 @@
+{
+  "scope": "Compact verified transcription. Unreduced V45 physical equations, V50 mode-2 API fix. Incomplete lexical stream; no full historical integration or final paired score. No reduced LIF/n-gram substitute.",
+  "seed": 53411,
+  "hardware": {
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "visible_vcpu": 5,
+    "cpu_quota": 4,
+    "threads": 4,
+    "ram_limit_bytes": 4294967296,
+    "gpu": false
+  },
+  "stream_sha256": "bddeacaeef9b88f6352e4a5e453fce9697eb920d617c64d4dc9fceabecf6f982",
+  "engine_patch": {
+    "old_source": "0063a011109b8f0de7a2376f12c0e9c9291da15dc2a7e6265423b2bedbb60fdc",
+    "new_source": "4d2df5dcc843e670002de39c1f59776e316da74a4ba54fa4c88b92f13d866e42",
+    "old_binary": "617e49800f07d97a5115410508ce2f2319934c1cf4ac1d1c4f6f32aaf151217e",
+    "new_binary": "512a8ae563c9e40dc6fe6ab56b7d1c151d6367c7b95c16f8cae7bb8a609b0113",
+    "change": "f27_consolidate guard mode>1 -> mode>2; historical V50 function matches exactly",
+    "old_return": -1,
+    "new_return": 0,
+    "contacts": 512,
+    "spikes": [
+      32,
+      32
+    ]
+  },
+  "native": {
+    "cells": 56700,
+    "compartments": 453600,
+    "vocabulary": 1416,
+    "documents": [
+      0,
+      50
+    ],
+    "pairs": [
+      64,
+      19687
+    ],
+    "train_s": 97.17320018599867,
+    "simulated_ms": 384,
+    "graph_links": 58,
+    "graph_contacts": 0,
+    "consolidated": false,
+    "bank_counts": [
+      2721600,
+      2721600,
+      5443200,
+      109976,
+      2719500
+    ],
+    "base_weight_update_events": 232245422,
+    "missing_teacher_spikes": 0,
+    "invalid_compartment_steps": 0,
+    "checkpoint": "pair_000064",
+    "files": {
+      "base.bin": "163c2b27ab12b3651ace5a07b9fc84e984bb85e3fab9b3303bc3d7e544ea3cac",
+      "graph.bin": "ff914324ba47d70069a1b3f32ae5f28cefd3f6b3f4ca17af8a2106d21e6d7a64",
+      "chem.bin": "4324a54de2945d180c056822844f1ab70e751199b034f8275477874e2a70fad8",
+      "bank.bin": "2cba575f4f14b5018909784b757625e311189ce5bf2950eac841dbcf75c6d45e",
+      "steps.json": "da2458a6555aca22b149c91e147c01af649ada0266007244c5ba4fcb2ed93837"
+    }
+  },
+  "replay16": {
+    "pairs": 16,
+    "resume_at": 8,
+    "files_exact": 4,
+    "physical_exact": true,
+    "bank_exact": true,
+    "sha256": {
+      "base.bin": "30be0c0fa9e60be5a8dfe08a5eec45817e74082ed4358f7e552deef7a1ccfb43",
+      "graph.bin": "d493894e523cbda2d43ac4d7d0abf30b5f04d18b0905b0e06ebcd08b5a063903",
+      "chem.bin": "635caa6f36025d828f4c380db356b0ecf5d146b5931dfe3ab34d58cd767d24af",
+      "bank.bin": "f7b3d6c8fae708a46d2148bc800c3c493451872cbf4bf80199fc0b68bf0937f4"
+    }
+  },
+  "roundtrip64": {
+    "files_exact": 4
+  },
+  "partial_clone": {
+    "source_pairs": 32,
+    "contacts": 8192,
+    "training_recall": [
+      3,
+      3
+    ],
+    "cut": false,
+    "restored": true,
+    "main_checkpoint_unchanged": true
+  },
+  "transformer": {
+    "documents": 50,
+    "updates": 50,
+    "train_s": 0.8427025649980351,
+    "long": [
+      1,
+      8
+    ],
+    "long_eos": [
+      0,
+      8
+    ],
+    "teacher_top1": [
+      1796,
+      3143
+    ],
+    "previous_texts_exact": 8
+  },
+  "corpus_diagnostic": {
+    "unique_pairs": 2714,
+    "ambiguous_source_tokens": 383,
+    "pairs_below_mode2_cutoff": 292,
+    "first_document_pairs": 415
+  },
+  "paired_final_score": null,
+  "source_sha256": {
+    "train55.py": "fb55c12be5857b1dcca81f16c90eb2b5b43fb70e99c144abc252e8c55d2ba74c",
+    "verify55.py": "3041fadcfc82630e15ad2c79568bb5232b18b54a88d74a445f681829703d2cfb",
+    "run_full.sh": "969f38963eb69877efc32e95aaef00bb0e95a6f1a331c537bd547f71cafa6795",
+    "check_mode55.py": "7a10bac8763c8c55ed8f124509a01af346ccdf9616d7693720ede3c98b603eda",
+    "check_prefix55.py": "684bd5c9087b2f1277a2fac6a489141fd367361cf74dd476f8bf53da6518cb78",
+    "evidence/verified55.json": "fd67d5ff8f171a8144206923b0b92fb89ebeb935be3c401430e0e3c35167e5ea"
+  },
+  "archive": {
+    "filename": "SYNERGY_V55_RESUMABLE_FULL.zip",
+    "bytes": 163310889,
+    "files": 65,
+    "sha256": "e730f4881652fc8b666a625bc8ae86c3ee0a158b365e6fb09158ffb3228e64e9",
+    "full_on_github": false
+  }
+}

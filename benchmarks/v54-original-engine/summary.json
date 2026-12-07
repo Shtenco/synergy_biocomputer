@@ -1,0 +1,85 @@
+{
+  "scope": "Archived V54 short structured pilot, not full historical integration. Long lexical pass was incomplete.",
+  "seed": 53411,
+  "hardware": {
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "visible_vcpu": 5,
+    "cpu_quota": 4,
+    "threads": 4,
+    "ram_limit_bytes": 4294967296,
+    "gpu": false
+  },
+  "short": {
+    "presentations_each": 50,
+    "stream_sha256": "c67d5b6e9f1ed996e94d5600071761064910690e60b55f31f9b86836bcb5b99e",
+    "native": {
+      "cells": 10000,
+      "compartments": 80000,
+      "exact": [
+        30,
+        30
+      ],
+      "plan": [
+        30,
+        30
+      ],
+      "episodic": [
+        10,
+        10
+      ],
+      "reverse_inclusion": [
+        6,
+        10
+      ],
+      "graph_contacts": 43264,
+      "bank_changed": 103933,
+      "bank_updates": 391758,
+      "base_changed": 2806,
+      "bridge_changed": 320000,
+      "train_windows_s": 11.378306893000172,
+      "inference_s": 21.525502107001103,
+      "invalid_training_steps": 0
+    },
+    "transformer": {
+      "parameters": 282368,
+      "exact": [
+        2,
+        30
+      ],
+      "train_s": 0.20025259000067308,
+      "inference_s": 0.14763431099891022,
+      "lr": 0.003
+    }
+  },
+  "long": {
+    "stream_sha256": "bddeacaeef9b88f6352e4a5e453fce9697eb920d617c64d4dc9fceabecf6f982",
+    "vocabulary": 1416,
+    "cells": 56700,
+    "compartments": 453600,
+    "planned_documents": 50,
+    "native_documents": 0,
+    "native_pairs": [
+      8,
+      19687
+    ],
+    "native_training_s": 12.82776604799983,
+    "transformer_documents": 50,
+    "transformer_long": [
+      1,
+      8
+    ],
+    "transformer_long_eos": [
+      0,
+      8
+    ],
+    "paired_final_score": null
+  },
+  "engine_source_sha256": "0063a011109b8f0de7a2376f12c0e9c9291da15dc2a7e6265423b2bedbb60fdc",
+  "engine_binary_sha256": "617e49800f07d97a5115410508ce2f2319934c1cf4ac1d1c4f6f32aaf151217e",
+  "archive": {
+    "filename": "SYNERGY_V54_ORIGINAL_ENGINE_PILOT.zip",
+    "bytes": 14320487,
+    "sha256": "3e5620fab03c8567660e86695f48079b32f5c2ccf5cf403da751e9dd2c3e7ff3",
+    "full_on_github": false
+  }
+}
