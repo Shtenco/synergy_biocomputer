@@ -1,0 +1,97 @@
+{
+  "scope": "Verified archived V51 summary transcription. Paragraph recombination, not original prose. All models get the same ordered 50 documents per run. Three draws from one controlled paragraph family.",
+  "seeds": [
+    51111,
+    51121,
+    51131
+  ],
+  "presentations_per_run": 50,
+  "hardware": {
+    "cpu": "AMD EPYC 9V74",
+    "visible_vcpu": 5,
+    "cpu_quota": 4,
+    "ram_bytes": 4294967296,
+    "threads": 2,
+    "gpu": false
+  },
+  "stream_sha256": [
+    "dd7a78b7bd7bbce329b565527b26047ab81bd409b0e1d7ecf02c82016e760feb",
+    "f917623b7cffa32d84e2c7038b35a2aedc2831bec48b57b253565012a6312d3b",
+    "85a4f5571e27deef9caac4bd4159ae2f526d4571919cede6d4b97701dcea5c8e"
+  ],
+  "models": {
+    "native": {
+      "cells": 2200,
+      "n": 24,
+      "long": 24,
+      "long_terminated": 24,
+      "ordered": 24,
+      "new_ordered": 14,
+      "topic_anchor": 24,
+      "chars": [
+        2336,
+        2462
+      ],
+      "train_4gram_fraction": 1,
+      "train_s": 34.31114791400023,
+      "inference_s": 7.366717782999103,
+      "model_units_s": 22.805271621468936,
+      "surface_units_s": 1267.4572686289014,
+      "usd_per_million_surface_units": 0.021916145392283697
+    },
+    "paragraph_transformer": {
+      "parameters": 281088,
+      "n": 24,
+      "long": 24,
+      "long_terminated": 24,
+      "ordered": 12,
+      "new_ordered": 7,
+      "topic_anchor": 22,
+      "train_s": 0.4568187080030839,
+      "inference_s": 0.06948148799892806,
+      "surface_units_s": 133647.10899892158
+    },
+    "word_transformer": {
+      "parameters": 709888,
+      "n": 24,
+      "long": 9,
+      "long_terminated": 4,
+      "ordered": null,
+      "new_ordered": null,
+      "topic_anchor": 18,
+      "train_s": 3.245378807999259,
+      "inference_s": 4.706122125998263,
+      "surface_units_s": 1499.536095974787
+    },
+    "lookup": {
+      "n": 24,
+      "long": 24,
+      "long_terminated": 24,
+      "ordered": 24,
+      "new_ordered": 13,
+      "topic_anchor": 24
+    }
+  },
+  "controls": {
+    "cut": [
+      0,
+      3
+    ],
+    "restore": [
+      3,
+      3
+    ]
+  },
+  "archive": {
+    "name": "SYNERGY_V51_LONG_RUSSIAN.zip",
+    "bytes": 913107,
+    "sha256": "156c724e49fd9c615a51b74851dffafc6d5a057113ea1c40cca7abb22f8f86aa",
+    "full_on_github": false
+  },
+  "source_sha256": {
+    "long51.py": "8fb0762006c8e07493eac8fd58ca9f578486b9754c8399b2fcc05e9c666c31ac",
+    "verify51.py": "bf1d37a7cbaac6cf294c0f95b8f6e524101539185ab9305566ee097034a0d8bd",
+    "verified51.json": "37906a5d177bd400fb5195afb95513bac8af1e264f3db0b331ad6548255c76f0",
+    "EXAMPLES.md": "2d1dd781fe5ae10489140ea9f09ba2fafcefa0a7187e4cd490ec76eb42045e60"
+  }
+}
