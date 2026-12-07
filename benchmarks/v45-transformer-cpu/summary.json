@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-07",
+  "scope": "Two archived V45 seeds, 36 repeated held-out local transfer prompts, shared host hypothesis search, original support observations. Warm-start native vs randomly initialized small causal Transformer. Equal local labels or equal measured local training wall time, not equal lifetime compute/FLOP. Lexical tokens (words and punctuation), not BPE. No official AGI evaluation.",
+  "hardware": {
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "architecture": "x86_64",
+    "virtualization": "KVM",
+    "visible_vcpu": 5,
+    "cpu_quota": 4,
+    "ram_limit_bytes": 4294967296,
+    "gpu": false,
+    "threads_per_model": 2,
+    "os": "Linux 6.18.64",
+    "python": "3.13.5",
+    "torch": "2.10.0+cpu",
+    "compiler": "g++ (Debian 14.2.0-19) 14.2.0"
+  },
+  "models": {
+    "native": {
+      "cells": 10000,
+      "cognitive_contacts": 93888,
+      "restored_parent": true,
+      "additional_ordinal_stimuli": 72
+    },
+    "transformer": {
+      "layers": 2,
+      "heads": 4,
+      "hidden": 64,
+      "ffn": 128,
+      "vocab": 25,
+      "parameters": 71296,
+      "precision": "FP32",
+      "optimizer": "AdamW lr=.003 wd=.01",
+      "kv_cache": false,
+      "first_pass_batch": 1,
+      "repeat_batch": 18
+    }
+  },
+  "tariff_usd_hour": 0.1,
+  "unique_records_per_seed": {
+    "transition": 54,
+    "speech": 36
+  },
+  "native": {
+    "exact": 33,
+    "n": 36,
+    "abstain": 3,
+    "wrong": 0,
+    "recall": [
+      108,
+      108
+    ],
+    "logical_records": 180,
+    "train_s": 32.34561843,
+    "setup_s": 33.789432989999995,
+    "map_s": 43.04370960400004,
+    "host_s": 0.004113241000027301,
+    "execution_s": 35.18491250799988,
+    "tokens": 99,
+    "tokens_s": 2.813706016108202,
+    "full_tokens_s": 1.2654549218213382,
+    "mean_answer_latency_s": 1.0662094699393905,
+    "p95_answer_latency_s": 1.2967415520000145,
+    "peak_process_rss_kib": 159028,
+    "cost_usd_million_warm": 9.872309906846207,
+    "cost_usd_million_with_map": 21.950823611952845,
+    "train_cost_usd": 0.0008984894008333334
+  },
+  "transformer_one_pass": {
+    "exact": 0,
+    "n": 36,
+    "abstain": 36,
+    "wrong": 0,
+    "recall": [
+      30,
+      108
+    ],
+    "records_seen": 180,
+    "updates": 180,
+    "train_s": 0.4640786369998864,
+    "tokens": 0,
+    "cost_usd_million": null,
+    "train_cost_usd": 0.000012891073249996845
+  },
+  "transformer_equal_local_time": {
+    "exact": 33,
+    "n": 36,
+    "abstain": 3,
+    "wrong": 0,
+    "recall": [
+      108,
+      108
+    ],
+    "records_seen": 175914,
+    "updates": 9943,
+    "train_s": 32.350334282000176,
+    "map_s": 0.03665055100003656,
+    "host_s": 0.0009468390001075022,
+    "execution_s": 0.06968593900000997,
+    "tokens": 99,
+    "tokens_s": 1420.6596254659903,
+    "full_tokens_s": 922.790156892483,
+    "mean_answer_latency_s": 0.002111695121212423,
+    "p95_answer_latency_s": 0.0025538180000239663,
+    "peak_process_rss_kib": 325396,
+    "cost_usd_million_warm": 0.019552732603818734,
+    "cost_usd_million_with_map": 0.03010194416390405,
+    "train_cost_usd": 0.0008986203967222272
+  },
+  "lexical_only": {
+    "scope": "Trained lexical cues, not held-out language",
+    "exact_native": [
+      72,
+      72
+    ],
+    "exact_transformer": [
+      72,
+      72
+    ],
+    "tokens_each": 216,
+    "native_s": 35.9615281400001,
+    "transformer_s": 0.08012963099997705,
+    "native_tokens_s": 6.006418836238015,
+    "transformer_tokens_s": 2695.632031552246,
+    "native_cost_usd_million": 4.62468211676956,
+    "transformer_cost_usd_million": 0.010304736496910629
+  },
+  "lookup_control": {
+    "state_exact": 33,
+    "n": 36,
+    "abstain": 3,
+    "wrong": 0,
+    "scope": "Table from observed transitions + shared host search, no measured text generation"
+  },
+  "per_seed": [
+    {
+      "seed": 45101,
+      "native_exact": 15,
+      "transformer_one_pass_exact": 0,
+      "transformer_equal_time_exact": 15,
+      "native_train_s": 16.12306383600003,
+      "transformer_train_s": 16.12570435000032,
+      "transformer_records_seen": 88236,
+      "native_execution_s": 17.14719397099995,
+      "transformer_execution_s": 0.029936765999934778,
+      "native_lexical_s": 17.793760394999936,
+      "transformer_lexical_s": 0.03714260099997091,
+      "native_process_wall_s": 80.62,
+      "transformer_process_wall_s_both_modes": 19.95
+    },
+    {
+      "seed": 45102,
+      "native_exact": 18,
+      "transformer_one_pass_exact": 0,
+      "transformer_equal_time_exact": 18,
+      "native_train_s": 16.222554593999973,
+      "transformer_train_s": 16.224629931999857,
+      "transformer_records_seen": 87678,
+      "native_execution_s": 18.037718536999932,
+      "transformer_execution_s": 0.03974917300007519,
+      "native_lexical_s": 18.167767745000162,
+      "transformer_lexical_s": 0.04298703000000614,
+      "native_process_wall_s": 83.01,
+      "transformer_process_wall_s_both_modes": 19.63
+    }
+  ],
+  "verified": {
+    "native_archived_answers_and_events_exact": true,
+    "checkpoint_files_sha256_exact": [
+      8,
+      8
+    ],
+    "raw_recount": true,
+    "exit_status_zero": true,
+    "source_hashes": true
+  },
+  "source_sha256": {
+    "transformer45_bench.py": "e32d8b8169f2c57c67b14a4e14f01eb0c3b88545bea6b8303c933c1a906ea53a",
+    "instrument.py": "b99967ab73b8f02628ce5539f81bfa5f78497065073b44d81913bb7d565a393f",
+    "lexical_native45.py": "f12517d1d9caec0354b5ffa4650915b8ba71d0bd679d75350e9e72af095f8a9a",
+    "V45/integrate45.py": "0e11acfe7afb7b51502bd59aa7fbad197e635c6cf0d144e8f1da304c091cec3b",
+    "V45/timed_native.py": "e407762ad90f8be327007d3e02d2199b82cdc96bfc203c662166e8877e4dbe1c",
+    "V45/engine/deep_v42.so": "617e49800f07d97a5115410508ce2f2319934c1cf4ac1d1c4f6f32aaf151217e",
+    "finalize46.py": "651c48155e770a5c98b28fceb1f89781208c09362fdc715dcf3cbcb70fddd38e"
+  },
+  "raw_sha256": {
+    "runs/native45101/result.json": "efe8db52016d02c621c64b11755c7aa24373d2fe4089df65fab0503ce1c5eb6f",
+    "runs/transformer45101.json": "a5aaf446d0b9e6979089a397f94b66341058f0e0a19dc5162669b69d4cc5c331",
+    "runs/lexical45101.json": "d82fa7688a7d0fe741622d4ac39a25a9492f05dd2af0a46d3058d2c2621a18c8",
+    "runs/native45101.resource": "0776eebff802a81805cbd80d0243b80645043eaaab6cd5ece6d4268d1b6bfc34",
+    "runs/transformer45101.resource": "e112be8b6dd58fa312274f4e172c8cdc34dd3bb99a8511c3468485e02608c590",
+    "V45/evidence/run45101/result.json": "b513217a9630784bec7a900d5c7828c3f4e401d62df63b761538b0c8d28646e7",
+    "runs/native45102/result.json": "e159b2df25a4bec5ea036039122b5f966f838bbfedb83ad41f5d3c7ca3b5da1f",
+    "runs/transformer45102.json": "801b347f667ca9e06191cec72baa679aa7953ab203a72129a1eadbe75df4ef15",
+    "runs/lexical45102.json": "add1a8e3bede879fac3167588e387f7ad7fa3fedc03b26cf94567076c85cdd41",
+    "runs/native45102.resource": "9c847a01bdc4181d0bed38ef85662785b22e46929a516349cc5a158eb4730b52",
+    "runs/transformer45102.resource": "d244f0c32946afc124d44b232017586d9b3e180b10f528aacca576f829c5a1fe",
+    "V45/evidence/run45102/result.json": "bcfecbc19f94ccca389fc7daa2f1a24a9bf82546e8174477d759b233629d1196"
+  },
+  "archive": {
+    "name": "SYNERGY_V45_TRANSFORMER_BENCHMARK.zip",
+    "bytes": 98096716,
+    "sha256": "c37f66a803065835164866777dab87c18f1d77a6be7e81e1212291e660668756",
+    "files": 110,
+    "location": "Separate downloadable release, not uploaded as binary to GitHub."
+  }
+}
