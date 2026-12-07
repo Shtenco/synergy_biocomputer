@@ -1,0 +1,322 @@
+{
+  "scope": "Compact numerical transcription of independently recounted V49 local evidence; not the byte-exact original detailed summary. Two shared ordered exposure streams, each tested on the same three new deterministic chain worlds. Fresh task weights, engineered state assemblies, no external route search at inference. Same observation records do not imply same compute, priors or information representation. Repeated evaluations and the two protocols are correlated; not external AGI or natural language.",
+  "hardware": {
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "architecture": "x86_64",
+    "hypervisor": "KVM",
+    "visible_vcpu": 5,
+    "cpu_quota": 4,
+    "ram_limit_bytes": 4294967296,
+    "threads": 2,
+    "gpu": false,
+    "torch": "2.10.0+cpu",
+    "python": "3.13.5",
+    "compiler": "g++ 14.2.0",
+    "kernel": "Linux 6.18.64"
+  },
+  "models": {
+    "native": {
+      "cells": 1000,
+      "engine": "V48 local overwrite",
+      "early_eos": true,
+      "teacher_windows_per_record": 2
+    },
+    "transformer": {
+      "parameters": 72576,
+      "layers": 2,
+      "heads": 4,
+      "width": 64,
+      "ffn": 128,
+      "precision": "FP32",
+      "optimizer": "AdamW",
+      "weight_decay": 0.01
+    }
+  },
+  "development": {
+    "seeds": [
+      49101,
+      49102
+    ],
+    "trials": 24,
+    "model_fits": 48,
+    "learning_rates": [
+      0.0003,
+      0.001,
+      0.003,
+      0.01,
+      0.03,
+      0.1
+    ],
+    "batch_sizes": [
+      1,
+      4
+    ],
+    "selection": "exact then multihop then initial exact, then smaller lr/batch",
+    "selected": {
+      "stream": {
+        "lr": 0.001,
+        "batch": 1,
+        "exact": 62,
+        "total": 330
+      },
+      "shared_replay": {
+        "lr": 0.003,
+        "batch": 1,
+        "exact": 226,
+        "total": 330
+      }
+    }
+  },
+  "test_seeds": [
+    49111,
+    49121,
+    49131
+  ],
+  "protocols": {
+    "stream": {
+      "native": {
+        "exact": 495,
+        "total": 495,
+        "multihop": [
+          315,
+          315
+        ],
+        "after": [
+          396,
+          396
+        ],
+        "changed": [
+          74,
+          74
+        ],
+        "retained_after": [
+          322,
+          322
+        ],
+        "presentations": 123,
+        "revision_presentations": 24,
+        "train_s": 1.729579,
+        "inference_s": 16.966596,
+        "correct_symbols": 1750,
+        "emitted_symbols": 1750,
+        "correct_symbols_s": 103.143849,
+        "all_symbols_s": 103.143849,
+        "peak_rss_kib": 107532,
+        "setup_s": 0.029791,
+        "stage_exact": [
+          99,
+          99,
+          99,
+          99,
+          99
+        ],
+        "usd_million_correct_symbols": 0.269311
+      },
+      "transformer": {
+        "exact": 103,
+        "total": 495,
+        "multihop": [
+          1,
+          315
+        ],
+        "after": [
+          80,
+          396
+        ],
+        "changed": [
+          0,
+          74
+        ],
+        "retained_after": [
+          80,
+          322
+        ],
+        "presentations": 123,
+        "revision_presentations": 24,
+        "train_s": 0.314948,
+        "inference_s": 0.191934,
+        "correct_symbols": 120,
+        "emitted_symbols": 546,
+        "correct_symbols_s": 625.213852,
+        "all_symbols_s": 2844.723029,
+        "peak_rss_kib": 322312,
+        "setup_s": 2.135184,
+        "stage_exact": [
+          23,
+          21,
+          19,
+          20,
+          20
+        ],
+        "usd_million_correct_symbols": 0.044429
+      },
+      "lookup": [
+        495,
+        495
+      ]
+    },
+    "shared_replay": {
+      "native": {
+        "exact": 495,
+        "total": 495,
+        "multihop": [
+          315,
+          315
+        ],
+        "after": [
+          396,
+          396
+        ],
+        "changed": [
+          74,
+          74
+        ],
+        "retained_after": [
+          322,
+          322
+        ],
+        "presentations": 495,
+        "revision_presentations": 396,
+        "train_s": 8.144924,
+        "inference_s": 20.503779,
+        "correct_symbols": 1750,
+        "emitted_symbols": 1750,
+        "correct_symbols_s": 85.35012,
+        "all_symbols_s": 85.35012,
+        "peak_rss_kib": 106112,
+        "setup_s": 0.030627,
+        "stage_exact": [
+          99,
+          99,
+          99,
+          99,
+          99
+        ],
+        "usd_million_correct_symbols": 0.325457
+      },
+      "transformer": {
+        "exact": 329,
+        "total": 495,
+        "multihop": [
+          173,
+          315
+        ],
+        "after": [
+          311,
+          396
+        ],
+        "changed": [
+          17,
+          74
+        ],
+        "retained_after": [
+          294,
+          322
+        ],
+        "presentations": 495,
+        "revision_presentations": 396,
+        "train_s": 1.32411,
+        "inference_s": 0.518489,
+        "correct_symbols": 1009,
+        "emitted_symbols": 1490,
+        "correct_symbols_s": 1946.038355,
+        "all_symbols_s": 2873.733546,
+        "peak_rss_kib": 322456,
+        "setup_s": 2.041494,
+        "stage_exact": [
+          18,
+          63,
+          79,
+          89,
+          80
+        ],
+        "usd_million_correct_symbols": 0.014274
+      },
+      "lookup": [
+        495,
+        495
+      ]
+    }
+  },
+  "pairs": [
+    {
+      "seed": 49111,
+      "policy": "stream",
+      "stream_sha256": "014165f73dcb3709c9eecb7a1dd3e555a932e1bc29d4ed93fcea8650725d71e6",
+      "presentations": 41,
+      "native": 165,
+      "transformer": 32
+    },
+    {
+      "seed": 49121,
+      "policy": "stream",
+      "stream_sha256": "6f40af43848fc72397a6880f8a02beec050c215ea91cb548d1b0037215771929",
+      "presentations": 41,
+      "native": 165,
+      "transformer": 36
+    },
+    {
+      "seed": 49131,
+      "policy": "stream",
+      "stream_sha256": "3968df6791c9a27e16f41c9cf990e6fde47d2324afbe85c60a336e1a7c4aab5d",
+      "presentations": 41,
+      "native": 165,
+      "transformer": 35
+    },
+    {
+      "seed": 49111,
+      "policy": "shared_replay",
+      "stream_sha256": "ae699a5a206803a5e1a56383430e7d9ea6251ae067ced0b55136e8c1eb940d27",
+      "presentations": 165,
+      "native": 165,
+      "transformer": 115
+    },
+    {
+      "seed": 49121,
+      "policy": "shared_replay",
+      "stream_sha256": "766d32db9c0d542a90af464322a0543ee285580da118b05b21589713ae08a74c",
+      "presentations": 165,
+      "native": 165,
+      "transformer": 93
+    },
+    {
+      "seed": 49131,
+      "policy": "shared_replay",
+      "stream_sha256": "9bca9d783f33a09aa988774f8cdd0f2a213dce1240d79fc0d108c31165a906c2",
+      "presentations": 165,
+      "native": 165,
+      "transformer": 121
+    }
+  ],
+  "controls": {
+    "cut": [
+      0,
+      6
+    ],
+    "restore": [
+      6,
+      6
+    ],
+    "invalid_compartment_steps": 0,
+    "timeout": "First attempt native shared_replay seed 49131 timed out before recording a result; rerun unchanged, interrupted log retained."
+  },
+  "cost": {
+    "tariff_usd_h": 0.1,
+    "scope": "Illustrative hourly tariff, not actual bill. State IDs and EOS, input cue excluded; correct symbol throughput counts symbols only in fully exact answers and includes time of every query. Training and setup excluded from inference cost."
+  },
+  "archive": {
+    "filename": "SYNERGY_V49_EQUAL_PRESENTATIONS.zip",
+    "bytes": 324603,
+    "sha256": "335812ea795694271c4aed30a93b85ca6fb1ed09f4825b73477c524be9e1a7a4",
+    "full_on_github": false
+  },
+  "local_source_sha256": {
+    "equal49.py": "70fcb33c6e74202bf39915612e0a7f4ee912984f5f73fb70e86e534266d40b52",
+    "verify49.py": "1eee8c4874598e29ee5687ff111d462e732926eac2f45d1d07e62cd48ccdc8f2",
+    "continual48_eos.py": "c66e4177f03c89750780c9708072a33ebb451ce1f128f3faac990a6bf9ec82e2",
+    "engine/deep_v48.cpp": "64494bdeb117cd6cf85bbbd50f1ddb55d5ca1fc949ea606070d1ae1a769a2ea6",
+    "engine/deep_v48.so": "33b9cb23c0b01d994e14e539e6ff66beba760d2e5f06f242b8597fba26b2b0ee",
+    "equal49/verified49.json": "5371ab4c3329e1dfb45a4adab225e44a488df00ddd538a5d1f52150c93f8c1ba",
+    "equal49/tuning.json": "150c6f52d828fd253f9ae0184e0cf0991b23e4320f107eb3083d30917fd2e4a7"
+  }
+}
