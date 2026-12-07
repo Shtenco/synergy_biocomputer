@@ -1,0 +1,107 @@
+{
+  "scope": "Transcription of verified local V57 report. Full original V45 numerical model with mode-2 fix and event-indexing optimizations; same V54 lexical protocol. No simultaneous all-historical-module integration or completed long-language paired score. Prior V55 state unavailable, reconstructed exact prefix.",
+  "hardware": {
+    "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "visible_vcpu": 5,
+    "cpu_quota": 4,
+    "ram_bytes": 4294967296,
+    "threads": 4,
+    "gpu": false,
+    "kernel": "6.18.64",
+    "compiler": "g++ 14.2.0"
+  },
+  "training": {
+    "seed": 53411,
+    "pairs": 415,
+    "planned_pairs": 19687,
+    "documents": 1,
+    "planned_documents": 50,
+    "epochs": 0,
+    "seconds": 230.7764233039934,
+    "cells": 56700,
+    "compartments": 453600,
+    "synapse_slots": 5443200,
+    "dt_ms": 0.1,
+    "simulated_ms": 2490,
+    "active_cells": 10440,
+    "bank_updates": 618386,
+    "base_bridge_update_events": 1480600537,
+    "arrivals": 968101,
+    "invalid_steps": 0,
+    "vocabulary": 1416
+  },
+  "equivalence": {
+    "v55_v56": {
+      "pairs": 24,
+      "files_exact": 4,
+      "baseline_s": 37.38228571400032,
+      "indexed_s": 16.557981350999853,
+      "speedup": 2.2576596096808013
+    },
+    "v55_v57_avx": {
+      "pairs": 16,
+      "files_exact": 4,
+      "baseline_s": 26.566124167000453,
+      "indexed_s": 9.068263298000147,
+      "speedup": 2.9295713295906576
+    },
+    "v56_v57_avx": {
+      "pairs": [
+        8,
+        16,
+        32,
+        48
+      ],
+      "files_exact": true
+    },
+    "active_graph": {
+      "pairs": 16,
+      "contacts": 4096,
+      "trace_exact": true,
+      "physical_exact": true,
+      "baseline_text": "Анна любила приходить в",
+      "cut": "",
+      "restored": "Анна любила приходить в"
+    },
+    "roundtrip415": {
+      "files_exact": 4,
+      "total": 4
+    }
+  },
+  "prefix_probe": {
+    "pairs": 415,
+    "contacts": 98560,
+    "units": 16,
+    "text": "Анна спрятала тетрадь в сторону и пошла домой, и посмотреть, и удивилась тому,",
+    "cut": "",
+    "restored": true,
+    "eos": false,
+    "inference_s": 10.52509153200026
+  },
+  "checkpoint": {
+    "cursor": 415,
+    "stream_sha256": "bddeacaeef9b88f6352e4a5e453fce9697eb920d617c64d4dc9fceabecf6f982",
+    "files": {
+      "base.bin": "9c59f5f61be1afac92d47fcf2a1db007a1f883f255b0f2964d2c13a260f1b393",
+      "graph.bin": "a271c1c7853cec7378ff7cad271583a66d72b27d0856c98806be6155384b0770",
+      "chem.bin": "21e539a23b2a49b860057ab24ed4624d6617de07263599cfcd780ea3bfef6d4e",
+      "bank.bin": "5360769affbb33fd4cd193ff0e5fe37297c4c2f93cb232890edfa40796f9b5ea"
+    }
+  },
+  "source_sha256": {
+    "deep_v55.cpp": "4d2df5dcc843e670002de39c1f59776e316da74a4ba54fa4c88b92f13d866e42",
+    "deep_v56_index.cpp": "0782f2967f2af01210cef41d3525c371596ae25b985bb36d1bf41d0d2ac35673",
+    "deep_v57_avx.cpp": "1785582f6cb75e85d4df6495ddae8521e1964f5e1414016c5122fce87436b570",
+    "deep_v57_avx.so": "8b2296369d0055cc59154ad4a85143f537369176dcd7e4fbb6c1a61e6316b2af",
+    "resume56.py": "f8b8cd2ca0497a6782d51a88dc1c0e14baa27ac30fb390052e16582c4f404c07",
+    "verify57.py": "aa39588b1a687a25291783de0eb1b51149ea34dae0d8e7658eff0e2c7a861380",
+    "index56.py": "9023d9fa550c5bed2d5198c84b05bc4b6a36aac07307702ae588e09381eb514e",
+    "index57.py": "322c914735866d7d8bea8a7933be56a37f90e3c4d1586a459a1ae7d13fb112e4"
+  },
+  "archive": {
+    "filename": "SYNERGY_V57_FULL_ENGINE_CONTINUATION.zip",
+    "sha256": "66de7c07db5a6ad687d0f93046200cca1003c683147b0c473108badfd7c26217",
+    "original_summary_sha256": "731e2c231596406167a591ba571409205b5df635565e29b4973882c847fc804d",
+    "full_on_github": false
+  }
+}
