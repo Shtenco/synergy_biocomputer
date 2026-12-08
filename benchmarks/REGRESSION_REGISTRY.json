@@ -544,5 +544,126 @@
       "archive_files": 64,
       "archive_on_github": false
     }
+  },
+  "v61": {
+    "version": "V61",
+    "scope": "One original indexed V57 solver state, one base seed and finite engineered world. V59-R reconstruction, not recovered original.",
+    "cells": 56700,
+    "compartments": 453600,
+    "lexical_prefix": [
+      128,
+      19687
+    ],
+    "completed_documents": [
+      0,
+      50
+    ],
+    "lexical_statistics_exact": [
+      98,
+      98
+    ],
+    "lexical_contacts_preserved": 32512,
+    "lexical_weights_exact": true,
+    "base_weights_exact": true,
+    "bridge_weights_exact": true,
+    "bank_weights_exact_at_structure": true,
+    "graph_contacts_final": 152640,
+    "strict_first_onset_and_no_late_selector": [
+      8,
+      8
+    ],
+    "strict_post_EOS_silence": [
+      6,
+      8
+    ],
+    "late_selector_events_final": 0,
+    "late_speech_spikes_final": 2,
+    "boundary_ablation": {
+      "before_final_variant": true,
+      "with_quench_late_selector_windows": 0,
+      "without_quench_late_selector_windows": 6,
+      "cases": 2
+    },
+    "exploration": {
+      "chosen_actions": [
+        0,
+        1,
+        null
+      ],
+      "native_visited_contacts": [
+        256,
+        256,
+        0
+      ],
+      "new_transitions_learned": 2,
+      "new_prediction_correct": [
+        2,
+        2
+      ],
+      "exhausted_after_restore": true
+    },
+    "lexical_probe_exact": [
+      4,
+      4
+    ],
+    "punctuation_negative": {
+      "lexical_hits": [
+        "."
+      ],
+      "unexpected_cognition": [],
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "exact": true
+    },
+    "roundtrip": {
+      "base.bin": true,
+      "graph.bin": true,
+      "chem.bin": true,
+      "bank.bin": true
+    },
+    "invalid_compartment_steps": 0,
+    "reserved_groups": 92,
+    "next_conflicting_pair_zero_based": 219,
+    "final_checkpoint": {
+      "base.bin": "2e3ddad01d1384036ebcf1ea60b2a7d488c058ee639ec95d3f9e61dfac18223e",
+      "graph.bin": "fa2522d00eb7ea649b2c35535d2a7ef04470c7a3241bacc0a33904eae2ae4b19",
+      "chem.bin": "4bd3a5606097aa006870bfefc466f0c28fef2039769d11c2a1a5b1039755e97a",
+      "bank.bin": "463746a63709ac8c8c366f3052c9b77a8bf05974059dc8347f1f97497c0f3a2f"
+    },
+    "source_sha256": {
+      "unify61.py": "e943def7b50ecdc6a9a73a17b95e41fc1f6569733c5d711264edaa33e783eb62",
+      "gate61.py": "7762292accce9011726852b64a563f0b33ceb34ab0ca0429a2c8c1b8f6b20d67",
+      "isolate61.py": "b03b2a11fc1b431328ed25c5feb269f517a0294937fc1c78c3ecaecc8750e22d",
+      "explore61.py": "5080fb3e1e3e9b031a3e02137e2383c5fe9f33510063e4b5f814a2e0c895e67b",
+      "direct_restore61.py": "78538b2d9b5871cd9f33e29288de237aa344a007dceede28379a88de7d172464",
+      "replay61.py": "9e30da9e525d89d28d91c326a3d91029a3955bafa97ac3398bf796c7ede0cf63",
+      "verify61.py": "0f2732761ac5c11d3146701688574709a2a963ab5c9af1ffc8e953ce710c3d5d",
+      "postexplore61.py": "be3bc5e2a0c30bef6fe514be24d18d41a7c9a5a60cf381d5c836f4af8f9ecf62"
+    },
+    "engine_sha256": "083d71668f2b9d40b2392c36d44dab418198da8dddad10f9f06b14985b7f6e13",
+    "engine_source_sha256": "1785582f6cb75e85d4df6495ddae8521e1964f5e1414016c5122fce87436b570",
+    "archive": {
+      "name": "SYNERGY_V61_UNIFIED_PHYSICAL_STATE.zip",
+      "bytes": 68661153,
+      "files": 66,
+      "sha256": "3a3fa32b3dc79f25a55a81dd938d77903a308bc5f8d1a7dc81fe0eafa7c694aa",
+      "on_github": false
+    },
+    "limitations": [
+      "episode resets and engineered grammar",
+      "one finite world, no free speech",
+      "no full corpus completion",
+      "no integrated 500k, ARC-AGI, or new matched comparisons"
+    ],
+    "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/main/benchmarks/v61-unified-state/summary.json",
+    "status": "finite_joint_state_verified_strict_EOS_open"
   }
 }
