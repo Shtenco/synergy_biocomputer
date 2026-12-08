@@ -1,0 +1,266 @@
+[
+  {
+    "name": "M1",
+    "ligand": "ACh",
+    "kd_model_units": 0.3,
+    "tau_ms": 70,
+    "effect": "KM",
+    "gain": -0.65
+  },
+  {
+    "name": "M2",
+    "ligand": "ACh",
+    "kd_model_units": 0.35,
+    "tau_ms": 100,
+    "effect": "release",
+    "gain": -0.45
+  },
+  {
+    "name": "nAChR",
+    "ligand": "ACh",
+    "kd_model_units": 0.6,
+    "tau_ms": 8,
+    "effect": "nAChR",
+    "gain": 0.035
+  },
+  {
+    "name": "D1_like",
+    "ligand": "DA",
+    "kd_model_units": 0.3,
+    "tau_ms": 150,
+    "effect": "plasticity",
+    "gain": 0.8
+  },
+  {
+    "name": "D2_like",
+    "ligand": "DA",
+    "kd_model_units": 0.4,
+    "tau_ms": 130,
+    "effect": "GIRK",
+    "gain": 0.018
+  },
+  {
+    "name": "alpha1",
+    "ligand": "NE",
+    "kd_model_units": 0.4,
+    "tau_ms": 100,
+    "effect": "KM",
+    "gain": -0.4
+  },
+  {
+    "name": "alpha2",
+    "ligand": "NE",
+    "kd_model_units": 0.2,
+    "tau_ms": 120,
+    "effect": "release",
+    "gain": -0.45
+  },
+  {
+    "name": "beta",
+    "ligand": "NE",
+    "kd_model_units": 0.6,
+    "tau_ms": 180,
+    "effect": "HCN",
+    "gain": 0.5
+  },
+  {
+    "name": "5HT1A",
+    "ligand": "5HT",
+    "kd_model_units": 0.3,
+    "tau_ms": 120,
+    "effect": "GIRK",
+    "gain": 0.025
+  },
+  {
+    "name": "5HT2A",
+    "ligand": "5HT",
+    "kd_model_units": 0.5,
+    "tau_ms": 130,
+    "effect": "KM",
+    "gain": -0.35
+  },
+  {
+    "name": "5HT3",
+    "ligand": "5HT",
+    "kd_model_units": 0.8,
+    "tau_ms": 8,
+    "effect": "5HT3",
+    "gain": 0.02
+  },
+  {
+    "name": "H1",
+    "ligand": "Histamine",
+    "kd_model_units": 0.4,
+    "tau_ms": 110,
+    "effect": "KM",
+    "gain": -0.3
+  },
+  {
+    "name": "H3",
+    "ligand": "Histamine",
+    "kd_model_units": 0.4,
+    "tau_ms": 140,
+    "effect": "release",
+    "gain": -0.3
+  },
+  {
+    "name": "P2X",
+    "ligand": "ATP",
+    "kd_model_units": 0.7,
+    "tau_ms": 12,
+    "effect": "P2X",
+    "gain": 0.03
+  },
+  {
+    "name": "A1",
+    "ligand": "Adenosine",
+    "kd_model_units": 0.4,
+    "tau_ms": 80,
+    "effect": "release",
+    "gain": -0.6
+  },
+  {
+    "name": "A1_GIRK",
+    "ligand": "Adenosine",
+    "kd_model_units": 0.5,
+    "tau_ms": 100,
+    "effect": "GIRK",
+    "gain": 0.02
+  },
+  {
+    "name": "CB1",
+    "ligand": "Endocannabinoid",
+    "kd_model_units": 0.3,
+    "tau_ms": 100,
+    "effect": "release",
+    "gain": -0.7
+  },
+  {
+    "name": "sGC_proxy",
+    "ligand": "NO",
+    "kd_model_units": 0.3,
+    "tau_ms": 120,
+    "effect": "plasticity",
+    "gain": 0.35
+  },
+  {
+    "name": "SSTR",
+    "ligand": "SST",
+    "kd_model_units": 0.4,
+    "tau_ms": 130,
+    "effect": "GIRK",
+    "gain": 0.022
+  },
+  {
+    "name": "VPAC",
+    "ligand": "VIP",
+    "kd_model_units": 0.4,
+    "tau_ms": 120,
+    "effect": "HCN",
+    "gain": 0.3
+  },
+  {
+    "name": "Y2",
+    "ligand": "NPY",
+    "kd_model_units": 0.4,
+    "tau_ms": 140,
+    "effect": "release",
+    "gain": -0.4
+  },
+  {
+    "name": "CCK2",
+    "ligand": "CCK",
+    "kd_model_units": 0.5,
+    "tau_ms": 100,
+    "effect": "KM",
+    "gain": -0.2
+  },
+  {
+    "name": "MOR",
+    "ligand": "Opioid",
+    "kd_model_units": 0.3,
+    "tau_ms": 150,
+    "effect": "GIRK",
+    "gain": 0.03
+  },
+  {
+    "name": "OX1",
+    "ligand": "Orexin",
+    "kd_model_units": 0.5,
+    "tau_ms": 160,
+    "effect": "KM",
+    "gain": -0.4
+  },
+  {
+    "name": "OXTR",
+    "ligand": "Oxytocin",
+    "kd_model_units": 0.5,
+    "tau_ms": 150,
+    "effect": "Ca",
+    "gain": 0.25
+  },
+  {
+    "name": "V1a",
+    "ligand": "Vasopressin",
+    "kd_model_units": 0.5,
+    "tau_ms": 150,
+    "effect": "Ca",
+    "gain": 0.2
+  },
+  {
+    "name": "NK1",
+    "ligand": "SubstanceP",
+    "kd_model_units": 0.5,
+    "tau_ms": 130,
+    "effect": "KM",
+    "gain": -0.35
+  },
+  {
+    "name": "NMDAR_D_serine",
+    "ligand": "D_serine",
+    "kd_model_units": 0.2,
+    "tau_ms": 40,
+    "effect": "NMDA_coagonist",
+    "gain": 0.7
+  },
+  {
+    "name": "GlyR",
+    "ligand": "Glycine",
+    "kd_model_units": 0.8,
+    "tau_ms": 10,
+    "effect": "GlyR",
+    "gain": 0.003
+  },
+  {
+    "name": "NMDAR_glycine",
+    "ligand": "Glycine",
+    "kd_model_units": 0.2,
+    "tau_ms": 50,
+    "effect": "NMDA_coagonist",
+    "gain": 0.3
+  },
+  {
+    "name": "mGluR1_5",
+    "ligand": "Glutamate",
+    "kd_model_units": 0.6,
+    "tau_ms": 100,
+    "effect": "mGluR",
+    "gain": 0.03
+  },
+  {
+    "name": "mGluR2_3",
+    "ligand": "Glutamate",
+    "kd_model_units": 0.7,
+    "tau_ms": 100,
+    "effect": "release",
+    "gain": -0.25
+  },
+  {
+    "name": "GABA_B_extra",
+    "ligand": "GABA",
+    "kd_model_units": 0.6,
+    "tau_ms": 100,
+    "effect": "GIRK",
+    "gain": 0.018
+  }
+]
