@@ -665,5 +665,129 @@
     ],
     "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/main/benchmarks/v61-unified-state/summary.json",
     "status": "finite_joint_state_verified_strict_EOS_open"
+  },
+  "v62": {
+    "version": "V62",
+    "scope": "Finite expanded unified state, one base topology, engineered world and grammar; no general language or AGI claim",
+    "cells": 58700,
+    "compartments": 469600,
+    "migration": {
+      "old_cells": 56700,
+      "new_cells": 2000,
+      "local_synapses": 907200,
+      "bridge_synapses": 1814400,
+      "bank_synapses": 2721600,
+      "old_graph_contacts": 152640,
+      "old_zones": 567,
+      "remapped_untrained_lexical_inputs": 92,
+      "remaining_collisions": 0,
+      "roundtrip_files": [
+        4,
+        4
+      ],
+      "coordinate_map": "i + 1000 if i>=28300 else i"
+    },
+    "training": {
+      "cursor": 256,
+      "prior_cursor": 128,
+      "planned_pairs": 19687,
+      "complete_documents": 0,
+      "planned_documents": 50,
+      "first_document_pairs": 415,
+      "original_conflict_pair": 220,
+      "original_conflict_source": "Несколько",
+      "original_conflict_target": "камней",
+      "unsaved_last_computed": 270,
+      "missing_teacher_spikes": 0,
+      "graph_contacts": 188544,
+      "cognitive_contacts_exact": [
+        127104,
+        127104
+      ],
+      "weight_update_events": 945365158,
+      "active_cells": 8548,
+      "invalid_steps": 0
+    },
+    "regression": {
+      "two_sentence": [
+        8,
+        8
+      ],
+      "strict_silence": [
+        8,
+        8
+      ],
+      "prior_strict_silence": [
+        6,
+        8
+      ],
+      "lexical": [
+        4,
+        4
+      ],
+      "prediction": [
+        2,
+        2
+      ],
+      "exploration_exhausted": true,
+      "native_roundtrip": [
+        4,
+        4
+      ]
+    },
+    "continuous": {
+      "gap_ms": 60,
+      "slow_inhibition_tau_ms": 6,
+      "control_tau_ms": 20,
+      "control": [
+        1,
+        2
+      ],
+      "forward_at224": [
+        2,
+        2
+      ],
+      "reverse_at256": [
+        2,
+        2
+      ],
+      "idle_speech_spikes": 0,
+      "reset_between": false,
+      "external_cue_timing": true
+    },
+    "checkpoint": {
+      "base.bin": "6d0fa67f122ac7b11aa82269efae1f1fd4f41f63d5655fdbbbe8487e55ded4ef",
+      "graph.bin": "af29fdb02eb15254be9e672c6c2da6b08ce361c4a755a56fb5ccf7291ca0137d",
+      "chem.bin": "b710c0ee540daf1541d433a8af0f45c983a7f196cda513b9400f54e7b15cb0dd",
+      "bank.bin": "0786601bc4f817f74977a302b238630529fba58e5069248fc3474e5200adee5a",
+      "steps.json": "2662b04be7adf01aa8e013494208d8cdc705d9769a22ab3b6d0b0ffe9c5aaeab"
+    },
+    "engine_sha256": "dca780cff4cc7e4b871c4019c46b3947af6ba8e161fe525cae8b6ef85d26f5c4",
+    "engine_source_sha256": "95266aa69e7cb2177f51d91ec280474914198804581383207e4a37723c2fc70f",
+    "sources": {
+      "run62.py": "32eccb5479bae25618dcf8e47e9b0a0a7bc2001721d2f66d5048664c752e125d",
+      "migrate62.py": "5fb3f09a85fa2fee3553d15d4a20b25bb4fb04087c9b783cafe95a74eab9f825",
+      "verify62.py": "5497c6e5caa0341dc1fe9890a1bdaad364016e8cdc0a6542a6a9eb27a857704c",
+      "continuous62.py": "85279d7bbf499e987578e75a0ae4f6f739e208246ebbde0147ac83af1444f527",
+      "train62.py": "f1b7df79386d67e424a825b6c2b9f216072160ef137a6afeafc0fad2ddf5062c",
+      "tune62.py": "16c2184c431f53118b243abc77b1adc1bb031f8113afa24ca0380f77c8c5fd58"
+    },
+    "archive": {
+      "name": "SYNERGY_V62_EXPANDED_CONTINUOUS.zip",
+      "bytes": 137238697,
+      "files": 134,
+      "verified_payload_hashes": 133,
+      "sha256": "f60fc091343eccf13bbfe340b87a37a6bb738c5f117549811f379db3d46b18bd",
+      "on_github": false
+    },
+    "limitations": [
+      "Original V57/V59 missing",
+      "one finite world and related probes",
+      "full corpus and 160k situations incomplete",
+      "teacher resets and external mode/timing remain",
+      "no integrated 500k or new matched baseline or ARC-AGI"
+    ],
+    "status": "finite_expanded_joint_state_and_two_continuous_sequences_verified",
+    "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/main/benchmarks/v62-expanded-continuous/summary.json"
   }
 }
