@@ -527,12 +527,22 @@
       "scope": "Separate 10000-cell V58 experiments using rebuilt V57 indexed binary; not joint state with lexical run."
     },
     "long_corpus": {
-      "latest_verified_cursor": 90,
+      "latest_verified_cursor": 128,
       "total": 19687,
       "completed_documents": 0,
       "total_documents": 50,
       "epochs": 0,
-      "scope": "Original V55 corpus protocol on rebuilt indexed engine, not recovery of historical 415 checkpoint."
+      "scope": "Original V55 corpus protocol on rebuilt indexed engine, not recovery of historical 415 checkpoint.",
+      "model_cells": 56700,
+      "compartments": 453600,
+      "active_cells": 3920,
+      "weight_update_events": 464490713,
+      "invalid_steps": 0,
+      "archive": "SYNERGY_V60_INDEXED_RECOVERY.zip",
+      "archive_sha256": "3fa3727f6a151ff812a2c7839ce2bc4fc66fd96610399e9001011c75ebbfc7b5",
+      "archive_bytes": 118650297,
+      "archive_files": 64,
+      "archive_on_github": false
     }
   }
 }

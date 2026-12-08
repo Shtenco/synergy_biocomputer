@@ -1,0 +1,33 @@
+{
+  "scope": "Reconstructed V57-R, not the original V57 checkpoint. Verified local continuation, 128/19687, zero completed documents or epochs.",
+  "cursor": 128,
+  "planned_pairs": 19687,
+  "documents": [
+    0,
+    50
+  ],
+  "cells": 56700,
+  "compartments": 453600,
+  "active_cells": 3920,
+  "simulated_ms": 768,
+  "weight_update_events": 464490713,
+  "invalid_steps": 0,
+  "source_sha256": "1785582f6cb75e85d4df6495ddae8521e1964f5e1414016c5122fce87436b570",
+  "binary_sha256": "083d71668f2b9d40b2392c36d44dab418198da8dddad10f9f06b14985b7f6e13",
+  "stream_sha256": "bddeacaeef9b88f6352e4a5e453fce9697eb920d617c64d4dc9fceabecf6f982",
+  "files": {
+    "base.bin": "1e29e4eec1903f4a9eb1897c36797159102406e8a838dd8ed667d6602b24a785",
+    "graph.bin": "33e63d1f776177b4bb935bf003d024e06bf806210c9e4a3f072fcf93181f69f2",
+    "chem.bin": "2fdbc9ebabbcd791ee4ff0927f22d4b2f112efc6a7159ea6464c599c90664098",
+    "bank.bin": "62ae36ac64f644c65d99af0651b018f465579e025ee1ccd6316d8999f4f023a3",
+    "steps.json": "9c9a44ff75cd54477b92292b2de4ea5481190e10d4650b2c3671f81cac7bc541"
+  },
+  "archive": {
+    "name": "SYNERGY_V60_INDEXED_RECOVERY.zip",
+    "sha256": "3fa3727f6a151ff812a2c7839ce2bc4fc66fd96610399e9001011c75ebbfc7b5",
+    "bytes": 118650297,
+    "files": 64,
+    "on_github": false
+  },
+  "resume_driver_sha256": "351f12f1b0d5b8f2c0955b2882ef4ac6ff01c1f3e2af8680e07c823f7bfb2fcd"
+}
