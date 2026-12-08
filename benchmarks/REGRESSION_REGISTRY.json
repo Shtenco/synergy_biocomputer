@@ -1,0 +1,538 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-08",
+  "scope": "V1-V59 historical inventory and V60 integration gates. Not a claim that all tests ran on one network.",
+  "source_readme": "https://github.com/Shtenco/synergy_biocomputer/blob/4ea6467c648905daadee58c2849a2a8765cb218eeac3460e5925ddf60ecde6ad/README.md",
+  "policy": {
+    "evaluation": "Freeze solver, curriculum, task encoding, seed, and scoring before testing; compare exact outputs and internal traces. Report failures and abstentions.",
+    "required": "No missing source or result may count as pass. Do not pool incompatible denominators. Fresh and warm-start runs separated; compare equal ordered exposures and equal compute independently; include simple algorithmic controls.",
+    "integration_gate": "All applicable historical capabilities must pass in a single persisted state; separate test networks cannot establish integrated intelligence."
+  },
+  "versions": [
+    {
+      "version": 1,
+      "historical_name": "V1",
+      "capability": "BIO-100: механистический эталон",
+      "historical_expectation": "100 клеток, 500 компартментов, 2 089 химических контактов. Начальный исследовательский симулятор, не языковая модель.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/668725dfc554ba98fd1dc2c9b64c5785d0e31ab4bdae158aaaef3b3c47730d6b/v1/bio100.py",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 2,
+      "historical_name": "V2",
+      "capability": "Дендритное обучение",
+      "historical_expectation": "Цифры: 83,33%; перемешанные метки 39,17%; центроид 88,33%. Простая база лучше.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/668725dfc554ba98fd1dc2c9b64c5785d0e31ab4bdae158aaaef3b3c47730d6b/v2/README_ru.md",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 3,
+      "historical_name": "V3",
+      "capability": "Модульное масштабирование и речь",
+      "historical_expectation": "159/320 следующих токенов физического тракта; 0/32 точных вторых предложений в ранней проверке.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/668725dfc554ba98fd1dc2c9b64c5785d0e31ab4bdae158aaaef3b3c47730d6b/v3/hh_language_results.json",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 4,
+      "historical_name": "V4",
+      "capability": "Словесные ансамбли",
+      "historical_expectation": "Микросюжеты на 1 000 ячейках; связные фразы с ограниченным словарём.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/668725dfc554ba98fd1dc2c9b64c5785d0e31ab4bdae158aaaef3b3c47730d6b/v4/run.py",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 5,
+      "historical_name": "V5",
+      "capability": "Временные зависимости",
+      "historical_expectation": "XOR 97,33%; после сброса 45,67%; при отключении рекуррентного входа 100%. Отдельного снимка нет; комплект V4.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/668725dfc554ba98fd1dc2c9b64c5785d0e31ab4bdae158aaaef3b3c47730d6b/v13/AUDIT_RU.md",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 6,
+      "historical_name": "V6",
+      "capability": "Русский язык по уровням",
+      "historical_expectation": "Буквы 78,17%, слоги 63,44%, слова 55%, класс второго предложения 40,63%; разные метрики. Отдельного снимка нет.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/668725dfc554ba98fd1dc2c9b64c5785d0e31ab4bdae158aaaef3b3c47730d6b/v13/AUDIT_RU.md",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 7,
+      "historical_name": "V7",
+      "capability": "Предиктивная гибридная речь",
+      "historical_expectation": "219/320 токенов; без нейронного эксперта те же 219/320. Отдельное отключение банка раннего контекста снижает оценку местоимений 480/480 → 228/480.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/668725dfc554ba98fd1dc2c9b64c5785d0e31ab4bdae158aaaef3b3c47730d6b/v7/README.md",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 8,
+      "historical_name": "V8",
+      "capability": "Физическое связывание ключа и значения",
+      "historical_expectation": "108/108 при дендритном чтении, 35/108 при замороженной пластичности.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/668725dfc554ba98fd1dc2c9b64c5785d0e31ab4bdae158aaaef3b3c47730d6b/v8/README.md",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 9,
+      "historical_name": "V9",
+      "capability": "Перезаписываемая память",
+      "historical_expectation": "53/54 исправленных ассоциаций, 108/108 соседних сохранены; без правила депрессии 11/54 исправлений.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/668725dfc554ba98fd1dc2c9b64c5785d0e31ab4bdae158aaaef3b3c47730d6b/v9/README.md",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 10,
+      "historical_name": "V10",
+      "capability": "Абстрактные отношения",
+      "historical_expectation": "6 912/6 912 на новых графах после алгоритмического выравнивания; не чисто нейронный вывод.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/668725dfc554ba98fd1dc2c9b64c5785d0e31ab4bdae158aaaef3b3c47730d6b/v10/relational_transfer_results.json",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 11,
+      "historical_name": "V11",
+      "capability": "Активное уточнение гипотез",
+      "historical_expectation": "8 640/8 640 в известном классе после двух уточнений; вне класса при том же бюджете 3 703 верных, 2 849 ошибочных, 2 088 отказов.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/668725dfc554ba98fd1dc2c9b64c5785d0e31ab4bdae158aaaef3b3c47730d6b/v11/active_transfer_results.json",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 12,
+      "historical_name": "V12",
+      "capability": "Посимвольный русский генератор",
+      "historical_expectation": "10 062/30 937 символов против 15 193/30 937 у n-граммной базы. Восстановленные веса и воспроизводимый диагностический вывод.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/668725dfc554ba98fd1dc2c9b64c5785d0e31ab4bdae158aaaef3b3c47730d6b/v12/recovery/README_ru.md",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 13,
+      "historical_name": "V13",
+      "capability": "Связь памяти и речи",
+      "historical_expectation": "Сквозной опыт на 100 клетках: физический результат поступает в прежний речевой модуль через явный интерфейс. Масштабный тест отдельно.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/668725dfc554ba98fd1dc2c9b64c5785d0e31ab4bdae158aaaef3b3c47730d6b/v13/README.md",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 14,
+      "historical_name": "V14",
+      "capability": "500 000 клеток и микросюжеты",
+      "historical_expectation": "218/320 токенов, 32/32 завершённых микросюжетов; при сбросе проводимостей 211/320, но perplexity ниже (2,181 против 2,207). Гибридное считывание.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/668725dfc554ba98fd1dc2c9b64c5785d0e31ab4bdae158aaaef3b3c47730d6b/v14/README.md",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 15,
+      "historical_name": "V15",
+      "capability": "Возврат пяти компартментов",
+      "historical_expectation": "Пластичный и замороженный резервуары; восстановление подробной модели V1, без полного переноса химии.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/01ddafb78067d81226a65fb21b19bf6b0407a84334ed38002b7952bd31544af8/v15/pilot.py",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 16,
+      "historical_name": "V16",
+      "capability": "Зрительно-акустические ассоциации",
+      "historical_expectation": "V16.2: 5/6 отложенных сцен, 0/6 после стирания весов (отчёт V17).",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/b6d529d18c52988ecdd4f072f5625d12c74d3e1da88cfb990ba68026cebcb539/v16/refined/core.cpp",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 17,
+      "historical_name": "V17",
+      "capability": "Развивающаяся речь",
+      "historical_expectation": "Моторный акустический образ 5/6 по спектру; удержание после дополнительных предъявлений 10/12 → 9/12. Разборчивость человеком не проверена.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/c1f8813b902c2306469654bc8c94f4484360df6538ade2ca2793e41e03e3c561/v17/README.md",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 18,
+      "historical_name": "V18",
+      "capability": "Консолидация",
+      "historical_expectation": "9/12 исходно; 10/12 после 18 новых предъявлений; 9/12 при 9 новых + 9 повторах. Преимущество репетиции не доказано.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/5728309d9de026d22f6a7f39fa7834240495c8dcc58eaac59f150cd95b22ace4/v18/README.md",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 19,
+      "historical_name": "V19",
+      "capability": "Непрерывный сенсорный мир",
+      "historical_expectation": "Пятикомпартментное ядро, две редакции; наличие ситуаций не равно полному обучению.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/a0152b35dc4f9d0e3df408decaaaa23935248c6bc18e5798b65d20105e1bbfc0/v19/refined/core.cpp",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 20,
+      "historical_name": "V20",
+      "capability": "Глубокая биофизика",
+      "historical_expectation": "8 компартментов × 500 000 клеток = 4 млн; порядка 24 млн синаптических слотов. Корпус 100 000 ситуаций; полного прогона нет.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/d8eb8c6b292df52e483f2b0c14747106f823e67ba304aa70e5d0c68cf10a0578/v20/deep.cpp",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 21,
+      "historical_name": "V21",
+      "capability": "Удержание и динамическое состояние",
+      "historical_expectation": "Равенство продолженной и возобновлённой динамики в отдельном тесте; контрастивный пилот 13/16, после стирания 0/16.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/91725ef1aa2c2baa4315d688eb38c6051dd370fa7bf0e4a874749528ec95685f/v21/README.md",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 22,
+      "historical_name": "V22",
+      "capability": "Реконструкция двухшаговой памяти",
+      "historical_expectation": "Две памяти V9 соединены внешней передачей победившего ансамбля; не автономный физический каскад.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/12c14869b12e514877e4c59d319b08171f838f263ec0696992304068b1473df8/v22/chain_replay.py",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 23,
+      "historical_name": "V23",
+      "capability": "Физическая композиция",
+      "historical_expectation": "500 000 клеток: 3/3 двухшаговых проб; отключение любой связи 0/3. Активны 332 клетки.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/66c3b07ef478e33c369f76832160cd6d6c1f845fc7b97d724ecefdfc59f1a11a/v23/README.md",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 24,
+      "historical_name": "V24",
+      "capability": "Десятишаговое рассуждение",
+      "historical_expectation": "4/4 запросов с корректными промежуточными состояниями, отключения разрушают путь; 8 337 активных клеток из 500 000.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/a51342bb731aa0810a39adbae6b6651a73d80443bd63c6f3862981a80460fa04/v24/README.md",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 25,
+      "historical_name": "V25",
+      "capability": "Структурная пластичность",
+      "historical_expectation": "Образование и перенастройка контактов, физические ассоциации и контроль отключений; инженерные семантические банки.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/a082cf6b2fced076bdf571b6b745777475f0fdfeb316494bf9db15e71621db37/v25/full25.py",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 26,
+      "historical_name": "V26",
+      "capability": "OMEGA MIND: рассуждение → слово",
+      "historical_expectation": "41/48 строгих зрительных описаний; 12/12 отложенных комбинаций рассуждения с речью после 4 настроечных; 6/6 фиксированных полноразмерных сцен. Выученные задержки, заданные роли.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/a499573620d20f15e3dffca3203e9b6bc6834a6f7706b9c290e9bf729ab816bf/v26/README.md",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 27,
+      "historical_name": "V27",
+      "capability": "Факторизованная морфология",
+      "historical_expectation": "72/72 форм существительных, 40/40 глаголов на заданных классах; код в составе V29/V31, отдельная ветка не найдена.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/cdcd385f07d1c2cb85e1c062c644732d42220ee3df6d320cdc21ab86090723e5/v29/apex_bio_v27/morph27.py",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 28,
+      "historical_name": "V28",
+      "capability": "Память и морфология",
+      "historical_expectation": "21/24 в изолированном медленном режиме, 1/12 в потоке с 30-мс интервалами. Компонент в исторической линии, не отдельная ветка.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/cdcd385f07d1c2cb85e1c062c644732d42220ee3df6d320cdc21ab86090723e5/v28/gated28.py",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 29,
+      "historical_name": "V29-R",
+      "capability": "OMEGA CAUSAL MIND (V29-R)",
+      "historical_expectation": "Реконструкция, не точный оригинал V29. 24/24 быстрых и 24/24 консолидированных причинных фраз; непрерывная речь 6/12. 500 000 клеток: 2/2 изолированных запроса.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/cdcd385f07d1c2cb85e1c062c644732d42220ee3df6d320cdc21ab86090723e5/v29/results/summary29.json",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 30,
+      "historical_name": "V30",
+      "capability": "Обучение причинности с задержкой",
+      "historical_expectation": "После 0/1/2/3 наблюдений — 0/2/4/6 правильных из 6; смешанная непрерывная проверка 8/12.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/c755d512ea643b0d72712f582a18e57cbb70ad06557a4217f43a4fd1ea0c91ce/v30/README.md",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 31,
+      "historical_name": "V31",
+      "capability": "OMEGA COGNITION: память + поток",
+      "historical_expectation": "На 7 000 клетках 48/48 в быстрых и консолидированных пробах по историческому аудиту; отдельно 500 000 клеток, 49 018 560 слотов, шесть обучающих записей в интеграционном отчёте; поздний архивный манифест — девять.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/ecf005604d728ddae972f14a1e413293df07fc9eeda229e99f19a3f7c15dee66/v31/integration/README_FOLLOWUP.md",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 32,
+      "historical_name": "V32",
+      "capability": "Активное исследование",
+      "historical_expectation": "17/24 побед с графовым поиском на физических и сырых признаках, случайный контроль 9/24. Поиск реализован программно.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/7f4231d534d351dd926effafb73d1e1b897a388215909efa8413aadcbf7b97cd/v32/explore32_results.json",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 33,
+      "historical_name": "V33",
+      "capability": "Обратное планирование",
+      "historical_expectation": "84/84 в двух исторических пробах на 2 800 клетках; 0/84 при отключении. Ветка восстановлена частично.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/dc7933fd5b07746dddba013ba97a338927095c778f1bfb7a54396e1c1ee5d971/v33/ARCHIVE_STATUS.md",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 34,
+      "historical_name": "V34",
+      "capability": "Физическая рефлексия",
+      "historical_expectation": "Предсказание, ошибка, изменение перехода; два исторических запуска по 22/22 строк критерия, включая контроли. Отдельный полноразмерный пилот.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/6061c3a54d74d1f834d18113cb8314796f49fd8aac7737c759527e67964a8ff0/v34/reflect34.py",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 35,
+      "historical_name": "V35",
+      "capability": "Внутренняя планирующая речь",
+      "historical_expectation": "16/16 исходных и 6/6 пересмотренных фраз; 0/24 при отключениях. Отдельно 75/80 с физическим торможением, 79/80 с программным выключением графа.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/7b8536a32f1c668b54a067350c1e4694c4f1c81c0f867ab741005fa6dee4b780/v35/inner35.py",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 36,
+      "historical_name": "V36",
+      "capability": "Автономное торможение и масштаб 10k",
+      "historical_expectation": "Локальный родитель V36.2 описан в V37. Git-ветка V36 всё ещё указывает на V32: оригинальные исходники версии не опубликованы в ней.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/tree/087f5905f4714387ef2d96c84a4eb5fc9582eba0f55d7322d135720590bf1d19/v36",
+      "status": "source_restored_text_only",
+      "note": "28 text files, original binary evidence and SHA256SUMS still need publication. Four C++ files and README verified by exact readback."
+    },
+    {
+      "version": 37,
+      "historical_name": "V37",
+      "capability": "Химия, миграция и калибровка",
+      "historical_expectation": "78/80 исторических запросов; 80 512 перенесённых контактов; 14/14 изолированных проб; 500k smoke-test 1/1. Три разные версии двигателя, частичная калибровка.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/eb76bd2c0413d9261bd28db5d8b0d7eb4faf7e792c433dd3da0f827d2b81ca30/v37/README.md",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 38,
+      "historical_name": "V38",
+      "capability": "Единое электрохимическое ядро",
+      "historical_expectation": "1 995 908 точно совпавших значений в 10 массивах после восстановления; 24/24 новых многошаговых отношений, отключение 0/16, восстановление 16/16.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/0ec4add588e4b9d2a5a01e85bfeafa34d6a625b9929c771b164ebf47ae5890c1/v38/README_V38.md",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 39,
+      "historical_name": "V39",
+      "capability": "Композиционные словесные цепочки",
+      "historical_expectation": "16/16 на двух мирах, длина 1–5 слов. По одному первому срабатыванию ансамбля; не свободная грамматика.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/c40d315a1244dc7ae62426cc97c95113b1ba4c3456747313a4d17c370713950b/v39/evidence/summary39.json",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 40,
+      "historical_name": "V40",
+      "capability": "Микрорассказы, повторы и морфология",
+      "historical_expectation": "4/4 изолированных рассказов после настройки; непрерывно 5/6; 24/24 новых сочетаний субъект–действие. 40 ситуаций отдельного потока, точное возобновление.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/5ddcf4d8cb2b625dc8a28df242c712c397d34e8a711a470d616dd18f5eb6eede/v40/evidence/verified40.json",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 41,
+      "historical_name": "V41",
+      "capability": "Восприятие → причина → речь",
+      "historical_expectation": "96/96 синтетических описаний в четырёх запусках; после исправления памяти 8/8 эпизодов, 8/8 при паузах 150 мс; физический порядок 8/8 в отдельном тесте.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/02a083b39d6701345a819c3bd39c662a8d9dd24da24fc61fa94db9ba6d73269e/v41/evidence/summary41.json",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 42,
+      "historical_name": "V42",
+      "capability": "Совместная когнитивная память",
+      "historical_expectation": "Четырёхчастный checkpoint, шесть записей нового совместного потока; 366 762 изменённых веса, прежние 16 896 контактов неизменны. 4/4 контрольных описаний до/после/после загрузки.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/03502ee7309f1a462e0b298065c0eef05e436a83f0107ea71a54436fc03ed371/v42/README.md",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 43,
+      "historical_name": "V43",
+      "capability": "Неизвестные задачи планирования",
+      "historical_expectation": "29/32 полных ответов, 7/8 после изменения закона, 16/16 удержания. Визуальный локальный тест 6/12 против алгоритмической базы 9/12.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/8838f77b28f0d3f228585610a309ac29dd8bef8a9a0fff921ab712e0a2be22c8/v43/evidence/summary.json",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 44,
+      "historical_name": "V44",
+      "capability": "Физическая арбитрация действий",
+      "historical_expectation": "50/50 действий и прогнозов, 49/50 полных ответов; 4/4 пересмотров, 8/8 удержания. Пустой вывод засчитывается для достигнутой или недостижимой цели.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/5a7a7bfc0e99f5ba71709531b33266749babcab9506c22eef38be8f8f328f5a3/v44/evidence/summary.json",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 45,
+      "historical_name": "V45",
+      "capability": "Абстрактный перенос + исследование + речь",
+      "historical_expectation": "108/108 исследованных и воспроизведённых переходов; 33/36 точных ответов, 3 воздержания. 93 888 когнитивных контактов на прогон, 4+4 файла checkpoint точны.",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/3576523438174ffb2a4c319b0c789be67f826aa7b7b07c19872cbad096711d4a/v45/evidence/summary_two_runs.json",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 46,
+      "historical_name": "V46",
+      "capability": "Matched local training comparison",
+      "historical_expectation": "33/36 native and equal-time Transformer; host/lookup 33/36",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/4ea6467c648905daadee58c2849a2a8765cb218eeac3460e5925ddf60ecde6ad/benchmarks/v45-transformer-cpu/summary.json",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 47,
+      "historical_name": "V47",
+      "capability": "Fresh composition",
+      "historical_expectation": "63/63 native and 63/63 equal-time Transformer; one pass Transformer 0/63",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/4ea6467c648905daadee58c2849a2a8765cb218eeac3460e5925ddf60ecde6ad/benchmarks/v47-fresh-chain/summary.json",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 48,
+      "historical_name": "V48",
+      "capability": "Continual revision",
+      "historical_expectation": "495/495 native; full replay Transformer 492/495; lookup 495/495",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/4ea6467c648905daadee58c2849a2a8765cb218eeac3460e5925ddf60ecde6ad/benchmarks/v48-continual-relations/summary.json",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 49,
+      "historical_name": "V49",
+      "capability": "Equal ordered exposures",
+      "historical_expectation": "123 presentations: 495/495 vs 103/495; shared replay 495/495 vs 329/495; lookup 495/495",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/4ea6467c648905daadee58c2849a2a8765cb218eeac3460e5925ddf60ecde6ad/benchmarks/v49-equal-presentations/summary.json",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 50,
+      "historical_name": "V50",
+      "capability": "Russian structured and text-only learning",
+      "historical_expectation": "216/216 structured; 48/48 grammar; algorithmic controls also exact",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/4ea6467c648905daadee58c2849a2a8765cb218eeac3460e5925ddf60ecde6ad/benchmarks/v50-russian-50-presentations/summary.json",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 51,
+      "historical_name": "V51",
+      "capability": "Long paragraph recombination",
+      "historical_expectation": "24/24 ordered; 14 novel orders; lookup 24/24; no original prose claim",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/4ea6467c648905daadee58c2849a2a8765cb218eeac3460e5925ddf60ecde6ad/benchmarks/v51-long-russian/summary.json",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 52,
+      "historical_name": "V52",
+      "capability": "Software n-gram diagnostic",
+      "historical_expectation": "Context 8: 24/24 long EOS; 131/144 emitted paragraphs exact training paragraphs; not physical",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/4ea6467c648905daadee58c2849a2a8765cb218eeac3460e5925ddf60ecde6ad/README.md",
+      "status": "software_control_only"
+    },
+    {
+      "version": 53,
+      "historical_name": "V53",
+      "capability": "Reduced diagnostic",
+      "historical_expectation": "No verified standalone report located; not replacement for native solver",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/4ea6467c648905daadee58c2849a2a8765cb218eeac3460e5925ddf60ecde6ad/README.md",
+      "status": "blocked_no_standalone_evidence"
+    },
+    {
+      "version": 54,
+      "historical_name": "V54",
+      "capability": "Original engine structured pilot",
+      "historical_expectation": "30/30 vs 2/30; long training 8/19687 incomplete",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/4ea6467c648905daadee58c2849a2a8765cb218eeac3460e5925ddf60ecde6ad/benchmarks/v54-original-engine/summary.json",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 55,
+      "historical_name": "V55",
+      "capability": "Mode-2 fix and resumable training",
+      "historical_expectation": "64/19687; roundtrip 4/4; no final paired score",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/4ea6467c648905daadee58c2849a2a8765cb218eeac3460e5925ddf60ecde6ad/benchmarks/v55-resumable-full-engine/summary.json",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 56,
+      "historical_name": "V56",
+      "capability": "Event-indexing optimization",
+      "historical_expectation": "24-pair equivalence 4/4 files, historical speedup 2.26x",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/4ea6467c648905daadee58c2849a2a8765cb218eeac3460e5925ddf60ecde6ad/benchmarks/v57-exact-engine-continuation/summary.json",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 57,
+      "historical_name": "V57",
+      "capability": "Exact source optimization",
+      "historical_expectation": "415/19687 historical; original checkpoint not recovered; V57-R rebuilt",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/4ea6467c648905daadee58c2849a2a8765cb218eeac3460e5925ddf60ecde6ad/benchmarks/v57-exact-engine-continuation/summary.json",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 58,
+      "historical_name": "V58",
+      "capability": "Episode-conditioned inner speech",
+      "historical_expectation": "16/16 held-out, 8/8 checkpoints, 10/10 replay, 16/16 retained, 4/4 new",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/4ea6467c648905daadee58c2849a2a8765cb218eeac3460e5925ddf60ecde6ad/benchmarks/v58-context-memory/summary.json",
+      "status": "historical_reference_not_unified_rerun"
+    },
+    {
+      "version": 59,
+      "historical_name": "V59",
+      "capability": "Sentence-boundary inhibition",
+      "historical_expectation": "Reported 16/16 vs 8/16 without inhibition; original archive not found; unverified",
+      "evidence": "https://github.com/Shtenco/synergy_biocomputer/blob/4ea6467c648905daadee58c2849a2a8765cb218eeac3460e5925ddf60ecde6ad/README.md",
+      "status": "blocked_original_missing"
+    }
+  ],
+  "v60": {
+    "checkpoint_migration": {
+      "from": 64,
+      "to": 66,
+      "native_files_equal": 4,
+      "physical_equal": true,
+      "updates": 239503093,
+      "invalid_steps": 0
+    },
+    "context_on_indexed_engine": {
+      "seeds": [
+        58111,
+        58121
+      ],
+      "rows_equal": [
+        28,
+        28
+      ],
+      "checkpoint_files_equal": [
+        8,
+        8
+      ],
+      "replay_correct": [
+        10,
+        10
+      ],
+      "roundtrip_files": [
+        8,
+        8
+      ],
+      "retained": [
+        16,
+        16
+      ],
+      "new": [
+        4,
+        4
+      ],
+      "old_graph_exact": true,
+      "bank_updates": 47353,
+      "invalid_steps": 0,
+      "scope": "Separate 10000-cell V58 experiments using rebuilt V57 indexed binary; not joint state with lexical run."
+    },
+    "long_corpus": {
+      "latest_verified_cursor": 90,
+      "total": 19687,
+      "completed_documents": 0,
+      "total_documents": 50,
+      "epochs": 0,
+      "scope": "Original V55 corpus protocol on rebuilt indexed engine, not recovery of historical 415 checkpoint."
+    }
+  }
+}
