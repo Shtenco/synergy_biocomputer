@@ -1,0 +1,238 @@
+{
+  "version": "V65-R",
+  "scope": "Reconstructed V63 line; original V64 pair-511 state unavailable. Full unchanged V62 solver. Finite engineered world and learned candidate-goal associations, not free language or AGI.",
+  "cells": 58700,
+  "compartments": 469600,
+  "training": {
+    "recovered_cursor": 415,
+    "previous_reported_cursor": 511,
+    "cursor": 608,
+    "planned_pairs": 19687,
+    "documents": 1,
+    "planned_documents": 50,
+    "cognitive_contacts": 139648,
+    "graph_contacts": 283520,
+    "invalid_steps": 0,
+    "missing_teacher_spikes": 0,
+    "spiking_cells": 16895,
+    "weight_update_events": 1888387158,
+    "training_s": 395.5835289349984
+  },
+  "candidate_goal": {
+    "learned_mapping": [
+      [
+        3,
+        2
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "recurrence_contacts": 1600,
+    "association_contacts": 512,
+    "preservation_at_insertion": {
+      "local": 939200,
+      "bridge": 1878400,
+      "bank": 2817600,
+      "changed_old_weights": 0,
+      "changed_old_presynaptic_ids": 0
+    },
+    "at512": {
+      "plan": [
+        4,
+        4
+      ],
+      "strict": [
+        4,
+        4
+      ],
+      "candidate": [
+        4,
+        4
+      ]
+    },
+    "at512_goal_link_cut": {
+      "plan": [
+        4,
+        4
+      ],
+      "strict": [
+        4,
+        4
+      ],
+      "candidate": [
+        2,
+        4
+      ]
+    },
+    "at544": {
+      "plan": [
+        4,
+        4
+      ],
+      "strict_after_quench": [
+        4,
+        4
+      ],
+      "candidate": [
+        4,
+        4
+      ],
+      "memory_cut_plan": [
+        1,
+        4
+      ],
+      "position_spikes_memory_cut": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "at608": {
+      "plan": [
+        4,
+        4
+      ],
+      "strict_before_phase": [
+        3,
+        4
+      ],
+      "strict_after_phase": [
+        4,
+        4
+      ],
+      "candidate": [
+        4,
+        4
+      ],
+      "position_spikes_after_3ms": [
+        112,
+        110,
+        104,
+        96
+      ],
+      "idle_speech": 0
+    },
+    "external_gap_ms": 60
+  },
+  "phase_quench": {
+    "added_contacts": 3520,
+    "earlier_boundary": true
+  },
+  "historical": {
+    "plan": [
+      8,
+      8
+    ],
+    "strict": [
+      8,
+      8
+    ],
+    "lexical": [
+      4,
+      4
+    ],
+    "predictions": [
+      2,
+      2
+    ],
+    "exploration_exhausted": true,
+    "roundtrip": [
+      4,
+      4
+    ]
+  },
+  "release_experimental": {
+    "cursor": 544,
+    "selected_gains": [
+      0.1,
+      0.55
+    ],
+    "tuning_release_scores": [
+      [
+        0,
+        4
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "related_forward_reverse_alternate_release": [
+      12,
+      12
+    ],
+    "plan": [
+      11,
+      12
+    ],
+    "strict": [
+      9,
+      12
+    ],
+    "forward_release_latency_after_EOS_ms": [
+      2.5,
+      2.5
+    ],
+    "accepted_as_primary": false
+  },
+  "engine_sha256": "dca780cff4cc7e4b871c4019c46b3947af6ba8e161fe525cae8b6ef85d26f5c4",
+  "engine_source_sha256": "95266aa69e7cb2177f51d91ec280474914198804581383207e4a37723c2fc70f",
+  "primary_checkpoint": {
+    "base.bin": "92648a95d454e203130c61b2f3fe7d2e8b7ec2b8ca6f7d173653d646c5bb80fc",
+    "graph.bin": "be1cfa0258694a5d3aa4c8914e8604df86f22c4a932353a400cdbfc64d5e129e",
+    "chem.bin": "a8b7d175aab5516efd679e1e4ad1e02f0c13d2601003290d9aee132f704fdd63",
+    "bank.bin": "92d58e3e7e9a858b145fb7c8a60ea6c7711bcf1b6993234646f3dd85a73ebfb7",
+    "steps.json": "11b1d2fbd9be9d5237296963a7169c01bad10c5bc31d06108f72e73433777716"
+  },
+  "release_checkpoint": {
+    "base.bin": "b57d743dd9c25ea82c53648f0a1f3d07b3f61f67c10eee4c858f6e2a45a7616b",
+    "graph.bin": "d5223ea9bf44368318e7df6f560e460678fb5d205103962125e323e5b7914227",
+    "chem.bin": "48c064bab4144dbcde5d39299d8e1db990639538d9c09f7a99edcecfeecebfe3",
+    "bank.bin": "ab738eb627522dc847e580509aee15547b90552ccdd9d729275a52d504d29810",
+    "steps.json": "9f299a2ac86af9c56830d305a2faf810895b56a048b00b8ba2b0dd7172ffa4f8"
+  },
+  "archives": [
+    {
+      "name": "SYNERGY_V65_PRIMARY_608.zip",
+      "bytes": 69224483,
+      "verified_payload_files": 86,
+      "sha256": "b1258ffe2a93ba931195a00984ad4466bb14d3d7f46d770be516ac18eb5bb590",
+      "on_github": false
+    },
+    {
+      "name": "SYNERGY_V65_RELEASE_EXPERIMENT_544.zip",
+      "bytes": 68915951,
+      "verified_payload_files": 7,
+      "sha256": "2922e6f64d338a0b96bd7745229a03bdbef6bbe076452659499a49c45414cc00",
+      "on_github": false
+    }
+  ],
+  "source_sha256": {
+    "recover65.py": "1274d5e54550655d0d7606ebc6d53179d80d964f5eb7f187282d7f5db305e57c",
+    "goal65.py": "6a74e403992c2800a57dfbf549a0edf631459281649b43242f15fe88eddafa91",
+    "restore65.py": "a1214e4b4ebc02adb53a17d4d3fa93d9e4c698bcfb9e833d1f901f62be8d82bc",
+    "train65.py": "1cd65244b8830e59bdac5e6dc08c64114ba2ced157df9352ff14341e87b5bb4a",
+    "quench65.py": "8d410764414d2533804cecc93aa8644e2ae1a30bb10660a38d397a0d2bd38aec",
+    "next65.py": "4b2549eab40df6d60204c43d0f87ebc9996483e38b26549812a1b7974b1ffa0e",
+    "release_control65.py": "f26fe0808bc600f096140ba210365560d7110e8d733802a7df9ff4ad2662b57e",
+    "phase65.py": "0c1e85f9ee38b35cc8a5d3aabc63e16d3daef36f78bd31a8aa44493b889ccc1f",
+    "regress65.py": "a3403f38f946ee205d533b6b05ab42f016fd09071a3f0492a9bc022ba4757d7e"
+  },
+  "limitations": [
+    "No original V64 snapshot; reconstruction from V63.",
+    "Original lexical teacher resets, and specialized cognitive contacts frozen during lexical training.",
+    "Related finite engineered probes; two externally demonstrated next-goal associations, no independent goal generator or second complete planning cycle.",
+    "No full corpus, free prose, matched Transformer comparison or AGI."
+  ]
+}
