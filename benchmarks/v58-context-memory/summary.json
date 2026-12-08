@@ -1,0 +1,66 @@
+{
+  "scope": "Verified archived V58 results, compact transcription. Original V45 C++ solver unchanged. Two fresh 10,000-cell networks; engineered V44/V35 planning topology, four transitions and four episode-goal observations per seed. Not a matched Transformer test or free prose.",
+  "seeds": [
+    58111,
+    58121
+  ],
+  "engine_source_sha256": "0063a011109b8f0de7a2376f12c0e9c9291da15dc2a7e6265423b2bedbb60fdc",
+  "engine_binary_sha256": "617e49800f07d97a5115410508ce2f2319934c1cf4ac1d1c4f6f32aaf151217e",
+  "cells_per_run": 10000,
+  "compartments_per_run": 80000,
+  "contacts_per_run": 37376,
+  "bank_updates": [
+    23031,
+    24322
+  ],
+  "aggregate": {
+    "heldout": [
+      16,
+      16
+    ],
+    "restored": [
+      2,
+      2
+    ],
+    "cuts": [
+      0,
+      6
+    ],
+    "checkpoint_files": [
+      8,
+      8
+    ],
+    "replays": [
+      10,
+      10
+    ],
+    "short_pulse": [
+      4,
+      4
+    ],
+    "continuous": [
+      2,
+      2
+    ],
+    "retained": [
+      16,
+      16
+    ],
+    "new": [
+      4,
+      4
+    ],
+    "invalid_compartment_steps": 0,
+    "old_graph_exact": true
+  },
+  "archive": {
+    "name": "SYNERGY_V58_CONTEXT_MEMORY.zip",
+    "sha256": "cfc2828fecfd92ac34dc7a551df528cbc9371a10d63b685694ad0fa295376912",
+    "full_on_github": false
+  },
+  "sources_sha256": {
+    "context58.py": "0015f48273450e0a2defc93de709d21871d20ec79133270dfc126b47b103b159",
+    "replay58.py": "9a46086a6fe5409b58f0879503c6ed1b903c2a77fe53deb338c463d259826bff",
+    "continual58.py": "2eb73a467622c55348f079c5ab1dcbd2aa41a6c221e4cf06c95639d5ee5b73f8"
+  }
+}
