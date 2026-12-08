@@ -1,0 +1,126 @@
+{
+  "version": "V63",
+  "scope": "Unchanged full V62 electrochemical solver; finite engineered world and grammar, no free language or AGI claim",
+  "cells": 58700,
+  "compartments": 469600,
+  "training": {
+    "prior_cursor": 256,
+    "cursor": 415,
+    "planned_pairs": 19687,
+    "completed_documents": 1,
+    "planned_documents": 50,
+    "training_s_cumulative": 308.7920384359981,
+    "weight_update_events": 1517318848,
+    "distinct_spiking_cells": 12065,
+    "invalid_compartment_steps": 0,
+    "missing_teacher_spikes": 0,
+    "cognitive_contacts_preserved": 127104,
+    "cognitive_weights_exact": true,
+    "native_base_bridge_bank_learning": true,
+    "specialized_cognitive_learning_during_lexical_training": false
+  },
+  "regression_before_tuning": {
+    "exact": [
+      8,
+      8
+    ],
+    "strict_silent": [
+      7,
+      8
+    ],
+    "lexical": [
+      4,
+      4
+    ],
+    "prediction": [
+      2,
+      2
+    ]
+  },
+  "quench": {
+    "added_contacts": 3456,
+    "total_graph_contacts": 229120,
+    "existing_contact_weight_multiset_preserved": true,
+    "terminal_repeats": 6,
+    "tau_ms": 6,
+    "exact": [
+      8,
+      8
+    ],
+    "strict_silent": [
+      8,
+      8
+    ],
+    "tuning_set_reused": true,
+    "roundtrip": [
+      4,
+      4
+    ]
+  },
+  "continuous": {
+    "normal": {
+      "exact": [
+        4,
+        4
+      ],
+      "strict_silent": [
+        4,
+        4
+      ],
+      "idle_speech": 0,
+      "idle_selectors": 0
+    },
+    "both_3ms": {
+      "exact": [
+        1,
+        4
+      ],
+      "strict_silent": [
+        1,
+        4
+      ]
+    },
+    "episode_3ms_position_12ms_interrupted": {
+      "exact": [
+        3,
+        3
+      ],
+      "strict_silent": [
+        2,
+        3
+      ],
+      "planned": 4
+    },
+    "gap_ms": 60,
+    "reset_between": false,
+    "mode_changed_between": false,
+    "external_cue_timing": true
+  },
+  "checkpoint": {
+    "base.bin": "2ea7659b6814d01fa6cc2b1e5788cda8db953ce82aa9f2400d982bba2e394bfd",
+    "graph.bin": "071f7b4f1e0a7a9552726f59ab1a6a75c5b44353ce5ba94d9f86478815ca7655",
+    "chem.bin": "99fb9a86496a53b59a99ca3310d5e2f4ad22919f8a2f5da335c6fb1d1567aa88",
+    "bank.bin": "f04b3ebc0e0c88401c86923c10b28334bc975cdc8df1599857d11c14ec4a4834",
+    "steps.json": "00849dd352b6fc1dced097b1ed22c0ad07123ed2c9cc46c1bdefb391e45f356f"
+  },
+  "source_sha256": "95266aa69e7cb2177f51d91ec280474914198804581383207e4a37723c2fc70f",
+  "engine_sha256": "dca780cff4cc7e4b871c4019c46b3947af6ba8e161fe525cae8b6ef85d26f5c4",
+  "new_driver_sha256": {
+    "quench63.py": "a98ba20a21997ed2d59dd098c9f90ced215643a3e03e03cb5deb5e6851595a15",
+    "continuous63.py": "0bace2e2db00d065f307ffa0cd85fb7171dc4c13d1874238d5e8472ab7859ae6"
+  },
+  "archive": {
+    "name": "SYNERGY_V63_CONTINUATION.zip",
+    "sha256": "366f0a809bd327c279c4d787263c3944ca6defe4ce8e41a82db5f440054295ec",
+    "verified_payload_files": 32,
+    "requires": "SYNERGY_V62_EXPANDED_CONTINUOUS.zip",
+    "on_github": false
+  },
+  "limitations": [
+    "one finite engineered world and grammar",
+    "eight reused tuning probes",
+    "full corpus incomplete; no matched Transformer or free prose",
+    "external cue timing, teacher resets, frozen cognitive contacts during lexical teaching",
+    "short-pulse memory-only chain interrupted after 3 of 4"
+  ]
+}
