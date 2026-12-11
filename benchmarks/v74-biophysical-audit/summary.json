@@ -1,0 +1,147 @@
+{
+  "version": "V74-audit",
+  "parent_cursor": 2071,
+  "intermediate_cursor": 2103,
+  "cursor": 2135,
+  "planned_pairs": 19687,
+  "completed_documents": 5,
+  "next_document_boundary": 2368,
+  "cells": 60700,
+  "compartments": 485600,
+  "graph_contacts": 529216,
+  "cognitive_contacts": 217408,
+  "cognitive_weights_exact": true,
+  "invalid_steps": 0,
+  "missing_teacher_spikes": 0,
+  "weight_update_events": 4839599143,
+  "new_weight_update_events": 124647592,
+  "distinct_spiking_cells": 33389,
+  "engine_sha256": "dca780cff4cc7e4b871c4019c46b3947af6ba8e161fe525cae8b6ef85d26f5c4",
+  "source_sha256": "95266aa69e7cb2177f51d91ec280474914198804581383207e4a37723c2fc70f",
+  "checkpoint": {
+    "base.bin": "1cb892eb162a34171cc86b6a3fb1a8e38a2263f89e314572f3dbffaaae53bc70",
+    "graph.bin": "e7802af0d666bab667a403b032fd47462efe1d12508b4807b1c10c252c0fab67",
+    "chem.bin": "fedab1abef149d23280c19d0d33385bfa3fa8d4f2b8c154d244ab38be3539c5f",
+    "bank.bin": "ec74b709cc7453519641c5ccf69a00c2320f34d481a4931937cb54c55c1b531d",
+    "steps.json": "7e7bd0868119c3c7d2682030cca071704630752ddca13560eaf606d50a170b37"
+  },
+  "historical": {
+    "exact": [
+      8,
+      8
+    ],
+    "strict": [
+      8,
+      8
+    ],
+    "predictions": [
+      2,
+      2
+    ],
+    "lexical_exact": [
+      2,
+      4
+    ],
+    "roundtrip": [
+      4,
+      4
+    ]
+  },
+  "routes": {
+    "cursor": 2103,
+    "first_exact": [
+      2,
+      2
+    ],
+    "second_actions_and_predictions": [
+      2,
+      2
+    ],
+    "full_second": [
+      1,
+      2
+    ],
+    "strict_terminal": [
+      0,
+      2
+    ],
+    "late_observed_spikes": [
+      752,
+      855
+    ],
+    "eos_ms": [
+      [
+        27,
+        120.5
+      ],
+      [
+        25.5,
+        127
+      ]
+    ],
+    "later_links_disabled": 154,
+    "route0_trace_exact": true,
+    "observation_ms": 200
+  },
+  "chemistry": {
+    "cursor": 2135,
+    "only_optional_transmitter_cycle_disabled": true,
+    "on_exact": [
+      4,
+      4
+    ],
+    "off_exact": [
+      4,
+      4
+    ],
+    "tokens_on": [
+      14,
+      14
+    ],
+    "tokens_off": [
+      14,
+      14
+    ],
+    "different_sampled_traces": [
+      4,
+      4
+    ],
+    "max_relative_mass_error": 3.54040665720762e-13,
+    "first_final_max_ca_uM": [
+      0.17140595614910126,
+      0.1682160645723343
+    ]
+  },
+  "audit": {
+    "fixed_main": "174f5ac99c3476092ab57d3060b89699b5484bc7d6be62fdafb8f4315503327f",
+    "branches": 33,
+    "branch_file_entries": 8185,
+    "all_trees_complete": true,
+    "all_unique_blobs_read": false,
+    "all_historical_experiments_rerun": false,
+    "local_python_paths": 75,
+    "local_json_paths": 529,
+    "available_zip_archives": 15,
+    "verified_prior_manifest_entries": 664,
+    "corpus_unique_paragraphs": 48,
+    "corpus_prompt_families": 4,
+    "vocabulary": 1416
+  },
+  "archives": [
+    {
+      "name": "SYNERGY_V74_PRIMARY_2135.zip",
+      "bytes": 76273106,
+      "sha256": "4b914118d99eb1ac29eb20a5c5f2ed6177bdb6c8ad9e944d836d316a656d3c42",
+      "verified_files": 45,
+      "on_github": false
+    },
+    {
+      "name": "SYNERGY_V74_ROUTE_STATE_2103.zip",
+      "bytes": 76180335,
+      "sha256": "08ba52bdda1ce69ce85a7970cec1e2727c5f29275157bef472fdffd3f04ffae0",
+      "verified_files": 6,
+      "on_github": false
+    }
+  ],
+  "scope": "Full original solver unchanged. Historical audit and continuation, not native contrastive learning, general language or superintelligence."
+}
