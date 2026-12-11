@@ -1,0 +1,245 @@
+{
+  "version": "V71",
+  "parent_cursor": 1571,
+  "pre_context_cursor": 1664,
+  "cursor": 1728,
+  "planned_pairs": 19687,
+  "new_pairs": 157,
+  "completed_documents": 4,
+  "planned_documents": 50,
+  "next_document_boundary": 1991,
+  "cells": 60700,
+  "compartments": 485600,
+  "graph_contacts": 479808,
+  "cognitive_contacts": 217408,
+  "cognitive_weights_exact": true,
+  "circuit_added_contacts": 60352,
+  "missing_teacher_spikes": 0,
+  "invalid_steps": 0,
+  "distinct_spiking_cells": 28737,
+  "weight_update_events": 4044588829,
+  "new_weight_update_events": 315817040,
+  "training_s_added": 91.14307338700519,
+  "training_s_cumulative": 972.9206243520031,
+  "engine_sha256": "dca780cff4cc7e4b871c4019c46b3947af6ba8e161fe525cae8b6ef85d26f5c4",
+  "engine_source_sha256": "95266aa69e7cb2177f51d91ec280474914198804581383207e4a37723c2fc70f",
+  "checkpoint": {
+    "base.bin": "3b3f9af60b7a284a98bc55afba40ae3fa45a713bc0630f1f287559fadf850635",
+    "graph.bin": "5f0fec501da9e25bb03780d220bd696aced79038e220db993486bc43dded93b7",
+    "chem.bin": "d991590b00d59178c959f10c829b65c1cf80d2f70b2abe4ec6f816ab0af52813",
+    "bank.bin": "a91619bce04ff90c69357c17ede9d122c67c525cb17d9707f6cdf58cf3ad5fa9",
+    "steps.json": "22f1bfeb305dd0aec96164bf2cb0edee04bba9fb6061015cbf9437af28ca70ab"
+  },
+  "word_registers": {
+    "previous": 13,
+    "current": 13,
+    "outputs": 10,
+    "learned_contexts": 14
+  },
+  "design": {
+    "seed": 711664,
+    "eligible_contexts": 708,
+    "candidate_families": 178,
+    "paths": [
+      [
+        "на",
+        "месте",
+        "и",
+        "посмотреть"
+      ],
+      [
+        "ценится",
+        "повторяемый",
+        "и",
+        "понятный",
+        "сигнал",
+        "."
+      ],
+      [
+        "не",
+        "сводится",
+        "к",
+        "мощности",
+        "лампы",
+        "."
+      ],
+      [
+        "принесла",
+        "тетрадь",
+        "к",
+        "калитке",
+        "и",
+        "сделала"
+      ]
+    ]
+  },
+  "tuning": {
+    "shared_output": [
+      0,
+      4
+    ],
+    "separate_identity": [
+      0,
+      4
+    ],
+    "separate_roles": [
+      3,
+      4
+    ],
+    "competition": [
+      4,
+      4
+    ],
+    "first_current_only": [
+      3,
+      4
+    ],
+    "lower_gain_chains": [
+      4,
+      4
+    ],
+    "lower_gain_cut": [
+      4,
+      4
+    ],
+    "lower_gain_current_only": [
+      4,
+      4
+    ],
+    "lower_gain_mismatch": [
+      4,
+      4
+    ],
+    "parameters": [
+      3,
+      true,
+      3,
+      true,
+      0.45,
+      0.1
+    ],
+    "competition_parameters": [
+      36,
+      0.4,
+      1,
+      true
+    ]
+  },
+  "final": {
+    "cursor": 1728,
+    "chains": [
+      4,
+      4
+    ],
+    "tokens": [
+      14,
+      14
+    ],
+    "terminal_period": [
+      2,
+      2
+    ],
+    "observation_ms": 90,
+    "initial_input_ms": 6,
+    "external_inputs_after_initial": 0,
+    "resets_between_words": 0,
+    "times_ms": [
+      [
+        17,
+        36
+      ],
+      [
+        17.5,
+        34,
+        51,
+        67
+      ],
+      [
+        18.5,
+        33.5,
+        49.5,
+        70
+      ],
+      [
+        18,
+        35.5,
+        52.5,
+        68.5
+      ]
+    ],
+    "independent_trained_pairs": [
+      14,
+      14
+    ],
+    "untrained_pair_rejection": [
+      14,
+      14
+    ],
+    "probe_ms": 30,
+    "probe_seed": 711728
+  },
+  "historical": {
+    "plan": [
+      8,
+      8
+    ],
+    "strict": [
+      8,
+      8
+    ],
+    "old_positive_motor": [
+      8,
+      8
+    ],
+    "prediction": [
+      2,
+      2
+    ],
+    "lexical_exact": [
+      2,
+      4
+    ],
+    "old_targets_retained": [
+      4,
+      4
+    ],
+    "new_taught_associations": [
+      [
+        "story|сад",
+        "К"
+      ],
+      [
+        "сад",
+        "с"
+      ]
+    ],
+    "roundtrip": [
+      4,
+      4
+    ]
+  },
+  "archives": [
+    {
+      "name": "SYNERGY_V71_PRIMARY_1728.zip",
+      "bytes": 76062919,
+      "sha256": "9d1d8c9d4aa833c8f795c6c4c982ce8c68de8938343b10df457ac3c46fdf949f",
+      "verified_files": 106,
+      "on_github": false
+    },
+    {
+      "name": "SYNERGY_V71_PRECONTEXT_1664.zip",
+      "bytes": 75667071,
+      "sha256": "4ae654ddb1f762c350f26823aa6c73dd1479c17ca69ec6cd23aa930831fc2ecb",
+      "verified_files": 7,
+      "on_github": false
+    },
+    {
+      "name": "SYNERGY_V71_BENCH_1664.zip",
+      "bytes": 75715241,
+      "sha256": "02a1e3664896273edc67cdc8de034ea647e90761e41cdce141d203624ee20fce",
+      "verified_files": 7,
+      "on_github": false
+    }
+  ],
+  "scope": "Finite corpus-derived engineered context and motor topology, native learned context-to-post associations. Unseen pairs are rejection tests; not free language. EOS punctuation uses an engineered no-replay rule. Long-horizon V67 regressions and full V70 negative suite not retested. No full corpus or matched Transformer comparison."
+}
