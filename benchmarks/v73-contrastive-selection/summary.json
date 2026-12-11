@@ -1,0 +1,143 @@
+{
+  "version": "V73",
+  "parent_cursor": 2007,
+  "cursor": 2071,
+  "planned_pairs": 19687,
+  "completed_documents": 5,
+  "planned_documents": 50,
+  "cells": 60700,
+  "compartments": 485600,
+  "cognitive_contacts": 217408,
+  "graph_contacts": 516928,
+  "cognitive_weights_exact": true,
+  "invalid_steps": 0,
+  "missing_teacher_spikes": 0,
+  "weight_update_events": 4714951551,
+  "new_weight_update_events": 124647995,
+  "distinct_spiking_cells": 32231,
+  "checkpoint": {
+    "base.bin": "679511450e6e39b6fd7d2ce7f93c31e15de5758a39771de6c29afaf9716a22a3",
+    "graph.bin": "9693b6afafed317019d07d4a65dd3022542172b47dd88cb0b3df605397418652",
+    "chem.bin": "c00d6da2c7f07c21c6ae24919a27c0fa7d0ab02a9f08ecf8dd620ce19619bb96",
+    "bank.bin": "30026a04d546f432db11e1d082e5da1178b7a438120ade7c7c6f01432e6ffd61",
+    "steps.json": "9d8fcfab4a7f21430f49e7370ea1f052e35f595d4184f03d118c6563bd62b576"
+  },
+  "engine_sha256": "dca780cff4cc7e4b871c4019c46b3947af6ba8e161fe525cae8b6ef85d26f5c4",
+  "source_sha256": "95266aa69e7cb2177f51d91ec280474914198804581383207e4a37723c2fc70f",
+  "historical": {
+    "plan": [
+      8,
+      8
+    ],
+    "strict": [
+      8,
+      8
+    ],
+    "chains": [
+      4,
+      4
+    ],
+    "lexical_exact": [
+      2,
+      4
+    ],
+    "lexical_identical_to_V72": true,
+    "predictions": [
+      2,
+      2
+    ],
+    "roundtrip": [
+      4,
+      4
+    ]
+  },
+  "physical_pilot": {
+    "scope": "Separate fresh solver, imported V72 graph, offline margin fit to observed spikes, native signed readout and lateral inhibition. Not native STDP.",
+    "train_contexts": 200,
+    "output_labels": 88,
+    "shared_context_ensembles": 100,
+    "contacts": 1111872,
+    "selected_gain": 0.4,
+    "selected_veto": 2,
+    "baseline": {
+      "top1": [
+        10,
+        12
+      ],
+      "unique_exact": [
+        0,
+        12
+      ],
+      "mean_candidates": 16.75
+    },
+    "margin": {
+      "top1": [
+        12,
+        12
+      ],
+      "unique_exact": [
+        11,
+        12
+      ]
+    },
+    "margin_veto": {
+      "top1": [
+        12,
+        12
+      ],
+      "unique_exact": [
+        12,
+        12
+      ],
+      "mean_candidates": 1
+    },
+    "held_out": {
+      "top1": [
+        0,
+        12
+      ],
+      "wrong_nonempty": 11,
+      "silent": 1
+    },
+    "negative_controls_silent": [
+      3,
+      3
+    ]
+  },
+  "numerical_reference": {
+    "training": 200,
+    "held_out": 40,
+    "baseline": [
+      116,
+      1,
+      4
+    ],
+    "margin": [
+      198,
+      1,
+      5
+    ],
+    "morphology": [
+      200,
+      2,
+      5
+    ],
+    "joint": [
+      200,
+      2,
+      9
+    ],
+    "columns": [
+      "trained_top1",
+      "held_out_top1",
+      "held_out_top5"
+    ]
+  },
+  "archive": {
+    "name": "SYNERGY_V73_PRIMARY_2071.zip",
+    "bytes": 78000820,
+    "sha256": "9ff0f657fc4247bcac25da9b35c7d90989f85f55617d292cb098f63f8bf921c3",
+    "verified_files": 43,
+    "on_github": false
+  }
+}
