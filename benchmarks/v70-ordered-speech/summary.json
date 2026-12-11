@@ -1,0 +1,233 @@
+{
+  "version": "V70",
+  "parent_cursor": 1204,
+  "cursor": 1571,
+  "planned_pairs": 19687,
+  "new_pairs": 367,
+  "completed_documents": 4,
+  "planned_documents": 50,
+  "cells": 60700,
+  "compartments": 485600,
+  "remapped_graph_contacts": 379520,
+  "primary": {
+    "graph_contacts": 401536,
+    "cognitive_contacts": 157056,
+    "cognitive_weights_exact": true,
+    "distinct_spiking_cells": 27138,
+    "weight_update_events": 3728771789,
+    "invalid_steps": 0,
+    "missing_teacher_spikes": 0,
+    "files": {
+      "base.bin": "3912141eb69ac5c4f776ad5d5ec3ace068be37e35460edf343817b4ae98b4e7e",
+      "graph.bin": "862609433dec22810cd663780afed4278c2ef86f58f9245de39fdc580515af11",
+      "chem.bin": "363bc634b429535e1f73720d8d5afb9939275bdb0aa68445b34ab73623f6004e",
+      "bank.bin": "98f9acbe11878d097cb7f39f7400057896b2902c756f170672f105938396f9de",
+      "steps.json": "5062cfd95948f157be26cb727971303dec22be6523791a34d5a3153d04fc40f9"
+    }
+  },
+  "experimental": {
+    "graph_contacts": 447616,
+    "cognitive_contacts": 203136,
+    "initial_pulse_ms": 6,
+    "observation_ms": 120,
+    "reset_between_words": 0,
+    "external_cues_after_initial": 0,
+    "burst_metric_correct": [
+      8,
+      8
+    ],
+    "legacy_per_bin_correct": [
+      7,
+      7
+    ],
+    "cut_words": [
+      1,
+      1
+    ],
+    "files": {
+      "base.bin": "4b40b404c1ca4267c11415ce86b4806da143edd4690e4978ac41ba02eec9f932",
+      "graph.bin": "d937ccd2e726678a34b91bcf36bbc6fc6d83e85bd52b083b0eb3c31bb66307a9",
+      "chem.bin": "003de4843c93b0427d37f72d38ccd323c3f013d17f89ee94e590746f58acc6a5",
+      "bank.bin": "cee280a034e8e809d92314aaafbc5bcaafa9e3f7968e51363bf88cf875f5deb5",
+      "steps.json": "5062cfd95948f157be26cb727971303dec22be6523791a34d5a3153d04fc40f9"
+    },
+    "spans": [
+      [
+        "но",
+        "затем",
+        "она",
+        "замечала",
+        "новый",
+        "лист",
+        "или",
+        "другое",
+        "положение",
+        "стебля"
+      ],
+      [
+        "В",
+        "противном",
+        "случае",
+        "даже",
+        "яркий",
+        "источник",
+        "света",
+        "может",
+        "оказаться",
+        "плохим"
+      ]
+    ]
+  },
+  "isolated_ordered_context": [
+    32,
+    32
+  ],
+  "joint": {
+    "lexical": [
+      0,
+      8
+    ],
+    "joint": [
+      5,
+      8
+    ],
+    "veto": [
+      6,
+      8
+    ],
+    "veto_unique": [
+      4,
+      8
+    ],
+    "motor_unique": [
+      8,
+      8
+    ]
+  },
+  "motor_validation_at_1424": [
+    24,
+    24
+  ],
+  "motor_validation_at_1571": [
+    24,
+    24
+  ],
+  "historical": [
+    8,
+    8
+  ],
+  "strict_silence": [
+    8,
+    8
+  ],
+  "lexical_exact": [
+    3,
+    4
+  ],
+  "prediction": [
+    2,
+    2
+  ],
+  "roundtrip": {
+    "primary": [
+      4,
+      4
+    ],
+    "experimental": [
+      4,
+      4
+    ]
+  },
+  "comparison_at_1284": {
+    "groups": [
+      "trained_single",
+      "trained_ambiguous",
+      "future_novel_context"
+    ],
+    "n_per_group": 20,
+    "native_top1": [
+      20,
+      2,
+      5
+    ],
+    "bigram_top1": [
+      20,
+      1,
+      5
+    ],
+    "ngram4_top1": [
+      20,
+      20,
+      4
+    ],
+    "host_hybrid_top1": [
+      20,
+      13,
+      4
+    ],
+    "transformer_one_epoch": [
+      [
+        2,
+        1,
+        2
+      ],
+      [
+        2,
+        1,
+        3
+      ],
+      [
+        2,
+        1,
+        3
+      ]
+    ],
+    "transformer_twenty_epochs": [
+      [
+        20,
+        20,
+        1
+      ],
+      [
+        20,
+        20,
+        2
+      ],
+      [
+        20,
+        20,
+        3
+      ]
+    ]
+  },
+  "archives": [
+    {
+      "name": "SYNERGY_V70_PRIMARY_1571.zip",
+      "bytes": 75802934,
+      "sha256": "556e38c6666940cfb14558c94f6aa3ac9f13215aec862f1caba82b8614192e1f",
+      "verified_files": 121,
+      "on_github": false
+    },
+    {
+      "name": "SYNERGY_V70_PHYSICAL_SPEECH_1571.zip",
+      "bytes": 78022142,
+      "sha256": "a3c12f62e88d6d5ddb652e2fd9f0dbeaa244fc9d9033644da7807cb8bdc4b195",
+      "verified_files": 32,
+      "on_github": false
+    },
+    {
+      "name": "SYNERGY_V69_BENCHMARK_1284.zip",
+      "bytes": 72853910,
+      "sha256": "7b6c6406d357307ab49ab7b82cc85b5ebaadf5d4d83d09ebe1c102ad2d31bb3f",
+      "verified_files": 13,
+      "on_github": false
+    }
+  ],
+  "limitations": [
+    "Known trained spans, engineered afferents and replay paths, not held-out free language.",
+    "Burst criterion selected after first tuning trace, second span uses fixed criterion. Legacy metric 14/16.",
+    "Same training prefix at pair 1284 but no matched compute or exposure benchmark; known vocabulary.",
+    "Prior two-route long-horizon regression not fully retested.",
+    "No complete corpus, original 2000-character prose, general intelligence, or AGI."
+  ]
+}
