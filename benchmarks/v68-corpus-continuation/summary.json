@@ -1,0 +1,117 @@
+{
+  "version": "V68-training",
+  "parent_cursor": 919,
+  "cursor": 1204,
+  "planned_pairs": 19687,
+  "new_pairs": 285,
+  "completed_documents": 3,
+  "planned_documents": 50,
+  "cells": 58700,
+  "compartments": 469600,
+  "graph_contacts": 365440,
+  "cognitive_contacts": 145024,
+  "cognitive_weights_exact": true,
+  "distinct_spiking_cells": 24423,
+  "weight_update_events": 3010993331,
+  "new_weight_update_events": 536813054,
+  "missing_teacher_spikes": 0,
+  "invalid_compartment_steps": 0,
+  "training_s_added": 146.91791791299977,
+  "training_s_cumulative": 692.5046806599947,
+  "engine_sha256": "dca780cff4cc7e4b871c4019c46b3947af6ba8e161fe525cae8b6ef85d26f5c4",
+  "engine_source_sha256": "95266aa69e7cb2177f51d91ec280474914198804581383207e4a37723c2fc70f",
+  "checkpoint": {
+    "base.bin": "5a8ce75fd831266164296867e02debffde738c08c6ac23a3cf24bafd9168e9a1",
+    "graph.bin": "b43e25b548ca3329b0889d0847f29e683f30b7d77f1517000c7e3b529d104faa",
+    "chem.bin": "c0f84111f3c3c86abe6e039fa7963382a1af8558531db4b994b0be1c71c57295",
+    "bank.bin": "94c881e08d010ff64b5f06d1f852b36f6a70e6f7744335e625bfa998eb79535c",
+    "steps.json": "ffeb1a96dd35c7176fc9e04c65168257bb58bb54d999c13dc601c95ac0682df6"
+  },
+  "roundtrip": [
+    4,
+    4
+  ],
+  "historical": {
+    "plans": [
+      8,
+      8
+    ],
+    "strict_silence": [
+      8,
+      8
+    ],
+    "predictions": [
+      2,
+      2
+    ],
+    "lexical_exact": [
+      3,
+      4
+    ],
+    "old_targets_retained": [
+      4,
+      4
+    ]
+  },
+  "lexical": {
+    "seed": 681204,
+    "new_source_count": 64,
+    "expanded_source_count": 38,
+    "new_sources_exact": [
+      12,
+      12
+    ],
+    "new_sources_silent_before": [
+      12,
+      12
+    ],
+    "expanded_exact": [
+      5,
+      6
+    ],
+    "comma": [
+      2,
+      39
+    ],
+    "sad_before": [
+      "после"
+    ],
+    "sad_after": [
+      "выглядел",
+      "после"
+    ]
+  },
+  "routes": {
+    "first_exact": [
+      2,
+      2
+    ],
+    "second_action_prediction": [
+      2,
+      2
+    ],
+    "second_exact": [
+      1,
+      2
+    ],
+    "strict_silence": [
+      1,
+      2
+    ],
+    "route_4_1_2_tail": {
+      "current": 284,
+      "goal": 113,
+      "relay": 98
+    },
+    "observation_ms": 200
+  },
+  "archive": {
+    "name": "SYNERGY_V68_PRIMARY_1204.zip",
+    "bytes": 69442282,
+    "sha256": "33e74087aecbfa838d8801e862b32ca597d283c1d1b33044bfc0a1630fb15355",
+    "verified_files": 58,
+    "on_github": false
+  },
+  "full_results_json_sha256": "8b1b491954511570e30c68a586878f0b81687bcfd02941b061592eb26ba88f47",
+  "scope": "Training continuation only. Fixed known routes, learned associations, no free text or generalization claim."
+}
