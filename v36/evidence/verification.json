@@ -1,0 +1,83 @@
+{
+  "v36_3561.json": {
+    "direct": [
+      5,
+      5
+    ],
+    "relay": [
+      5,
+      5
+    ],
+    "relay_cut": [
+      1,
+      5
+    ],
+    "relay_restored": [
+      5,
+      5
+    ]
+  },
+  "v36_3563.json": {
+    "direct": [
+      4,
+      5
+    ],
+    "relay": [
+      4,
+      5
+    ],
+    "relay_cut": [
+      1,
+      5
+    ],
+    "relay_restored": [
+      4,
+      5
+    ]
+  },
+  "v36_auto3562.json": {
+    "idle": [
+      4,
+      10
+    ],
+    "autonomous": [
+      7,
+      10
+    ],
+    "external": [
+      10,
+      10
+    ]
+  },
+  "v36_fast3562.json": {
+    "autonomous": [
+      10,
+      10
+    ]
+  },
+  "v36_holdout3564.json": {
+    "autonomous": [
+      9,
+      10
+    ],
+    "external": [
+      10,
+      10
+    ]
+  },
+  "v36_holdout3565.json": {
+    "autonomous": [
+      9,
+      10
+    ],
+    "external": [
+      10,
+      10
+    ]
+  },
+  "ligand_challenge36": {
+    "unique_profiles": 10000,
+    "positive_monotone_classes": 33,
+    "stimulated_responded": 10000
+  }
+}

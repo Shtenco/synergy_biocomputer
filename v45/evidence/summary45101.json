@@ -1,0 +1,38 @@
+{
+  "seed": 45101,
+  "worlds": 3,
+  "discovered": 54,
+  "recalled": 54,
+  "actions": 71,
+  "exact": 15,
+  "total": 18,
+  "abstain": 3,
+  "wrong": 0,
+  "old_graph_exact": true,
+  "planner_graph_exact": true,
+  "old_bank_exact": true,
+  "visual_retention": [
+    2,
+    2
+  ],
+  "planner_retention": [
+    3,
+    3
+  ],
+  "contacts": 93888,
+  "invalid_compartment_steps": 0,
+  "replay": {
+    "files_exact": 4,
+    "arrays_exact": 5,
+    "lexical_replay": [
+      2,
+      2
+    ]
+  },
+  "source_sha256": {
+    "transfer45.py": "217717f0bb42324c7fbf6206724782cfc46be15a95862291b27932ebeab9a92b",
+    "integrate45.py": "0e11acfe7afb7b51502bd59aa7fbad197e635c6cf0d144e8f1da304c091cec3b",
+    "replay45.py": "cc9a50d3d96b37a2318790e3ff16231b7517f74d99a5fea1ae0c02b384886fca",
+    "audit_transfer45.py": "48d1ca82371be49e3c943ff70bd899ce9e7392a54562f62b09612e81cd058904"
+  }
+}

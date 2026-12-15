@@ -1,0 +1,480 @@
+{
+  "cells": 10000,
+  "mode": 2,
+  "fields": 22,
+  "receptor_classes": 33,
+  "receptor_rows": [
+    {
+      "receptor": "M1",
+      "ligand": "ACh",
+      "activation_means": [
+        0.04907560348510742,
+        0.08336809277534485,
+        0.1278674304485321,
+        0.17443345487117767
+      ],
+      "positive_all": true,
+      "monotonic_mean": true,
+      "sampled_cells": 400
+    },
+    {
+      "receptor": "M2",
+      "ligand": "ACh",
+      "activation_means": [
+        0.034182872623205185,
+        0.0588151216506958,
+        0.09145049005746841,
+        0.12764206528663635
+      ],
+      "positive_all": true,
+      "monotonic_mean": true,
+      "sampled_cells": 400
+    },
+    {
+      "receptor": "nAChR",
+      "ligand": "ACh",
+      "activation_means": [
+        0.08647226542234421,
+        0.1574772298336029,
+        0.2650817036628723,
+        0.40466198325157166
+      ],
+      "positive_all": true,
+      "monotonic_mean": true,
+      "sampled_cells": 400
+    },
+    {
+      "receptor": "D1_like",
+      "ligand": "DA",
+      "activation_means": [
+        0.036652304232120514,
+        0.059756360948085785,
+        0.08786636590957642,
+        0.11477968096733093
+      ],
+      "positive_all": true,
+      "monotonic_mean": true,
+      "sampled_cells": 400
+    },
+    {
+      "receptor": "D2_like",
+      "ligand": "DA",
+      "activation_means": [
+        0.03466086462140083,
+        0.05807993561029434,
+        0.08957464247941971,
+        0.12193614989519119
+      ],
+      "positive_all": true,
+      "monotonic_mean": true,
+      "sampled_cells": 400
+    },
+    {
+      "receptor": "alpha1",
+      "ligand": "NE",
+      "activation_means": [
+        0.04062361270189285,
+        0.06934671103954315,
+        0.10702065378427505,
+        0.14755074679851532
+      ],
+      "positive_all": true,
+      "monotonic_mean": true,
+      "sampled_cells": 400
+    },
+    {
+      "receptor": "alpha2",
+      "ligand": "NE",
+      "activation_means": [
+        0.05108705163002014,
+        0.07992014288902283,
+        0.1114577129483223,
+        0.1389048993587494
+      ],
+      "positive_all": true,
+      "monotonic_mean": true,
+      "sampled_cells": 400
+    },
+    {
+      "receptor": "beta",
+      "ligand": "NE",
+      "activation_means": [
+        0.018041102215647697,
+        0.03224156051874161,
+        0.05268051475286484,
+        0.07695493847131729
+      ],
+      "positive_all": true,
+      "monotonic_mean": true,
+      "sampled_cells": 400
+    },
+    {
+      "receptor": "5HT1A",
+      "ligand": "5HT",
+      "activation_means": [
+        0.041843704879283905,
+        0.06889597326517105,
+        0.1020188108086586,
+        0.13420622050762177
+      ],
+      "positive_all": true,
+      "monotonic_mean": true,
+      "sampled_cells": 400
+    },
+    {
+      "receptor": "5HT2A",
+      "ligand": "5HT",
+      "activation_means": [
+        0.028424866497516632,
+        0.04894644394516945,
+        0.07785413414239883,
+        0.11052431911230087
+      ],
+      "positive_all": true,
+      "monotonic_mean": true,
+      "sampled_cells": 400
+    },
+    {
+      "receptor": "5HT3",
+      "ligand": "5HT",
+      "activation_means": [
+        0.09120835363864899,
+        0.16561172902584076,
+        0.28020739555358887,
+        0.4326266050338745
+      ],
+      "positive_all": true,
+      "monotonic_mean": true,
+      "sampled_cells": 400
+    },
+    {
+      "receptor": "H1",
+      "ligand": "Histamine",
+      "activation_means": [
+        0.03994494304060936,
+        0.06746689975261688,
+        0.10319434106349945,
+        0.14118044078350067
+      ],
+      "positive_all": true,
+      "monotonic_mean": true,
+      "sampled_cells": 400
+    },
+    {
+      "receptor": "H3",
+      "ligand": "Histamine",
+      "activation_means": [
+        0.032491788268089294,
+        0.05491599440574646,
+        0.08381786942481995,
+        0.11400782316923141
+      ],
+      "positive_all": true,
+      "monotonic_mean": true,
+      "sampled_cells": 400
+    },
+    {
+      "receptor": "P2X",
+      "ligand": "ATP",
+      "activation_means": [
+        0.0656486377120018,
+        0.12208699434995651,
+        0.21383467316627502,
+        0.34345051646232605
+      ],
+      "positive_all": true,
+      "monotonic_mean": true,
+      "sampled_cells": 400
+    },
+    {
+      "receptor": "A1",
+      "ligand": "Adenosine",
+      "activation_means": [
+        0.04287343844771385,
+        0.07342322170734406,
+        0.11470726132392883,
+        0.15906256437301636
+      ],
+      "positive_all": true,
+      "monotonic_mean": true,
+      "sampled_cells": 400
+    },
+    {
+      "receptor": "A1_GIRK",
+      "ligand": "Adenosine",
+      "activation_means": [
+        0.03144996985793114,
+        0.05479396507143974,
+        0.0884641706943512,
+        0.12634316086769104
+      ],
+      "positive_all": true,
+      "monotonic_mean": true,
+      "sampled_cells": 400
+    },
+    {
+      "receptor": "CB1",
+      "ligand": "Endocannabinoid",
+      "activation_means": [
+        0.05578934773802757,
+        0.09126052260398865,
+        0.13270527124404907,
+        0.17316393554210663
+      ],
+      "positive_all": true,
+      "monotonic_mean": true,
+      "sampled_cells": 400
+    },
+    {
+      "receptor": "sGC_proxy",
+      "ligand": "NO",
+      "activation_means": [
+        0.04160725697875023,
+        0.06931278109550476,
+        0.10431192070245743,
+        0.13986104726791382
+      ],
+      "positive_all": true,
+      "monotonic_mean": true,
+      "sampled_cells": 400
+    },
+    {
+      "receptor": "SSTR",
+      "ligand": "SST",
+      "activation_means": [
+        0.03850781172513962,
+        0.06449887901544571,
+        0.09759002923965454,
+        0.13139402866363525
+      ],
+      "positive_all": true,
+      "monotonic_mean": true,
+      "sampled_cells": 400
+    },
+    {
+      "receptor": "VPAC",
+      "ligand": "VIP",
+      "activation_means": [
+        0.04148125648498535,
+        0.06883393973112106,
+        0.1047857478260994,
+        0.14150363206863403
+      ],
+      "positive_all": true,
+      "monotonic_mean": true,
+      "sampled_cells": 400
+    },
+    {
+      "receptor": "Y2",
+      "ligand": "NPY",
+      "activation_means": [
+        0.036128848791122437,
+        0.060892246663570404,
+        0.09171690791845322,
+        0.12333021312952042
+      ],
+      "positive_all": true,
+      "monotonic_mean": true,
+      "sampled_cells": 400
+    },
+    {
+      "receptor": "CCK2",
+      "ligand": "CCK",
+      "activation_means": [
+        0.040530819445848465,
+        0.06989964842796326,
+        0.10961388796567917,
+        0.15343044698238373
+      ],
+      "positive_all": true,
+      "monotonic_mean": true,
+      "sampled_cells": 400
+    },
+    {
+      "receptor": "MOR",
+      "ligand": "Opioid",
+      "activation_means": [
+        0.042048562318086624,
+        0.06774920225143433,
+        0.09740345925092697,
+        0.1254492700099945
+      ],
+      "positive_all": true,
+      "monotonic_mean": true,
+      "sampled_cells": 400
+    },
+    {
+      "receptor": "OX1",
+      "ligand": "Orexin",
+      "activation_means": [
+        0.026488056406378746,
+        0.04566182941198349,
+        0.07193394750356674,
+        0.09963543713092804
+      ],
+      "positive_all": true,
+      "monotonic_mean": true,
+      "sampled_cells": 400
+    },
+    {
+      "receptor": "OXTR",
+      "ligand": "Oxytocin",
+      "activation_means": [
+        0.028478698804974556,
+        0.04893522337079048,
+        0.07704795151948929,
+        0.10775137692689896
+      ],
+      "positive_all": true,
+      "monotonic_mean": true,
+      "sampled_cells": 400
+    },
+    {
+      "receptor": "V1a",
+      "ligand": "Vasopressin",
+      "activation_means": [
+        0.02867926098406315,
+        0.04925307631492615,
+        0.07717906683683395,
+        0.10765627771615982
+      ],
+      "positive_all": true,
+      "monotonic_mean": true,
+      "sampled_cells": 400
+    },
+    {
+      "receptor": "NK1",
+      "ligand": "SubstanceP",
+      "activation_means": [
+        0.032374266535043716,
+        0.055665645748376846,
+        0.08724688738584518,
+        0.12161172926425934
+      ],
+      "positive_all": true,
+      "monotonic_mean": true,
+      "sampled_cells": 400
+    },
+    {
+      "receptor": "NMDAR_D_serine",
+      "ligand": "D_serine",
+      "activation_means": [
+        0.029102956876158714,
+        0.05029363930225372,
+        0.08010690659284592,
+        0.11281488090753555
+      ],
+      "positive_all": true,
+      "monotonic_mean": true,
+      "sampled_cells": 400
+    },
+    {
+      "receptor": "GlyR",
+      "ligand": "Glycine",
+      "activation_means": [
+        0.0751144289970398,
+        0.13784798979759216,
+        0.23322704434394836,
+        0.3620434105396271
+      ],
+      "positive_all": true,
+      "monotonic_mean": true,
+      "sampled_cells": 400
+    },
+    {
+      "receptor": "NMDAR_glycine",
+      "ligand": "Glycine",
+      "activation_means": [
+        0.05655641853809357,
+        0.09273817390203476,
+        0.1361643522977829,
+        0.17794902622699738
+      ],
+      "positive_all": true,
+      "monotonic_mean": true,
+      "sampled_cells": 400
+    },
+    {
+      "receptor": "mGluR1_5",
+      "ligand": "Glutamate",
+      "activation_means": [
+        0.017161868512630463,
+        0.031509146094322205,
+        0.05517404526472092,
+        0.08840842545032501
+      ],
+      "positive_all": true,
+      "monotonic_mean": true,
+      "sampled_cells": 400
+    },
+    {
+      "receptor": "mGluR2_3",
+      "ligand": "Glutamate",
+      "activation_means": [
+        0.014798917807638645,
+        0.02813812531530857,
+        0.04980391636490822,
+        0.08130580931901932
+      ],
+      "positive_all": true,
+      "monotonic_mean": true,
+      "sampled_cells": 400
+    },
+    {
+      "receptor": "GABA_B_extra",
+      "ligand": "GABA",
+      "activation_means": [
+        0.026331569999456406,
+        0.04740198701620102,
+        0.07923518866300583,
+        0.11998298764228821
+      ],
+      "positive_all": true,
+      "monotonic_mean": true,
+      "sampled_cells": 400
+    }
+  ],
+  "positive_classes": 33,
+  "monotone_classes": 33,
+  "unique_full_profiles": 10000,
+  "profiles_shape": [
+    10000,
+    154
+  ],
+  "finite_profiles": 10000,
+  "finite_final_cell_rows": 10000,
+  "ionic_limit_events": 0,
+  "invalid_compartment_steps": 0,
+  "levels": [
+    0,
+    5,
+    10,
+    20,
+    30
+  ],
+  "responses": [
+    0,
+    0,
+    2061,
+    10000,
+    10000
+  ],
+  "physical": {
+    "cells": 10000.0,
+    "simulated_ms": 80.0,
+    "min_mV": -91.05596923828125,
+    "max_mV": 64.98915100097656,
+    "min_ca_uM": 0.05051762983202934,
+    "max_ca_uM": 0.07706999778747559,
+    "min_atp_proxy": 0.9999940395355225,
+    "min_Ko_mM": 3.5067741870880127,
+    "max_Ko_mM": 3.5068860054016113,
+    "distinct_spiking_cells": 10000.0,
+    "invalid_compartment_steps": 0.0,
+    "arrivals": 482555.0,
+    "released_fraction_sum": 141123.39661359787,
+    "weight_update_events": 0.0,
+    "last_window_spikes": 0.0,
+    "mean_glia_proxy": 0.09091980452649295
+  }
+}

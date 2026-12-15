@@ -1,0 +1,116 @@
+{
+  "cells": 10000,
+  "compartments": 80000,
+  "stimulus_ms": 4,
+  "recovery_ms": 6,
+  "type_counts": [
+    2103,
+    1986,
+    1931,
+    1980,
+    491,
+    496,
+    508,
+    505
+  ],
+  "current_steps": [
+    {
+      "current_model_units": 0,
+      "responded": 0,
+      "spikes": 0,
+      "by_type": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "current_model_units": 5,
+      "responded": 0,
+      "spikes": 0,
+      "by_type": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "current_model_units": 10,
+      "responded": 2020,
+      "spikes": 2020,
+      "by_type": [
+        407,
+        390,
+        337,
+        395,
+        491,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "current_model_units": 20,
+      "responded": 10000,
+      "spikes": 10000,
+      "by_type": [
+        2103,
+        1986,
+        1931,
+        1980,
+        491,
+        496,
+        508,
+        505
+      ]
+    },
+    {
+      "current_model_units": 30,
+      "responded": 10000,
+      "spikes": 10000,
+      "by_type": [
+        2103,
+        1986,
+        1931,
+        1980,
+        491,
+        496,
+        508,
+        505
+      ]
+    }
+  ],
+  "finite_cell_records": 10000,
+  "ionic_limit_events": 0,
+  "invalid_compartment_steps": 0,
+  "unique_density_checksum_count": 9887,
+  "wall_s": 10.023680388000002,
+  "physical": {
+    "cells": 10000.0,
+    "simulated_ms": 50.0,
+    "min_mV": -90.99413299560547,
+    "max_mV": 64.99247741699219,
+    "min_ca_uM": 0.050471991300582886,
+    "max_ca_uM": 0.07810304313898087,
+    "min_atp_proxy": 0.9999940395355225,
+    "min_Ko_mM": 3.506779670715332,
+    "max_Ko_mM": 3.506880521774292,
+    "distinct_spiking_cells": 10000.0,
+    "invalid_compartment_steps": 0.0,
+    "arrivals": 480000.0,
+    "released_fraction_sum": 140402.89537847042,
+    "weight_update_events": 0.0,
+    "last_window_spikes": 0.0,
+    "mean_glia_proxy": 0.09091959008947015
+  }
+}

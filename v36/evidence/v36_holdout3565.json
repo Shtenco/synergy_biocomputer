@@ -1,0 +1,1764 @@
+{
+  "seed": 3565,
+  "cells": 10000,
+  "fast_gaba_ms": 2.0,
+  "queries": [
+    [
+      1,
+      3
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      3,
+      4
+    ]
+  ],
+  "edges": [
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      2
+    ],
+    [
+      1,
+      0,
+      2
+    ],
+    [
+      1,
+      1,
+      3
+    ],
+    [
+      2,
+      1,
+      3
+    ],
+    [
+      2,
+      0,
+      4
+    ],
+    [
+      3,
+      1,
+      4
+    ]
+  ],
+  "runs": {
+    "autonomous": {
+      "correct": 9,
+      "n": 10,
+      "rows": [
+        {
+          "s": 1,
+          "goal": 3,
+          "expected": [
+            0,
+            2,
+            3,
+            7
+          ],
+          "strict": true,
+          "words_ok": true,
+          "selected": [
+            3
+          ],
+          "predicted": [
+            3
+          ],
+          "tokens": [
+            "пойду",
+            "направо",
+            "ожидаю",
+            "коридор"
+          ],
+          "token_ids": [
+            0,
+            2,
+            3,
+            7
+          ],
+          "times": [
+            50,
+            65,
+            70,
+            115
+          ],
+          "selector_first": [
+            null,
+            null,
+            null,
+            40,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "prediction_first": [
+            null,
+            null,
+            null,
+            65,
+            null
+          ],
+          "counts": [
+            [
+              0,
+              0,
+              0,
+              33,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              32,
+              0
+            ],
+            [
+              32,
+              0,
+              32,
+              32,
+              0,
+              0,
+              0,
+              16,
+              0
+            ]
+          ],
+          "text": "пойду направо ожидаю коридор"
+        },
+        {
+          "s": 2,
+          "goal": 3,
+          "expected": [
+            0,
+            2,
+            3,
+            7
+          ],
+          "strict": true,
+          "words_ok": true,
+          "selected": [
+            5
+          ],
+          "predicted": [
+            3
+          ],
+          "tokens": [
+            "пойду",
+            "направо",
+            "ожидаю",
+            "коридор"
+          ],
+          "token_ids": [
+            0,
+            2,
+            3,
+            7
+          ],
+          "times": [
+            55,
+            70,
+            80,
+            125
+          ],
+          "selector_first": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            45,
+            null,
+            null,
+            null,
+            null
+          ],
+          "prediction_first": [
+            null,
+            null,
+            null,
+            70,
+            null
+          ],
+          "counts": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              33,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              32,
+              0
+            ],
+            [
+              33,
+              0,
+              32,
+              32,
+              0,
+              0,
+              0,
+              16,
+              0
+            ]
+          ],
+          "text": "пойду направо ожидаю коридор"
+        },
+        {
+          "s": 4,
+          "goal": 1,
+          "expected": [],
+          "strict": true,
+          "words_ok": true,
+          "selected": [],
+          "predicted": [],
+          "tokens": [],
+          "token_ids": [],
+          "times": [],
+          "selector_first": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "prediction_first": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "counts": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "text": ""
+        },
+        {
+          "s": 2,
+          "goal": 4,
+          "expected": [
+            0,
+            1,
+            3,
+            8
+          ],
+          "strict": true,
+          "words_ok": true,
+          "selected": [
+            4
+          ],
+          "predicted": [
+            4
+          ],
+          "tokens": [
+            "пойду",
+            "налево",
+            "ожидаю",
+            "мост"
+          ],
+          "token_ids": [
+            0,
+            1,
+            3,
+            8
+          ],
+          "times": [
+            50,
+            65,
+            75,
+            115
+          ],
+          "selector_first": [
+            null,
+            null,
+            null,
+            null,
+            40,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "prediction_first": [
+            null,
+            null,
+            null,
+            null,
+            65
+          ],
+          "counts": [
+            [
+              0,
+              0,
+              0,
+              0,
+              34,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              32
+            ],
+            [
+              32,
+              32,
+              0,
+              32,
+              0,
+              0,
+              0,
+              0,
+              16
+            ]
+          ],
+          "text": "пойду налево ожидаю мост"
+        },
+        {
+          "s": 0,
+          "goal": 4,
+          "expected": [
+            0,
+            1,
+            3,
+            6
+          ],
+          "strict": true,
+          "words_ok": true,
+          "selected": [
+            0
+          ],
+          "predicted": [
+            2
+          ],
+          "tokens": [
+            "пойду",
+            "налево",
+            "ожидаю",
+            "дверь"
+          ],
+          "token_ids": [
+            0,
+            1,
+            3,
+            6
+          ],
+          "times": [
+            85,
+            100,
+            105,
+            150
+          ],
+          "selector_first": [
+            75,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "prediction_first": [
+            null,
+            null,
+            100,
+            null,
+            null
+          ],
+          "counts": [
+            [
+              48,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              48,
+              0,
+              0
+            ],
+            [
+              48,
+              48,
+              0,
+              32,
+              0,
+              0,
+              16,
+              0,
+              0
+            ]
+          ],
+          "text": "пойду налево ожидаю дверь"
+        },
+        {
+          "s": 0,
+          "goal": 2,
+          "expected": [
+            0,
+            1,
+            3,
+            6
+          ],
+          "strict": true,
+          "words_ok": true,
+          "selected": [
+            0
+          ],
+          "predicted": [
+            2
+          ],
+          "tokens": [
+            "пойду",
+            "налево",
+            "ожидаю",
+            "дверь"
+          ],
+          "token_ids": [
+            0,
+            1,
+            3,
+            6
+          ],
+          "times": [
+            55,
+            70,
+            80,
+            125
+          ],
+          "selector_first": [
+            45,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "prediction_first": [
+            null,
+            null,
+            70,
+            null,
+            null
+          ],
+          "counts": [
+            [
+              37,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              32,
+              0,
+              0
+            ],
+            [
+              45,
+              32,
+              0,
+              32,
+              0,
+              0,
+              16,
+              0,
+              0
+            ]
+          ],
+          "text": "пойду налево ожидаю дверь"
+        },
+        {
+          "s": 4,
+          "goal": 3,
+          "expected": [],
+          "strict": true,
+          "words_ok": true,
+          "selected": [],
+          "predicted": [],
+          "tokens": [],
+          "token_ids": [],
+          "times": [],
+          "selector_first": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "prediction_first": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "counts": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "text": ""
+        },
+        {
+          "s": 0,
+          "goal": 1,
+          "expected": [
+            0,
+            2,
+            3,
+            5
+          ],
+          "strict": false,
+          "words_ok": false,
+          "selected": [],
+          "predicted": [],
+          "tokens": [],
+          "token_ids": [],
+          "times": [],
+          "selector_first": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "prediction_first": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "counts": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "text": ""
+        },
+        {
+          "s": 1,
+          "goal": 2,
+          "expected": [
+            0,
+            1,
+            3,
+            6
+          ],
+          "strict": true,
+          "words_ok": true,
+          "selected": [
+            2
+          ],
+          "predicted": [
+            2
+          ],
+          "tokens": [
+            "пойду",
+            "налево",
+            "ожидаю",
+            "дверь"
+          ],
+          "token_ids": [
+            0,
+            1,
+            3,
+            6
+          ],
+          "times": [
+            55,
+            65,
+            75,
+            120
+          ],
+          "selector_first": [
+            null,
+            null,
+            45,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "prediction_first": [
+            null,
+            null,
+            65,
+            null,
+            null
+          ],
+          "counts": [
+            [
+              0,
+              0,
+              32,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              32,
+              0,
+              0
+            ],
+            [
+              32,
+              32,
+              0,
+              32,
+              0,
+              0,
+              16,
+              0,
+              0
+            ]
+          ],
+          "text": "пойду налево ожидаю дверь"
+        },
+        {
+          "s": 3,
+          "goal": 4,
+          "expected": [
+            0,
+            2,
+            3,
+            8
+          ],
+          "strict": true,
+          "words_ok": true,
+          "selected": [
+            7
+          ],
+          "predicted": [
+            4
+          ],
+          "tokens": [
+            "пойду",
+            "направо",
+            "ожидаю",
+            "мост"
+          ],
+          "token_ids": [
+            0,
+            2,
+            3,
+            8
+          ],
+          "times": [
+            50,
+            65,
+            75,
+            120
+          ],
+          "selector_first": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            40,
+            null,
+            null
+          ],
+          "prediction_first": [
+            null,
+            null,
+            null,
+            null,
+            65
+          ],
+          "counts": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              35,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              32
+            ],
+            [
+              34,
+              0,
+              32,
+              32,
+              0,
+              0,
+              0,
+              0,
+              16
+            ]
+          ],
+          "text": "пойду направо ожидаю мост"
+        }
+      ],
+      "ever_active_new": 2400
+    },
+    "external": {
+      "correct": 10,
+      "n": 10,
+      "rows": [
+        {
+          "s": 1,
+          "goal": 3,
+          "expected": [
+            0,
+            2,
+            3,
+            7
+          ],
+          "strict": true,
+          "words_ok": true,
+          "selected": [
+            3
+          ],
+          "predicted": [
+            3
+          ],
+          "tokens": [
+            "пойду",
+            "направо",
+            "ожидаю",
+            "коридор"
+          ],
+          "token_ids": [
+            0,
+            2,
+            3,
+            7
+          ],
+          "times": [
+            50,
+            65,
+            70,
+            115
+          ],
+          "selector_first": [
+            null,
+            null,
+            null,
+            40,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "prediction_first": [
+            null,
+            null,
+            null,
+            65,
+            null
+          ],
+          "counts": [
+            [
+              0,
+              0,
+              0,
+              48,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              64,
+              0
+            ],
+            [
+              64,
+              0,
+              48,
+              48,
+              0,
+              0,
+              0,
+              48,
+              0
+            ]
+          ],
+          "text": "пойду направо ожидаю коридор"
+        },
+        {
+          "s": 2,
+          "goal": 3,
+          "expected": [
+            0,
+            2,
+            3,
+            7
+          ],
+          "strict": true,
+          "words_ok": true,
+          "selected": [
+            5
+          ],
+          "predicted": [
+            3
+          ],
+          "tokens": [
+            "пойду",
+            "направо",
+            "ожидаю",
+            "коридор"
+          ],
+          "token_ids": [
+            0,
+            2,
+            3,
+            7
+          ],
+          "times": [
+            65,
+            80,
+            85,
+            140
+          ],
+          "selector_first": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            55,
+            null,
+            null,
+            null,
+            null
+          ],
+          "prediction_first": [
+            null,
+            null,
+            null,
+            80,
+            null
+          ],
+          "counts": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              48,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              48,
+              0
+            ],
+            [
+              48,
+              0,
+              48,
+              33,
+              0,
+              0,
+              0,
+              32,
+              0
+            ]
+          ],
+          "text": "пойду направо ожидаю коридор"
+        },
+        {
+          "s": 4,
+          "goal": 1,
+          "expected": [],
+          "strict": true,
+          "words_ok": true,
+          "selected": [],
+          "predicted": [],
+          "tokens": [],
+          "token_ids": [],
+          "times": [],
+          "selector_first": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "prediction_first": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "counts": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "text": ""
+        },
+        {
+          "s": 2,
+          "goal": 4,
+          "expected": [
+            0,
+            1,
+            3,
+            8
+          ],
+          "strict": true,
+          "words_ok": true,
+          "selected": [
+            4
+          ],
+          "predicted": [
+            4
+          ],
+          "tokens": [
+            "пойду",
+            "налево",
+            "ожидаю",
+            "мост"
+          ],
+          "token_ids": [
+            0,
+            1,
+            3,
+            8
+          ],
+          "times": [
+            65,
+            75,
+            85,
+            135
+          ],
+          "selector_first": [
+            null,
+            null,
+            null,
+            null,
+            50,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "prediction_first": [
+            null,
+            null,
+            null,
+            null,
+            80
+          ],
+          "counts": [
+            [
+              0,
+              0,
+              0,
+              0,
+              47,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              48
+            ],
+            [
+              48,
+              34,
+              0,
+              33,
+              0,
+              0,
+              0,
+              0,
+              32
+            ]
+          ],
+          "text": "пойду налево ожидаю мост"
+        },
+        {
+          "s": 0,
+          "goal": 4,
+          "expected": [
+            0,
+            1,
+            3,
+            6
+          ],
+          "strict": true,
+          "words_ok": true,
+          "selected": [
+            0
+          ],
+          "predicted": [
+            2
+          ],
+          "tokens": [
+            "пойду",
+            "налево",
+            "ожидаю",
+            "дверь"
+          ],
+          "token_ids": [
+            0,
+            1,
+            3,
+            6
+          ],
+          "times": [
+            95,
+            105,
+            115,
+            160
+          ],
+          "selector_first": [
+            80,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "prediction_first": [
+            null,
+            null,
+            110,
+            null,
+            null
+          ],
+          "counts": [
+            [
+              64,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              48,
+              0,
+              0
+            ],
+            [
+              48,
+              48,
+              0,
+              48,
+              0,
+              0,
+              16,
+              0,
+              0
+            ]
+          ],
+          "text": "пойду налево ожидаю дверь"
+        },
+        {
+          "s": 0,
+          "goal": 2,
+          "expected": [
+            0,
+            1,
+            3,
+            6
+          ],
+          "strict": true,
+          "words_ok": true,
+          "selected": [
+            0
+          ],
+          "predicted": [
+            2
+          ],
+          "tokens": [
+            "пойду",
+            "налево",
+            "ожидаю",
+            "дверь"
+          ],
+          "token_ids": [
+            0,
+            1,
+            3,
+            6
+          ],
+          "times": [
+            70,
+            80,
+            90,
+            145
+          ],
+          "selector_first": [
+            55,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "prediction_first": [
+            null,
+            null,
+            85,
+            null,
+            null
+          ],
+          "counts": [
+            [
+              32,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              32,
+              0,
+              0
+            ],
+            [
+              37,
+              33,
+              0,
+              32,
+              0,
+              0,
+              32,
+              0,
+              0
+            ]
+          ],
+          "text": "пойду налево ожидаю дверь"
+        },
+        {
+          "s": 4,
+          "goal": 3,
+          "expected": [],
+          "strict": true,
+          "words_ok": true,
+          "selected": [],
+          "predicted": [],
+          "tokens": [],
+          "token_ids": [],
+          "times": [],
+          "selector_first": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "prediction_first": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "counts": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "text": ""
+        },
+        {
+          "s": 0,
+          "goal": 1,
+          "expected": [
+            0,
+            2,
+            3,
+            5
+          ],
+          "strict": true,
+          "words_ok": true,
+          "selected": [
+            1
+          ],
+          "predicted": [
+            1
+          ],
+          "tokens": [
+            "пойду",
+            "направо",
+            "ожидаю",
+            "выход"
+          ],
+          "token_ids": [
+            0,
+            2,
+            3,
+            5
+          ],
+          "times": [
+            65,
+            80,
+            85,
+            135
+          ],
+          "selector_first": [
+            null,
+            55,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "prediction_first": [
+            null,
+            80,
+            null,
+            null,
+            null
+          ],
+          "counts": [
+            [
+              0,
+              32,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              34,
+              0,
+              0,
+              0
+            ],
+            [
+              48,
+              0,
+              32,
+              33,
+              0,
+              32,
+              0,
+              0,
+              0
+            ]
+          ],
+          "text": "пойду направо ожидаю выход"
+        },
+        {
+          "s": 1,
+          "goal": 2,
+          "expected": [
+            0,
+            1,
+            3,
+            6
+          ],
+          "strict": true,
+          "words_ok": true,
+          "selected": [
+            2
+          ],
+          "predicted": [
+            2
+          ],
+          "tokens": [
+            "пойду",
+            "налево",
+            "ожидаю",
+            "дверь"
+          ],
+          "token_ids": [
+            0,
+            1,
+            3,
+            6
+          ],
+          "times": [
+            65,
+            75,
+            85,
+            135
+          ],
+          "selector_first": [
+            null,
+            null,
+            50,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "prediction_first": [
+            null,
+            null,
+            80,
+            null,
+            null
+          ],
+          "counts": [
+            [
+              0,
+              0,
+              47,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              48,
+              0,
+              0
+            ],
+            [
+              48,
+              48,
+              0,
+              37,
+              0,
+              0,
+              32,
+              0,
+              0
+            ]
+          ],
+          "text": "пойду налево ожидаю дверь"
+        },
+        {
+          "s": 3,
+          "goal": 4,
+          "expected": [
+            0,
+            2,
+            3,
+            8
+          ],
+          "strict": true,
+          "words_ok": true,
+          "selected": [
+            7
+          ],
+          "predicted": [
+            4
+          ],
+          "tokens": [
+            "пойду",
+            "направо",
+            "ожидаю",
+            "мост"
+          ],
+          "token_ids": [
+            0,
+            2,
+            3,
+            8
+          ],
+          "times": [
+            65,
+            75,
+            85,
+            135
+          ],
+          "selector_first": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            50,
+            null,
+            null
+          ],
+          "prediction_first": [
+            null,
+            null,
+            null,
+            null,
+            80
+          ],
+          "counts": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              48,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              48
+            ],
+            [
+              48,
+              0,
+              40,
+              34,
+              0,
+              0,
+              0,
+              0,
+              32
+            ]
+          ],
+          "text": "пойду направо ожидаю мост"
+        }
+      ],
+      "ever_active_new": 2400
+    }
+  },
+  "physical": {
+    "cells": 10000.0,
+    "simulated_ms": 1221.0,
+    "min_mV": -91.69419860839844,
+    "max_mV": 65.40388488769531,
+    "min_ca_uM": 0.05017389357089996,
+    "max_ca_uM": 0.1354261338710785,
+    "min_atp_proxy": 0.999747097492218,
+    "min_Ko_mM": 3.4999287128448486,
+    "max_Ko_mM": 3.5246663093566895,
+    "distinct_spiking_cells": 3835.0,
+    "invalid_compartment_steps": 0.0,
+    "arrivals": 2825364.0,
+    "released_fraction_sum": 672751.7004592582,
+    "weight_update_events": 0.0,
+    "last_window_spikes": 81.0,
+    "mean_glia_proxy": 0.005100419421069091
+  },
+  "wall_s": 56.69354385899999
+}

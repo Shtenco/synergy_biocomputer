@@ -1,0 +1,96 @@
+{
+  "scope": "Rescored saved local results, not a rerun. Known synthetic graph families, hybrid host policy/search and physical execution. Second source world overlaps first target.",
+  "runs": [
+    {
+      "seed": 45101,
+      "observed": 54,
+      "recalled": 54,
+      "actions": 71,
+      "exact": 15,
+      "abstain": 3,
+      "wrong": 0,
+      "n": 18,
+      "baseline": {
+        "random": 38,
+        "visits": 48
+      },
+      "replay": {
+        "files": 4,
+        "arrays": 5,
+        "lexical": 2
+      }
+    },
+    {
+      "seed": 45102,
+      "observed": 54,
+      "recalled": 54,
+      "actions": 71,
+      "exact": 18,
+      "abstain": 0,
+      "wrong": 0,
+      "n": 18,
+      "baseline": {
+        "random": 34,
+        "visits": 44
+      },
+      "replay": {
+        "files": 4,
+        "arrays": 5,
+        "lexical": 2
+      }
+    }
+  ],
+  "aggregate": {
+    "observed": 108,
+    "recalled": 108,
+    "actions": 142,
+    "exact": 33,
+    "abstain": 3,
+    "wrong": 0,
+    "n": 36,
+    "visual_retention": [
+      4,
+      4
+    ],
+    "planner_retention": [
+      6,
+      6
+    ],
+    "invalid_compartment_steps": 0
+  },
+  "per_run": {
+    "contacts": 93888,
+    "old_graph_exact": true,
+    "planner_graph_exact": true,
+    "old_bank_exact": true,
+    "relation_cut": false,
+    "speech_cut": false,
+    "restored": true
+  },
+  "algorithmic": {
+    "queries_per_budget": 600,
+    "correct": [
+      0,
+      154,
+      423,
+      494
+    ],
+    "abstained": [
+      600,
+      446,
+      177,
+      106
+    ],
+    "wrong": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "local_archive": {
+    "sha256": "6dab7f3c8f77ef86308922847a9aa51f5ab6005cbfa7fb44c10443ca5cc52039",
+    "filename": "SYNERGY_BIOCOMPUTER_V45.zip",
+    "contents": "Native engine, two four-part checkpoints, raw results, verifier, reproduction instructions; not fully stored on GitHub."
+  }
+}

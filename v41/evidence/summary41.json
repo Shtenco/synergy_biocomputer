@@ -1,0 +1,112 @@
+{
+  "scope": "Synthetic engineered visual world, learned associations, morphological and causal composition, episodic recall; not autonomous grammar or AGI.",
+  "development_4101": {
+    "initial": [
+      0,
+      4
+    ],
+    "relay": [
+      4,
+      4
+    ]
+  },
+  "first_independent": {
+    "seeds": [
+      4102,
+      4103
+    ],
+    "visual": [
+      48,
+      48
+    ],
+    "episodic": [
+      0,
+      8
+    ],
+    "continuous_30ms": [
+      3,
+      8
+    ]
+  },
+  "revised": {
+    "seeds": [
+      4104,
+      4105
+    ],
+    "visual": [
+      48,
+      48
+    ],
+    "episodic": [
+      8,
+      8
+    ],
+    "continuous_150ms": [
+      8,
+      8
+    ],
+    "sensory_cut": [
+      0,
+      2
+    ],
+    "memory_cut": [
+      0,
+      2
+    ],
+    "grammar_cut": [
+      0,
+      2
+    ],
+    "causal_cut": [
+      0,
+      2
+    ],
+    "episode_cut": [
+      0,
+      2
+    ],
+    "episode_restored": [
+      2,
+      2
+    ]
+  },
+  "temporal": {
+    "development_4110": [
+      [
+        0,
+        4
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "holdout_seeds": [
+      4111,
+      4112
+    ],
+    "holdout": [
+      8,
+      8
+    ]
+  },
+  "separate_stream": {
+    "from": 40,
+    "to": 120,
+    "update_events": 37321982,
+    "changed_weights_this_segment": 355878
+  },
+  "source_sha256": {
+    "unified41_tested.py": "356b3004faded0ff2befdc10bb4b92388425cab90d37f872e5b4d4db0f987e67",
+    "unified41.py": "92f388ebd29b0e8d63036889f06c63d204922b57a3bd8d2988a313d7047db5ef",
+    "temporal41.py": "a53f1f998a1792badd4ce3994868ff5d7d7cfd15d7560c2ae0fc3904568ced49",
+    "checkpoint41.py": "bba0976e88a3d908e09b1456802502e51dd7bcc7f460fa3bbb69f9d74438f617",
+    "engine/bench.py": "56e97c171f80fe84c2591e5b8443fa454b45400cecd4476eb2b77e53f94e2089",
+    "engine/graph27.py": "201c47607430f34f95bcc6e577583eb8e948fc957e3be57283a77d5a9609dab1"
+  },
+  "native_engine_sha256": "f8255abbbf3b3fbeaf7be0c5315ea31d40284a3cd1e9f68c27a6332ea341a7d0"
+}

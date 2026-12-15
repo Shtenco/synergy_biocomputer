@@ -1,0 +1,39 @@
+{
+  "worlds": {
+    "diamond": [
+      25,
+      25
+    ],
+    "cyclic": [
+      24,
+      25
+    ]
+  },
+  "exact": [
+    49,
+    50
+  ],
+  "action": [
+    50,
+    50
+  ],
+  "prediction": [
+    50,
+    50
+  ],
+  "revisions": [
+    4,
+    4
+  ],
+  "retention": [
+    8,
+    8
+  ],
+  "failure": "distance-four cyclic query: missing last lexical onset",
+  "scope": "Procedural local worlds with known families, not official ARC-AGI; score from saved local evidence",
+  "source_sha256": {
+    "legacy/inner35.py": "f6289d62e305374ae4a050712755ee36105267d7842ae352f47332c2618034fa",
+    "legacy/reflect34.py": "77eb2e52fdb7b64f428bfe5dda03b3ef915b4bb64ed19f07c3a6715c2ad610f1",
+    "bench43.py": "22ecce92719009db30093fc4ea37da292db00e435933d117afbcb2839a9149f8"
+  }
+}

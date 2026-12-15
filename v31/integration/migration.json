@@ -1,0 +1,171 @@
+{
+  "scope": "V31 expanded 7k causal graph migration, legacy weights\nV27/V23/V24/V25/V26 reloaded and checked exactly. Frozen cognitive probes, not\nfull-corpus training. New graph is relocated to an unused microzone range.\n",
+  "cells": 500000,
+  "graph_source_seed": 3101,
+  "offset": 20000,
+  "contacts": 36224,
+  "initial_exact": {
+    "base_v27_and_chain23": true,
+    "v24": true,
+    "v25": true,
+    "v26": true,
+    "v31_graph": true
+  },
+  "rows": [
+    {
+      "mode": "fast",
+      "object": 9,
+      "action": 2,
+      "expected": "Петя повернул ручку крышки, поэтому крышка открылась.",
+      "prediction": "Петя повернул ручку крышки, поэтому крышка открылась.",
+      "decoded": [
+        9,
+        1,
+        2,
+        5,
+        0,
+        0,
+        2,
+        1,
+        3
+      ],
+      "strict": true,
+      "abstain": false
+    },
+    {
+      "mode": "active_new",
+      "object": 11,
+      "action": 0,
+      "expected": "Анна толкнула ларец, поэтому ларец заблокировался.",
+      "prediction": "Анна толкнула ларец, поэтому ларец заблокировался.",
+      "decoded": [
+        11,
+        2,
+        0,
+        6,
+        2,
+        1,
+        3,
+        0,
+        2
+      ],
+      "strict": true,
+      "abstain": false
+    },
+    {
+      "mode": "cut",
+      "object": 11,
+      "action": 0,
+      "expected": "Анна толкнула ларец, поэтому ларец заблокировался.",
+      "prediction": null,
+      "decoded": [
+        11,
+        2,
+        0,
+        6,
+        null,
+        1,
+        3,
+        0,
+        null
+      ],
+      "strict": false,
+      "abstain": true
+    },
+    {
+      "mode": "consolidated",
+      "object": 11,
+      "action": 2,
+      "expected": "Петя повернул ручку ларца, поэтому ларец открылся.",
+      "prediction": "Петя повернул ручку ларца, поэтому ларец открылся.",
+      "decoded": [
+        11,
+        2,
+        2,
+        8,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "strict": true,
+      "abstain": false
+    }
+  ],
+  "elapsed_s": 115.15605197199966,
+  "physical": {
+    "cells": 500000.0,
+    "simulated_ms": 99.5,
+    "min_mV": -91.42767333984375,
+    "max_mV": 65.4831314086914,
+    "min_ca_uM": 0.05008876323699951,
+    "max_ca_uM": 0.6558783650398254,
+    "min_atp_proxy": 0.9999907612800598,
+    "min_Ko_mM": 3.5,
+    "max_Ko_mM": 3.5074260234832764,
+    "distinct_spiking_cells": 2235.0,
+    "invalid_compartment_steps": 0.0,
+    "arrivals": 373134.0,
+    "released_fraction_sum": 91834.99614561908,
+    "weight_update_events": 0.0,
+    "last_window_spikes": 2891.0,
+    "mean_glia_proxy": 0.08514746417858987
+  },
+  "capacity_before": {
+    "parent_slots": 24509280,
+    "new_slots": 24509280,
+    "total_slots": 49018560,
+    "update_events": 0,
+    "new_nonzero": 24509280
+  },
+  "bank_migration": {
+    "copied": 24501088,
+    "new_slots": 8192,
+    "values_exact": true,
+    "topology_basis": "deterministic post/local-slot mapping"
+  },
+  "legacy": {
+    "expected": [
+      0,
+      0,
+      2,
+      2,
+      3,
+      1,
+      3,
+      2,
+      2,
+      2,
+      2
+    ],
+    "prediction": [
+      0,
+      0,
+      2,
+      2,
+      3,
+      1,
+      3,
+      2,
+      2,
+      2,
+      2
+    ],
+    "correct": true
+  },
+  "final_exact": {
+    "base_v27_and_chain23": true,
+    "v24": true,
+    "v25": true,
+    "v26": true,
+    "v31_graph": true
+  },
+  "capacity_after": {
+    "parent_slots": 24509280,
+    "new_slots": 24509280,
+    "total_slots": 49018560,
+    "update_events": 0,
+    "new_nonzero": 24507018
+  }
+}

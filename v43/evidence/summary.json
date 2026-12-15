@@ -1,0 +1,46 @@
+{
+  "worlds": {
+    "chain": [
+      8,
+      8
+    ],
+    "fork": [
+      8,
+      8
+    ],
+    "diamond": [
+      8,
+      10
+    ],
+    "cyclic": [
+      5,
+      6
+    ]
+  },
+  "exact": [
+    29,
+    32
+  ],
+  "revisions": [
+    7,
+    8
+  ],
+  "retention": [
+    16,
+    16
+  ],
+  "grid_neural": [
+    6,
+    12
+  ],
+  "grid_symbolic_baseline": [
+    9,
+    12
+  ],
+  "scope": "Procedural local worlds with known families, not official ARC-AGI; score from saved local evidence",
+  "source_sha256": {
+    "legacy/inner35.py": "4ed523cd62d124e329713f36fdcd50b0cda3cef65754aee441ca10f43cf1a138",
+    "legacy/reflect34.py": "77eb2e52fdb7b64f428bfe5dda03b3ef915b4bb64ed19f07c3a6715c2ad610f1",
+    "bench43.py": "185688571642d61a55db1ab6a61fd214361d9a4efb3a32f541d8520df1581145"
+  }
+}

@@ -1,0 +1,3 @@
+# V39 compositional lexical sequence pilot
+Run `python sequence39.py --seed 3901 --output sequence3901.json` and repeat with seed 3902. Requires matching V38 native engine and Python interface in engine/; native dependency is not yet archived in GitHub, but is included in the downloadable local release. Full per-probe evidence remains in that release. Readout sorts unique lexical spike onsets, and cannot represent repeated tokens. Labels and teaching windows are externally supplied. No claim of semantic language or AGI.
+Engine source SHA-256: f8255abbbf3b3fbeaf7be0c5315ea31d40284a3cd1e9f68c27a6332ea341a7d0.

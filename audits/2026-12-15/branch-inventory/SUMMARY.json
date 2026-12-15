@@ -1,0 +1,210 @@
+{
+  "scope": "Full recursive tree inventory of 38 branches at pinned heads; source files copied by existing blob IDs. No source rewriting. No new physical experiment.",
+  "base_main": "ff75ea381d9fb685deb3acea708b791b6dd444b617fa231d048ac7ffe656e2a8",
+  "branch_count": 38,
+  "total_blob_entries": 9828,
+  "unique_paths": 522,
+  "unique_blobs": 460,
+  "missing_paths_added": 264,
+  "conflicting_paths": [
+    "README.md"
+  ],
+  "original_readme_versions": 3,
+  "branches": [
+    {
+      "name": "architecture/unified-platform-v1",
+      "head": "8930c4338752033beadc26cf07e89db5154ba977bf506b8e0092cd37c0e9c570",
+      "files": 287
+    },
+    {
+      "name": "archive/v62-v63-source-recovery",
+      "head": "dbc86a1af06bb76d8a0c5408f038964584889253c9d4b640bffe00146831e3a7",
+      "files": 241
+    },
+    {
+      "name": "audit/biocomputer-v1-v36",
+      "head": "01d2fd5bd1b7e26746741aef19ee8cc4a2686af5193f38f5a35de3633527f39e",
+      "files": 287
+    },
+    {
+      "name": "main",
+      "head": "ff75ea381d9fb685deb3acea708b791b6dd444b617fa231d048ac7ffe656e2a8",
+      "files": 258
+    },
+    {
+      "name": "research/v15-biophysical-audit",
+      "head": "01ddafb78067d81226a65fb21b19bf6b0407a84334ed38002b7952bd31544af8",
+      "files": 167
+    },
+    {
+      "name": "research/v16-grounded-development",
+      "head": "b6d529d18c52988ecdd4f072f5625d12c74d3e1da88cfb990ba68026cebcb539",
+      "files": 169
+    },
+    {
+      "name": "research/v17-developmental-speech",
+      "head": "c1f8813b902c2306469654bc8c94f4484360df6538ade2ca2793e41e03e3c561",
+      "files": 172
+    },
+    {
+      "name": "research/v18-consolidation",
+      "head": "5728309d9de026d22f6a7f39fa7834240495c8dcc58eaac59f150cd95b22ace4",
+      "files": 174
+    },
+    {
+      "name": "research/v19-developmental-world",
+      "head": "a0152b35dc4f9d0e3df408decaaaa23935248c6bc18e5798b65d20105e1bbfc0",
+      "files": 176
+    },
+    {
+      "name": "research/v20-deep-biophysics",
+      "head": "d8eb8c6b292df52e483f2b0c14747106f823e67ba304aa70e5d0c68cf10a0578",
+      "files": 177
+    },
+    {
+      "name": "research/v21-grounded-retention",
+      "head": "91725ef1aa2c2baa4315d688eb38c6051dd370fa7bf0e4a874749528ec95685f",
+      "files": 180
+    },
+    {
+      "name": "research/v22-legacy-regression",
+      "head": "12c14869b12e514877e4c59d319b08171f838f263ec0696992304068b1473df8",
+      "files": 181
+    },
+    {
+      "name": "research/v23-physical-composition",
+      "head": "66c3b07ef478e33c369f76832160cd6d6c1f845fc7b97d724ecefdfc59f1a11a",
+      "files": 186
+    },
+    {
+      "name": "research/v24-composition-routing",
+      "head": "a51342bb731aa0810a39adbae6b6651a73d80443bd63c6f3862981a80460fa04",
+      "files": 195
+    },
+    {
+      "name": "research/v25-omega-cortex",
+      "head": "a082cf6b2fced076bdf571b6b745777475f0fdfeb316494bf9db15e71621db37",
+      "files": 208
+    },
+    {
+      "name": "research/v26-omega-mind",
+      "head": "a499573620d20f15e3dffca3203e9b6bc6834a6f7706b9c290e9bf729ab816bf",
+      "files": 209
+    },
+    {
+      "name": "research/v29-causal-mind",
+      "head": "cdcd385f07d1c2cb85e1c062c644732d42220ee3df6d320cdc21ab86090723e5",
+      "files": 238
+    },
+    {
+      "name": "research/v30-delayed-causal-learning",
+      "head": "c755d512ea643b0d72712f582a18e57cbb70ad06557a4217f43a4fd1ea0c91ce",
+      "files": 212
+    },
+    {
+      "name": "research/v31-omega-cognition",
+      "head": "ecf005604d728ddae972f14a1e413293df07fc9eeda229e99f19a3f7c15dee66",
+      "files": 280
+    },
+    {
+      "name": "research/v32-omega-autonomous",
+      "head": "7f4231d534d351dd926effafb73d1e1b897a388215909efa8413aadcbf7b97cd",
+      "files": 284
+    },
+    {
+      "name": "research/v33-neural-planning",
+      "head": "dc7933fd5b07746dddba013ba97a338927095c778f1bfb7a54396e1c1ee5d971",
+      "files": 288
+    },
+    {
+      "name": "research/v34-physical-reflection",
+      "head": "6061c3a54d74d1f834d18113cb8314796f49fd8aac7737c759527e67964a8ff0",
+      "files": 288
+    },
+    {
+      "name": "research/v35-inner-speech",
+      "head": "7b8536a32f1c668b54a067350c1e4694c4f1c81c0f867ab741005fa6dee4b780",
+      "files": 290
+    },
+    {
+      "name": "research/v36-reasoning-language",
+      "head": "087f5905f4714387ef2d96c84a4eb5fc9582eba0f55d7322d135720590bf1d19",
+      "files": 312
+    },
+    {
+      "name": "research/v37-native-chemistry",
+      "head": "eb76bd2c0413d9261bd28db5d8b0d7eb4faf7e792c433dd3da0f827d2b81ca30",
+      "files": 287
+    },
+    {
+      "name": "research/v38-unified-biophysics",
+      "head": "0ec4add588e4b9d2a5a01e85bfeafa34d6a625b9929c771b164ebf47ae5890c1",
+      "files": 289
+    },
+    {
+      "name": "research/v39-compositional-speech",
+      "head": "c40d315a1244dc7ae62426cc97c95113b1ba4c3456747313a4d17c370713950b",
+      "files": 292
+    },
+    {
+      "name": "research/v40-narrative-morphology-stream",
+      "head": "5ddcf4d8cb2b625dc8a28df242c712c397d34e8a711a470d616dd18f5eb6eede",
+      "files": 298
+    },
+    {
+      "name": "research/v41-grounded-causal-narrative",
+      "head": "02a083b39d6701345a819c3bd39c662a8d9dd24da24fc61fa94db9ba6d73269e",
+      "files": 306
+    },
+    {
+      "name": "research/v42-joint-cognitive-checkpoint",
+      "head": "03502ee7309f1a462e0b298065c0eef05e436a83f0107ea71a54436fc03ed371",
+      "files": 310
+    },
+    {
+      "name": "research/v43-heldout-planning",
+      "head": "8838f77b28f0d3f228585610a309ac29dd8bef8a9a0fff921ab712e0a2be22c8",
+      "files": 315
+    },
+    {
+      "name": "research/v44-physical-action-arbitration",
+      "head": "5a7a7bfc0e99f5ba71709531b33266749babcab9506c22eef38be8f8f328f5a3",
+      "files": 320
+    },
+    {
+      "name": "research/v45-relational-transfer-speech",
+      "head": "3576523438174ffb2a4c319b0c789be67f826aa7b7b07c19872cbad096711d4a",
+      "files": 328
+    },
+    {
+      "name": "research/v75-causal-continuity-regression",
+      "head": "dcf8c7d4eec11e1ce6ad96a80c4bf5602b202990f3a025258337599623f53ce0",
+      "files": 323
+    },
+    {
+      "name": "research/v76-integrated-causal-speech",
+      "head": "b49982a2f4653e1b68f191bec2b50d12b5b6c0f5fcd05a11f3e09cb8e21bad2c",
+      "files": 326
+    },
+    {
+      "name": "research/v77-adaptive-readiness",
+      "head": "6439043f3cbf8b0decce5834fdddc2713dd64d1bac110ad9d2d4dfeabd3b76c5",
+      "files": 325
+    },
+    {
+      "name": "research/v78-goal-context-motor",
+      "head": "ef9cb187a1bc8b703cdfcffc736c359cb677a6c7d561300610e7654588113e96",
+      "files": 325
+    },
+    {
+      "name": "research/v79-autonomous-mind",
+      "head": "10e8b5c4f9ace59734ed983832a01b67abc92f4c6bb3bfe5b349f02888ad8b1a",
+      "files": 325
+    }
+  ],
+  "index_parts": [
+    "896df91880ac6ae941a8a6dcad1591ea47976457fae91e545cc3d6cbc3b60dde",
+    "de588454652fdfc7ac18edba59289c1e1b01cb4e31269a489bbe2857911da7de",
+    "e90e5ee7f33368b5f722c515fa71579b81aa46d60f81c698324374509819b411"
+  ]
+}
